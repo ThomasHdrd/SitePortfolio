@@ -210,11 +210,33 @@
         <div class="bar"></div>
       </div>
       <div class="video-wrap">
-        <p data-key="video_intro">Découvrez mon profil en moins de 90 secondes.</p>
-        <video controls preload="metadata">
-          <source src="videos/CV VIDEO - THOMAS HOUDARD_FINAL.mp4" type="video/mp4" />
+        <p data-key="video_intro">Mon parcours en 1 min 30.</p>
+        <video id="cv-video" controls preload="metadata" playsinline
+          src="videos/CV%20video%202027/CV2027_ThomasHoudard_FR.mp4"
+          poster="videos/CV%20video%202027/poster-fr.webp"
+          data-src-fr="videos/CV%20video%202027/CV2027_ThomasHoudard_FR.mp4"
+          data-src-en="videos/CV%20video%202027/CV2027_ThomasHoudard_EN.mp4"
+          data-poster-fr="videos/CV%20video%202027/poster-fr.webp"
+          data-poster-en="videos/CV%20video%202027/poster-en.webp">
           Votre navigateur ne supporte pas la vidéo.
         </video>
+        <script>
+          /* CV vidéo : version FR ou EN selon la langue du site */
+          (function () {
+            var v = document.getElementById("cv-video");
+            var sync = function () {
+              var lang = document.documentElement.lang === "en" ? "en" : "fr";
+              var src = v.dataset["src" + (lang === "en" ? "En" : "Fr")];
+              if (v.getAttribute("src") === src) return;
+              v.pause();
+              v.setAttribute("poster", v.dataset["poster" + (lang === "en" ? "En" : "Fr")]);
+              v.setAttribute("src", src);
+              v.load();
+            };
+            new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+            sync();
+          })();
+        </script>
       </div>
     </section>
 
@@ -449,7 +471,7 @@
         demarche_4_ex: "Ex. : Sud Trading Company →",
 
         titre_video: "CV Vidéo",
-        video_intro: "Découvrez mon profil en moins de 90 secondes.",
+        video_intro: "Mon parcours en 1 min 30.",
 
         titre_competences_tech: "Compétences techniques",
         titre_accueil_logiciels: "Outils & Logiciels",
@@ -550,7 +572,7 @@
         demarche_4_ex: "E.g. Sud Trading Company →",
 
         titre_video: "Video Resume",
-        video_intro: "Discover my profile in under 90 seconds.",
+        video_intro: "My journey in under 90 seconds.",
 
         titre_competences_tech: "Technical Skills",
         titre_accueil_logiciels: "Tools & Software",

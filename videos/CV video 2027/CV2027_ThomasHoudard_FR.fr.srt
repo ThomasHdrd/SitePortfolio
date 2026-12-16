@@ -1,0 +1,175 @@
+1
+00:00:00,170 --> 00:00:01,470
+Je m'appelle Thomas.
+
+2
+00:00:01,470 --> 00:00:03,618
+Ça, c'était il y a deux ans.
+
+3
+00:00:04,020 --> 00:00:06,107
+Depuis, j'ai fait du chemin.
+
+4
+00:00:06,220 --> 00:00:08,620
+Aujourd'hui, je suis designer UX/UI et product
+
+5
+00:00:08,620 --> 00:00:10,677
+designer, avec une vraie culture front-end.
+
+6
+00:00:10,677 --> 00:00:11,706
+Mon métier :
+
+7
+00:00:11,706 --> 00:00:13,763
+transformer une idée en une expérience
+
+8
+00:00:13,763 --> 00:00:15,920
+numérique concrète, claire et réalisable.
+
+9
+00:00:15,920 --> 00:00:17,977
+Je pars des besoins des utilisateurs,
+
+10
+00:00:17,977 --> 00:00:19,349
+je structure les parcours,
+
+11
+00:00:19,349 --> 00:00:21,749
+puis je conçois maquettes et design systems
+
+12
+00:00:21,749 --> 00:00:22,434
+sur Figma.
+
+13
+00:00:22,434 --> 00:00:25,177
+Et comme je parle aussi le langage des
+
+14
+00:00:25,177 --> 00:00:27,920
+développeurs, ce que je dessine se construit.
+
+15
+00:00:27,920 --> 00:00:29,291
+Aujourd'hui, chez Axis Import,
+
+16
+00:00:29,291 --> 00:00:32,377
+près de Lyon, je suis web designer et chargé
+
+17
+00:00:32,377 --> 00:00:33,063
+de communication.
+
+18
+00:00:33,063 --> 00:00:35,806
+J'ai créé la charte graphique de la marque,
+
+19
+00:00:35,806 --> 00:00:38,206
+puis conçu le site, l'espace client et
+
+20
+00:00:38,206 --> 00:00:40,387
+l'intranet, sur ordinateur comme sur mobile.
+
+21
+00:00:40,387 --> 00:00:42,444
+Avant ça, trois mois à Vilnius,
+
+22
+00:00:42,444 --> 00:00:44,158
+en Lituanie, chez IronCat :
+
+23
+00:00:44,158 --> 00:00:46,215
+des interfaces web conçues en anglais,
+
+24
+00:00:46,215 --> 00:00:47,930
+au sein d'une équipe internationale,
+
+25
+00:00:47,930 --> 00:00:50,330
+jusqu'à une plateforme de films en réalité
+
+26
+00:00:50,330 --> 00:00:50,987
+virtuelle.
+
+27
+00:00:50,987 --> 00:00:53,044
+Je conçois aussi mes propres applications.
+
+28
+00:00:53,044 --> 00:00:55,101
+REWIND, pour suivre films et séries,
+
+29
+00:00:55,101 --> 00:00:57,501
+est publiée sur le Google Play Store.
+
+30
+00:00:57,501 --> 00:00:59,558
+PetCare, en cours, aide à décrypter
+
+31
+00:00:59,558 --> 00:01:00,587
+l'alimentation des animaux.
+
+32
+00:01:00,587 --> 00:01:01,958
+Avec l'IA, notamment Claude,
+
+33
+00:01:01,958 --> 00:01:04,820
+je vais de la maquette jusqu'au code.
+
+34
+00:01:04,820 --> 00:01:07,220
+En freelance, j'ai accompagné des clients de
+
+35
+00:01:07,220 --> 00:01:09,963
+bout en bout, de la refonte UX/UI d'une
+
+36
+00:01:09,963 --> 00:01:12,020
+start-up à l'intégration WordPress d'un site
+
+37
+00:01:12,020 --> 00:01:12,687
+premium.
+
+38
+00:01:12,687 --> 00:01:14,744
+Ce qui n'a pas changé ?
+
+39
+00:01:14,744 --> 00:01:18,172
+Le sport, qui me pousse à aller au bout des
+
+40
+00:01:18,172 --> 00:01:18,515
+choses.
+
+41
+00:01:18,515 --> 00:01:21,258
+Et le voyage, qui m'a appris à m'adapter,
+
+42
+00:01:21,258 --> 00:01:21,920
+partout.
+
+43
+00:01:21,920 --> 00:01:24,663
+Je suis prêt à m'investir pleinement dans vos
+
+44
+00:01:24,663 --> 00:01:25,634
+projets.
