@@ -12,10 +12,12 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
 
   <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
   <style>
     body.ironcat-v2 {
       --primary: #3a4552;
@@ -32,7 +34,7 @@
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -94,7 +96,7 @@
         </div>
       </div>
 
-      <div class="video-wrap" style="align-self:start">
+      <div class="video-wrap" data-logo3d style="align-self:start; --l3-glow:#9cc3e7">
         <div class="proto-wrap">
           <div class="gallery">
             <img class="ironcat-hero-image" loading="lazy" src="images/expro/Ironcat.png" alt="Logo IronCat" />
@@ -102,6 +104,18 @@
         </div>
       </div>
     </section>
+
+    <!-- EN BREF -->
+    <section class="reveal tldr-wrap">
+      <span class="tldr-title" data-key="tldr_title">En bref</span>
+      <dl class="tldr">
+          <div><dt data-key="tldr_l1">Enjeu</dt><dd data-key="ironcat_tldr_1">Rendre plus cohérentes et plus intuitives les interfaces d’un studio qui mêle applications web et réalité virtuelle.</dd></div>
+          <div><dt data-key="tldr_l2">Mon rôle</dt><dd data-key="ironcat_tldr_2">UI/UX designer et développeur web, en stage Erasmus+.</dd></div>
+          <div><dt data-key="tldr_l3">Cadre</dt><dd data-key="ironcat_tldr_3">Avril – juillet 2026 · 3 mois à Vilnius (Lituanie) · équipe internationale, en anglais, en méthode agile.</dd></div>
+          <div><dt data-key="tldr_l4">Livrables</dt><dd data-key="ironcat_tldr_4">Wireframes et maquettes haute fidélité (Figma) · applications web responsives (HTML, CSS, JavaScript) · contribution à une plateforme de films VR (Unreal Engine 5).</dd></div>
+      </dl>
+    </section>
+
 
     <!-- 01 CONTEXTE -->
     <section class="reveal" id="contexte">
@@ -320,7 +334,7 @@
       <h2 style="margin-bottom:.6rem;font-size:1.3rem" data-key="exp_cta_title">Vous souhaitez échanger sur mon parcours ?</h2>
       <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
         <a href="contact.html" class="btn btn-primary" data-key="exp_cta_button">Me contacter</a>
-        <a href="cv/CV_Thomas_Houdard.pdf" target="_blank" rel="noopener" class="btn btn-outline" data-key="exp_cta_cv">Voir mon CV</a>
+        <a href="cv/CV2027_ThomasHoudard_Designer_FR.pdf" target="_blank" rel="noopener" class="btn btn-outline" data-key="exp_cta_cv">Voir mon CV</a>
       </div>
     </section>
   </main>
@@ -347,6 +361,15 @@
   <script>
     const translations = {
       fr: {
+        tldr_title: "En bref",
+        tldr_l1: "Enjeu",
+        tldr_l2: "Mon rôle",
+        tldr_l3: "Cadre",
+        tldr_l4: "Livrables",
+        ironcat_tldr_1: "Rendre plus cohérentes et plus intuitives les interfaces d’un studio qui mêle applications web et réalité virtuelle.",
+        ironcat_tldr_2: "UI/UX designer et développeur web, en stage Erasmus+.",
+        ironcat_tldr_3: "Avril – juillet 2026 · 3 mois à Vilnius (Lituanie) · équipe internationale, en anglais, en méthode agile.",
+        ironcat_tldr_4: "Wireframes et maquettes haute fidélité (Figma) · applications web responsives (HTML, CSS, JavaScript) · contribution à une plateforme de films VR (Unreal Engine 5).",
         menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
         footer: "©2026 Thomas Houdard · Tous droits réservés",
 
@@ -421,6 +444,24 @@
       },
 
       en: {
+
+        tldr_title: "At a glance",
+
+        tldr_l1: "Challenge",
+
+        tldr_l2: "My role",
+
+        tldr_l3: "Context",
+
+        tldr_l4: "Deliverables",
+
+        ironcat_tldr_1: "Make the interfaces of a studio combining web applications and virtual reality more consistent and more intuitive.",
+
+        ironcat_tldr_2: "UI/UX designer and web developer, Erasmus+ internship.",
+
+        ironcat_tldr_3: "April – July 2026 · 3 months in Vilnius (Lithuania) · international team, in English, agile.",
+
+        ironcat_tldr_4: "Wireframes and high-fidelity mockups (Figma) · responsive web apps (HTML, CSS, JavaScript) · contribution to a VR film platform (Unreal Engine 5).",
         menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
         footer: "©2026 Thomas Houdard · All rights reserved",
 

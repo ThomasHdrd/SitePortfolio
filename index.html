@@ -3,27 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>UI/UX & Product Designer - Thomas Houdard</title>
-  <meta name="description" content="Thomas Houdard, UI/UX & Product Designer. Je conçois des expériences digitales claires, intuitives et réalisables, avec une culture Front-End qui facilite la collaboration technique." />
-  <meta property="og:title" content="UI/UX & Product Designer - Thomas Houdard" />
-  <meta property="og:description" content="Portfolio UI/UX & Product Design : projets, expériences professionnelles et CV." />
+  <title>UX/UI & Web Designer · Chargé de communication - Thomas Houdard</title>
+  <meta name="description" content="Thomas Houdard, UX/UI, Product & Web Designer et chargé de communication à Montpellier. Je conçois des sites, des applications et des supports de communication clairs et utiles, avec une base technique front-end." />
+  <meta property="og:title" content="UX/UI & Web Designer · Chargé de communication - Thomas Houdard" />
+  <meta property="og:description" content="Portfolio UX/UI, Web Design & Communication : études de cas, expériences professionnelles et CV." />
   <meta property="og:url" content="https://thomashoudard.com" />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="motion.css?v=10" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <script src="script.js" defer></script>
+  <script src="motion.js?v=10" defer></script>
 </head>
 
-<body>
+<body class="home">
   <nav>
     <div class="nav-inner">
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -38,7 +40,6 @@
             <a href="applicationsMobiles.html" data-key="menu_projects_mobile">Applications mobiles</a>
             <a href="projetDesigner.html" data-key="menu_projects_design">Product & UX/UI</a>
             <a href="projetDeveloppeur.html" data-key="menu_projects_dev">Projets Dev</a>
-
           </div>
         </li>
         <li><a href="contact.html" data-key="menu_contact">Contact</a></li>
@@ -54,79 +55,151 @@
   <main class="wrapper">
     <!-- HERO -->
     <section id="hero" class="hero reveal">
-        <div class="hero-media">
-            <div class="ring"></div>
-            <img src="images/photoprofil.webp" alt="Photo de profil">
-        </div>
+      <div class="hero-media">
+        <div class="ring"></div>
+        <img src="images/photoprofil-2026.webp" width="740" height="1000" alt="Photo de profil de Thomas Houdard">
+      </div>
       <div>
-        <p class="hero-sub" data-key="presentation_hero">UI/UX & PRODUCT DESIGNER · FRONT-END</p>
-        <h1 data-key="presentation_title">Je conçois des expériences digitales claires, intuitives et réalisables.</h1>
-        <p data-key="presentation_1"></p>
-        <p data-key="presentation_2"></p>
+        <p class="hero-sub" data-key="presentation_hero">UX/UI · PRODUCT · WEB DESIGNER · CHARGÉ DE COMMUNICATION — MONTPELLIER</p>
+        <h1 data-key="presentation_title">Je conçois des sites et des applications clairs, utiles et réalisables.</h1>
+        <p data-key="presentation_1">De la recherche utilisateur à l'interface finale, je transforme les besoins des utilisateurs et de l'entreprise en parcours simples et en interfaces cohérentes, sur le web comme sur mobile. Je prends aussi en charge l'identité visuelle et la communication digitale.</p>
+        <p data-key="presentation_2">Ma base technique (HTML/CSS, Angular, React Native) me permet de travailler main dans la main avec les développeurs, et de proposer des solutions réalistes. Disponible pour vos projets en freelance, et ouvert à un poste en entreprise.</p>
         <div class="badges">
-          <span class="badge"><span class="dot"></span>UI/UX</span>
+          <span class="badge"><span class="dot"></span>UX Design</span>
+          <span class="badge"><span class="dot"></span>UI Design</span>
           <span class="badge"><span class="dot"></span>Product Design</span>
-          <span class="badge"><span class="dot"></span>Prototype</span>
-          <span class="badge"><span class="dot"></span>Front-End</span>
+          <span class="badge"><span class="dot"></span>Web Design</span>
+          <span class="badge"><span class="dot"></span>Communication</span>
         </div>
         <div class="hero-actions">
-          <a href="projetDesigner.html" class="btn btn-primary" data-key="cta_portfolio">Voir mes projets UX/UI</a>
+          <a href="#projets" class="btn btn-primary" data-key="cta_portfolio">Voir mes projets</a>
           <a href="#cv-section" class="btn btn-outline" data-key="cta_cv">Voir mon CV</a>
-          <a href="contact.html" class="btn" data-key="cta_contact">Me contacter</a>
         </div>
       </div>
     </section>
 
-    <!-- PROJETS PHARES -->
-    <section class="reveal">
+    <!-- PROJETS SÉLECTIONNÉS -->
+    <section id="projets" class="reveal">
       <div class="section-header">
-        <h2 data-key="titre_projets_phares">Projets récents</h2>
+        <h2 data-key="titre_projets_phares">Projets sélectionnés</h2>
         <div class="bar"></div>
       </div>
-      <div class="grid cards cols-3">
-        <a class="card" href="moviepass.html">
-          <div class="cover"><img src="images/design/moviepass.png" alt="Movie Pass - UI UX" loading="lazy"></div>
-          <span class="category" data-key="projet_moviepass_type">Product Design · UX/UI</span>
-          <h3>MOVIE PASS</h3>
-          <h4 class="card-subtitle" data-key="projet_moviepass_role">Rôle : UI & UX Designer</h4>
-          <p data-key="projet_moviepass_desc">UI/UX · Refonte d'un parcours de réservation cinéma, focus expérience utilisateur.</p>
-          <div class="tags">
-            <span class="tag" data-key="projet_moviepass_tag1">Recherche</span>
-            <span class="tag" data-key="projet_moviepass_tag2">Wireframes</span>
-            <span class="tag" data-key="projet_moviepass_tag3">Design System</span>
+      <div class="showcase-row">
+        <div class="showcase-intro">
+          <p data-key="showcase_intro">Des sites web et des applications mobiles : voici un aperçu des interfaces que je conçois, de la maquette Figma à la mise en ligne.</p>
+          <ul class="showcase-legend">
+            <li data-key="showcase_l1">Axis Import · Site web</li>
+            <li data-key="showcase_l2">Rewind · Application mobile</li>
+            <li data-key="showcase_l3">PetCare · Application mobile</li>
+          </ul>
+        </div>
+        <div class="showcase">
+          <div class="stage">
+            <div class="device browser">
+              <div class="browser-bar"><i></i><i></i><i></i><span>Axis Import</span></div>
+              <div class="screen"><img class="autoscroll" src="images/expro/axisimport/site-vitrine-desktop.webp" alt="Site vitrine Axis Import"></div>
+            </div>
+            <div class="device phone phone-b">
+              <div class="screen"><img class="autoscroll" src="images/petcare/showcase_scroll.webp" alt="PetCare : accueil, fiche produit, comparateur et historique"></div>
+            </div>
+            <div class="device phone phone-a">
+              <div class="screen"><img class="autoscroll" src="images/rewind/showcase_scroll.webp" alt="Rewind : fiche série, découverte, fiche film et recherche"></div>
+            </div>
           </div>
-          <span style="font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--primary-soft);margin-top:auto" data-key="cta_voir_projet">Voir le projet →</span>
+                    <div class="fig-cursor" aria-hidden="true">
+            <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.9L6.5 18z" fill="#e56c6c" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>Thomas</span>
+          </div>
+        </div>
+      </div>
+      <div class="grid cards cols-2">
+        <a class="card" href="axisimport.html">
+          <div class="cover"><img src="images/expro/axisimport/site-vitrine-desktop.webp" alt="Axis Import - site vitrine desktop" loading="lazy"></div>
+          <span class="category" data-key="projet_axis_type">Poste actuel · Web & Mobile</span>
+          <h3>AXIS IMPORT</h3>
+          <h4 class="card-subtitle" data-key="projet_axis_role">Rôle : Web Designer & Chargé de communication</h4>
+          <p data-key="projet_axis_desc">Site vitrine, espace client et intranet conçus sur Figma, ainsi que l'identité visuelle et les réseaux sociaux, pour un spécialiste de la logistique Europe ↔ Afrique.</p>
+          <div class="tags">
+            <span class="tag" data-key="projet_axis_tag1">Parcours utilisateurs</span>
+            <span class="tag" data-key="projet_axis_tag2">Composants réutilisables</span>
+            <span class="tag" data-key="projet_axis_tag3">Identité visuelle</span>
+          </div>
+          <span class="card-link" data-key="cta_voir_etude">Voir l'étude de cas →</span>
+        </a>
+        <a class="card" href="rewind.html">
+          <div class="cover"><img src="images/rewind/miniature_rewind.jpg" alt="Rewind - application de suivi de films, séries et jeux" loading="lazy"></div>
+          <span class="category" data-key="projet_rewind_type">Application mobile · Google Play</span>
+          <h3>REWIND</h3>
+          <h4 class="card-subtitle" data-key="projet_rewind_role">Rôle : Conception & développement</h4>
+          <p data-key="projet_rewind_desc">Application de suivi de films, séries et jeux, conçue et développée de bout en bout : de l'architecture de l'information à la publication sur le store.</p>
+          <div class="tags">
+            <span class="tag" data-key="projet_rewind_tag1">Design System</span>
+            <span class="tag" data-key="projet_rewind_tag2">React Native</span>
+            <span class="tag" data-key="projet_rewind_tag3">IA dans le process</span>
+          </div>
+          <span class="card-link" data-key="cta_voir_etude">Voir l'étude de cas →</span>
         </a>
         <a class="card" href="ironcat.html">
           <div class="cover"><img src="images/expro/Ironcat.png" alt="IronCat - UX/UI & Web Developer" loading="lazy"></div>
-          <span class="category" data-key="projet_ironcat_type">Expérience professionnelle · UX/UI & Front-End</span>
+          <span class="category" data-key="projet_ironcat_type">International · Vilnius</span>
           <h3>IRONCAT</h3>
           <h4 class="card-subtitle" data-key="projet_ironcat_role">Rôle : UI/UX Designer & Web Developer</h4>
-          <p data-key="projet_ironcat_desc">Expérience internationale · UI/UX design & développement web chez un studio à Vilnius.</p>
+          <p data-key="projet_ironcat_desc">Interfaces web et parcours fonctionnels conçus avec une équipe internationale de développeurs, en itérations Agiles, de la maquette à l'implémentation.</p>
           <div class="tags">
-            <span class="tag" data-key="projet_ironcat_tag1">UI/UX Design</span>
-            <span class="tag" data-key="projet_ironcat_tag2">Front-End</span>
+            <span class="tag" data-key="projet_ironcat_tag1">Agile</span>
+            <span class="tag" data-key="projet_ironcat_tag2">Maquettes HD</span>
             <span class="tag" data-key="projet_ironcat_tag3">Plateforme VR</span>
           </div>
-          <span style="font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--primary-soft);margin-top:auto" data-key="cta_voir_experience">Voir l'expérience →</span>
+          <span class="card-link" data-key="cta_voir_experience">Voir l'expérience →</span>
         </a>
-        <a class="card" href="freelanceSeaRecovery.html">
-          <div class="cover"><img src="images/freelance/img_hero.png" alt="Sea Recovery - Refonte UX/UI" loading="lazy"></div>
-          <span class="category" data-key="projet_searecovery_type">Freelance · UX/UI & WordPress</span>
-          <h3>SEA RECOVERY</h3>
-          <h4 class="card-subtitle" data-key="projet_searecovery_role">Rôle : UI/UX Designer</h4>
-          <p data-key="projet_searecovery_desc">Freelance · Refonte UX/UI et intégration WordPress d'une expérience digitale premium.</p>
+        <a class="card" href="freelanceStartup.html">
+          <div class="cover"><img src="images/freelance/miniature_startup1.png" alt="Kaspereo, refonte UX/UI d'un back-office" loading="lazy"></div>
+          <span class="category" data-key="projet_startup_type">Freelance · Refonte UX/UI</span>
+          <h3 data-key="projet_startup_title">KASPEREO · REFONTE UX/UI</h3>
+          <h4 class="card-subtitle" data-key="projet_startup_role">Rôle : UI/UX Designer</h4>
+          <p data-key="projet_startup_desc">Analyse des irritants puis refonte des interfaces : ergonomie, lisibilité, navigation et bibliothèque de composants réutilisables.</p>
           <div class="tags">
-            <span class="tag" data-key="projet_searecovery_tag1">Refonte UX/UI</span>
-            <span class="tag" data-key="projet_searecovery_tag2">Figma</span>
-            <span class="tag" data-key="projet_searecovery_tag3">WordPress</span>
+            <span class="tag" data-key="projet_startup_tag1">Audit UX</span>
+            <span class="tag" data-key="projet_startup_tag2">Figma</span>
+            <span class="tag" data-key="projet_startup_tag3">Design System</span>
           </div>
-          <span style="font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--primary-soft);margin-top:auto" data-key="cta_voir_projet">Voir le projet →</span>
+          <span class="card-link" data-key="cta_voir_etude">Voir l'étude de cas →</span>
         </a>
       </div>
       <div class="hero-actions" style="margin-top:1.5rem;">
-        <a href="projetDesigner.html" class="btn btn-outline" data-key="cta_voir_projets_design">Voir les projets UX/UI</a>
-        <a href="projetDeveloppeur.html" class="btn btn-outline" data-key="cta_voir_projets_dev">Voir les projets Dev</a>
+        <a href="experiencesProfessionnelles.html" class="btn btn-outline" data-key="cta_voir_experiences">Toutes mes expériences</a>
+        <a href="applicationsMobiles.html" class="btn btn-outline" data-key="cta_voir_mobile">Applications mobiles</a>
+        <a href="projetDesigner.html" class="btn btn-outline" data-key="cta_voir_projets_design">Autres projets UX/UI</a>
+      </div>
+    </section>
+
+    <!-- MA DÉMARCHE -->
+    <section class="reveal">
+      <div class="section-header">
+        <h2 data-key="titre_demarche">Ma démarche</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="grid cols-4">
+        <div class="card">
+          <span class="category" data-key="demarche_1_title">01 · Comprendre</span>
+          <p class="card-desc" data-key="demarche_1_desc">Comprendre les utilisateurs, les objectifs de l'entreprise et les contraintes avant de dessiner quoi que ce soit.</p>
+          <a class="process-example" href="freelanceStartup.html" data-key="demarche_1_ex">Ex. : refonte de Kaspereo →</a>
+        </div>
+        <div class="card">
+          <span class="category" data-key="demarche_2_title">02 · Concevoir</span>
+          <p class="card-desc" data-key="demarche_2_desc">User flows, wireframes, prototypes interactifs et maquettes haute fidélité sur Figma, appuyés sur un Design System.</p>
+          <a class="process-example" href="axisimport.html" data-key="demarche_2_ex">Ex. : Axis Import →</a>
+        </div>
+        <div class="card">
+          <span class="category" data-key="demarche_3_title">03 · Livrer</span>
+          <p class="card-desc" data-key="demarche_3_desc">Spécifications claires pour les développeurs, et intégration moi-même lorsque c'est utile.</p>
+          <a class="process-example" href="rewind.html" data-key="demarche_3_ex">Ex. : Rewind →</a>
+        </div>
+        <div class="card">
+          <span class="category" data-key="demarche_4_title">04 · Améliorer</span>
+          <p class="card-desc" data-key="demarche_4_desc">Tests, recette et itérations à partir des retours des utilisateurs et de l'équipe.</p>
+          <a class="process-example" href="sudtradingcompany.html" data-key="demarche_4_ex">Ex. : Sud Trading Company →</a>
+        </div>
       </div>
     </section>
 
@@ -145,107 +218,65 @@
       </div>
     </section>
 
-    <!-- COMPÉTENCES TECHNIQUES -->
+    <!-- COMPÉTENCES -->
     <section class="reveal">
       <div class="section-header">
-        <h2 data-key="titre_competences_tech">Compétences Techniques</h2>
+        <h2 data-key="titre_competences_tech">Compétences techniques</h2>
         <div class="bar"></div>
       </div>
-      <div class="grid cols-3">
+      <div class="grid cols-5">
         <div class="card">
-          <span class="category">UX & PRODUCT DESIGN</span>
-          <h4 data-key="competences_tech_uiux" class="card-subtitle" style="font-size: 12px;">Concevoir des expériences utiles</h4>
+          <span class="category">UX & PRODUCT</span>
           <ul>
-            <li>User Research</li>
-            <li>User Flows</li>
-            <li data-key="competences_tech_uiux_architecture">Information Architecture</li>
-            <li data-key="competences_tech_uiux_audit">Wireframing</li>
-            <li data-key="competences_tech_uiux_prototypage">Prototyping</li>
-            <li data-key="competences_tech_uiux_interaction">Usability Testing</li>
+            <li data-key="comp_ux_1">Analyse des besoins & des usages</li>
+            <li data-key="comp_ux_2">Parcours utilisateurs & user flows</li>
+            <li data-key="comp_ux_3">Architecture de l'information</li>
+            <li data-key="comp_ux_4">Wireframes & prototypes</li>
+            <li data-key="comp_ux_5">Tests utilisateurs & itérations</li>
           </ul>
         </div>
         <div class="card">
-          <span class="category">UI & INTERACTION DESIGN</span>
-          <h4 data-key="category_front_end" class="card-subtitle" style="font-size: 12px;">Transformer les parcours en interfaces</h4>
+          <span class="category">UI & DESIGN SYSTEM</span>
           <ul>
-            <li>UI Design</li>
-            <li data-key="category_front_end_responsive">Responsive Design</li>
-            <li>Interaction Design</li>
             <li>Design Systems</li>
-            <li>Accessibility</li>
+            <li data-key="comp_ui_2">Composants réutilisables</li>
+            <li data-key="comp_ui_3">Interfaces web & mobiles</li>
+            <li>Responsive Design</li>
+            <li data-key="comp_ui_5">Accessibilité</li>
           </ul>
         </div>
         <div class="card">
-          <span class="category">FRONT-END & COLLABORATION TECHNIQUE</span>
-          <h4 data-key="category_back_end" class="card-subtitle" style="font-size: 12px;">Comprendre la réalité technique</h4>
+          <span class="category" data-key="comp_tech_title">TECHNIQUE & IA</span>
           <ul>
             <li>HTML · CSS · JavaScript</li>
-            <li data-key="category_git">Git</li>
-            <li data-key="category_cms">WordPress · Shopify</li>
-            <li data-key="category_ai">Workflows assistés par l'IA</li>
+            <li>Angular · React Native · Flutter</li>
+            <li>Git · GitHub</li>
+            <li data-key="comp_tech_4">Prototypage assisté par l'IA</li>
+            <li>Claude Design · Claude Code</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="category" data-key="comp_tools_title">MÉTHODE</span>
+          <ul>
+            <li data-key="comp_tools_4">Méthodes Agiles</li>
+            <li data-key="comp_tools_1">Équipes pluridisciplinaires</li>
+            <li data-key="comp_tools_2">Collaboration avec les développeurs</li>
+            <li data-key="comp_tools_5">Spécifications & recette</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="category">COMMUNICATION</span>
+          <ul>
+            <li data-key="comp_com_1">Identité visuelle & charte graphique</li>
+            <li data-key="comp_com_2">Réseaux sociaux & planning éditorial</li>
+            <li data-key="comp_com_3">Création de contenus</li>
+            <li data-key="comp_com_4">Supports print & digitaux</li>
           </ul>
         </div>
       </div>
-      <p style="margin-top:1.4rem;font-size:14px;color:var(--text-dim)" data-key="game_design_bridge"></p>
+      <p style="margin-top:1.4rem;font-size:14px;color:var(--text-dim)" data-key="game_design_bridge">Mon parcours a débuté dans le Game & Level Design : playtests, parcours interactifs et itérations à partir des observations, une approche que j'applique aujourd'hui aux produits digitaux.</p>
     </section>
 
-    <!-- SOFT SKILLS -->
-    <section class="reveal">
-      <div class="section-header">
-        <h2 data-key="titre_competences_relation">Compétences Relationnelles</h2>
-        <div class="bar"></div>
-      </div>
-      <div class="grid cols-4">
-        <div class="card">
-          <span class="category" data-key="category1">Travail d'équipe</span>
-          <p class="card-desc" data-key="competences_relation_equipe_desc">
-            Communication claire, écoute active et co-construction avec les équipes produit et tech.
-          </p>
-        </div>
-        <div class="card">
-          <span class="category" data-key="category2">CRÉATIF</span>
-
-          <p class="card-desc" data-key="competences_relation_creatif_desc">
-            Exploration structurée, prototypes rapides et recherche de solutions réalistes.
-          </p>
-        </div>
-        <div class="card">
-          <span class="category" data-key="category3">POLYVALENT</span>
-
-          <p class="card-desc" data-key="competences_relation_polyvalent_desc">
-            Design, front-end, documentation, accompagnement produit sur la durée.
-          </p>
-        </div>
-        <div class="card">
-          <span class="category" data-key="category4">CURIEUX</span>
-
-          <p class="card-desc" data-key="competences_relation_curieux_desc">
-            Veille UX, performance, accessibilité et nouvelles pratiques de développement.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- LANGUES -->
-    <section class="reveal">
-      <div class="section-header">
-        <h2 data-key="titre_accueil_langues">Langues</h2>
-        <div class="bar"></div>
-      </div>
-      <div class="grid cols-6">
-        <div class="passion-card">
-          <h4 data-key="langue_fr" class="imagefr">Français (Natif)</h4>
-          <p data-key="langue_fr_desc">Rédaction & communication professionnelle.</p>
-          <img src="images/langSelect_FR.png" alt="FR" />
-        </div>
-        <div class="passion-card">
-          <h4 data-key="langue_en" class="imageen">Anglais (B2)</h4>
-          <p data-key="langue_en_desc">Tech, documentation & réunions internationales.</p>
-            <img src="images/langSelect_EN.png" alt="EN" />
-        </div>
-      </div>
-    </section>
- 
     <!-- OUTILS -->
     <section class="reveal">
       <div class="section-header">
@@ -259,10 +290,13 @@
           <img class="logo-compact" loading="lazy" src="images/logiciels/adobecreativecloud.svg" alt="Adobe Creative Cloud" />
           <span class="logo-tooltip-text">Photoshop · Illustrator · InDesign · Premiere Pro · XD</span>
         </div>
+        <img class="logo-compact" loading="lazy" src="images/logiciels/canva.svg" alt="Canva" />
+        <img class="logo-compact" loading="lazy" src="images/logiciels/meta.svg" alt="Meta Business Suite" />
+        <img loading="lazy" src="images/logiciels/wordpress.png" alt="WordPress" />
+        <img loading="lazy" src="images/logiciels/shopify.png" alt="Shopify" />
         <img loading="lazy" src="images/logiciels/vscode.png" alt="VS Code" />
         <img loading="lazy" src="images/logiciels/github.png" alt="GitHub" />
-        <img loading="lazy" src="images/logiciels/wordpress.png" alt="Wordpress" />
-        <img loading="lazy" src="images/logiciels/shopify.png" alt="Shopify" />
+        <img class="logo-compact" loading="lazy" src="images/logiciels/flutter.svg" alt="Flutter" />
         <img loading="lazy" src="images/logiciels/ue.png" alt="Unreal Engine" />
         <img loading="lazy" src="images/logiciels/googleworkspace.svg" alt="Google Workspace" />
       </div>
@@ -275,70 +309,58 @@
       </div>
     </section>
 
-    <!-- PASSIONS -->
+    <!-- LANGUES & CERTIFICATIONS -->
     <section class="reveal">
       <div class="section-header">
-        <h2 data-key="titre_accueil_passions">Passions</h2>
+        <h2 data-key="titre_accueil_certifications">Langues & certifications</h2>
         <div class="bar"></div>
       </div>
       <div class="grid cols-6">
         <div class="passion-card">
-          <h4 data-key="passions_sports">Sports</h4>
-          <p data-key="passions_sports_description">Discipline, énergie, équilibre au quotidien.</p>
+          <h4 data-key="langue_fr">Français</h4>
+          <p data-key="langue_fr_desc">Langue maternelle</p>
         </div>
         <div class="passion-card">
-          <h4 data-key="passions_voyages">Voyages</h4>
-          <p data-key="passions_voyages_description">Ouverture, découverte & curiosité du monde.</p>
+          <h4 data-key="langue_en">Anglais (B2)</h4>
+          <p data-key="langue_en_desc">Maîtrise professionnelle</p>
         </div>
         <div class="passion-card">
-          <h4 data-key="passions_entrepeunariat">Entrepreneuriat</h4>
-          <p data-key="passions_entrepreneuriat_description">Créer de la valeur utile et concrète.</p>
-        </div>
-        <div class="passion-card">
-          <h4 data-key="passions_lecture">Lecture</h4>
-          <p data-key="passions_lecture_description">Apprentissage continu & réflexion.</p>
-        </div>
-        <div class="passion-card">
-          <h4 data-key="passions_jeuxvideos">Jeux vidéo</h4>
-          <p data-key="passions_jeuxvideos_description">Game design, narration & expérience interactive.</p>
+          <h4 data-key="langue_es">Espagnol</h4>
+          <p data-key="langue_es_desc">Niveau élémentaire</p>
         </div>
       </div>
+      <div class="cert-grid" style="margin-top:2rem;">
+        <div class="cert">
+          <img src="images/certificatux.png" alt="Certification UX Design - Google" loading="lazy" />
+        </div>
+        <div class="cert">
+          <img src="images/certificatdev.png" alt="Certification Développeur web" loading="lazy" />
+        </div>
+        <div class="cert">
+          <img src="images/certificato3d.png" alt="Certification Game Art & Design - Objectif 3D" loading="lazy" />
+        </div>
+      </div>
+      <p style="margin-top:1.2rem;font-size:14px;color:var(--text-dim)" data-key="certifs_ia">Également : Certifications intelligence artificielle (Google · Coursera, 2025) · Elements of AI (Université d'Helsinki, 2025).</p>
     </section>
 
-    <!-- CERTIFICATIONS -->
-    <section class="reveal">
-      <div class="section-header">
-        <h2 data-key="titre_accueil_certifications">Certifications</h2>
-        <div class="bar"></div>
-      </div>
-      <div class="cert-grid">
-        <div class="cert">
-          <img src="images/certificato3d.png" alt="Certificat 3D" />
-        </div>
-        <div class="cert">
-          <img src="images/certificatux.png" alt="Certificat UX" />
-        </div>
-        <div class="cert">
-          <img src="images/certificatdev.png" alt="Certificat Développement" />
-        </div>
-      </div>
-    </section>
-
-    <!-- CV -->
+    <!-- CV + CONTACT -->
     <section id="cv-section" class="reveal">
       <div class="section-header">
         <h2 data-key="titre_accueil_moncv">Mon CV</h2>
         <div class="bar"></div>
       </div>
       <div class="cv-wrapper">
-        <a href="cv/CV_Thomas_Houdard.pdf" target="_blank" class="cv-link" data-lang="fr">
+        <a href="cv/CV2027_ThomasHoudard_Designer_FR.pdf" target="_blank" class="cv-link" data-lang="fr">
           <span data-key="label_cv_fr">Voir mon CV (FR)</span>
           <img src="images/langSelect_FR.png" alt="FR" />
         </a>
-        <a href="cv/Resume_Thomas_Houdard.pdf" target="_blank" class="cv-link" data-lang="en">
+        <a href="cv/Resume2027_ThomasHoudard_Designer.pdf" target="_blank" class="cv-link" data-lang="en">
           <span data-key="label_cv_en">See my resume (EN)</span>
           <img src="images/langSelect_EN.png" alt="EN" />
         </a>
+      </div>
+      <div class="hero-actions" style="margin-top:2rem;justify-content:center;">
+        <a href="contact.html" class="btn btn-primary" data-key="cta_contact">Me contacter</a>
       </div>
     </section>
   </main>
@@ -368,178 +390,205 @@
     const translations = {
       fr: {
         menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
-        presentation_hero: "UI/UX & PRODUCT DESIGNER · FRONT-END",
-        presentation_title: "Je conçois des expériences digitales claires, intuitives et réalisables.",
-        presentation_1:
-          "UI/UX & Product Designer, je transforme des besoins utilisateurs et business en interfaces simples, cohérentes et engageantes. Mon parcours, débuté dans le Game & Level Design, nourrit aujourd’hui ma façon de concevoir des systèmes et des expériences interactives.",
-        presentation_2:
-          "Ma culture Front-End me permet de concevoir des solutions réalistes et de mieux collaborer avec les équipes techniques, en freelance comme au sein d’une équipe produit. Disponible pour des projets ambitieux, je serais ravi d’échanger avec vous.",
-        titre_projets_phares: "Projets récents",
-        projet_moviepass_type: "Product Design · UX/UI",
-        projet_moviepass_role: "Rôle : UI & UX Designer",
-        projet_moviepass_desc: "UI/UX · Refonte d'un parcours de réservation cinéma, focus expérience utilisateur.",
-        projet_moviepass_tag1: "Recherche",
-        projet_moviepass_tag2: "Wireframes",
-        projet_moviepass_tag3: "Design System",
-        projet_ironcat_type: "Expérience professionnelle · UX/UI & Front-End",
-        projet_ironcat_role: "Rôle : UI/UX Designer & Web Developer",
-        projet_ironcat_desc: "Expérience internationale · UI/UX design & développement web chez un studio à Vilnius.",
-        projet_ironcat_tag1: "UI/UX Design",
-        projet_ironcat_tag2: "Front-End",
-        projet_ironcat_tag3: "Plateforme VR",
-        projet_searecovery_type: "Freelance · UX/UI & WordPress",
-        projet_searecovery_role: "Rôle : UI/UX Designer",
-        projet_searecovery_desc: "Freelance · Refonte UX/UI et intégration WordPress d'une expérience digitale premium.",
-        projet_searecovery_tag1: "Refonte UX/UI",
-        projet_searecovery_tag2: "Figma",
-        projet_searecovery_tag3: "WordPress",
-        cta_voir_projet: "Voir le projet →",
-        cta_voir_experience: "Voir l'expérience →",
-        cta_voir_projets_design: "Voir les projets UX/UI",
-        cta_voir_projets_dev: "Voir les projets Dev",
-        video_intro: "Découvrez mon profil en moins de 90 secondes.",
-        titre_video: "CV Vidéo",
-        titre_competences_tech: "Compétences Techniques",
-        titre_competences_tech_uiux: "UI/UX",
-        competences_tech_uiux_architecture: "Information Architecture",
-        competences_tech_uiux_audit: "Wireframing",
-        competences_tech_uiux_prototypage: "Prototyping",
-        competences_tech_uiux_interaction: "Tests d’utilisabilité",
-        category_front_end: "Transformer les parcours en interfaces",
-        category_back_end: "Comprendre la réalité technique",
-        category_front_end_responsive: "Responsive Design",
-        category_git: "Git",
-        category_cms: "WordPress · Shopify",
-        category_ai: "Workflows assistés par l’IA",
-        game_design_bridge: "Mon parcours inclut aussi le Game & Level Design (systèmes, interactions, expérience joueur) — une pratique qui nourrit aujourd’hui ma façon de concevoir des produits digitaux.",
+        presentation_hero: "UX/UI · PRODUCT · WEB DESIGNER · CHARGÉ DE COMMUNICATION — MONTPELLIER",
+        presentation_title: "Je conçois des sites et des applications clairs, utiles et réalisables.",
+        presentation_1: "De la recherche utilisateur à l'interface finale, je transforme les besoins des utilisateurs et de l'entreprise en parcours simples et en interfaces cohérentes, sur le web comme sur mobile. Je prends aussi en charge l'identité visuelle et la communication digitale.",
+        presentation_2: "Ma base technique (HTML/CSS, Angular, React Native) me permet de travailler main dans la main avec les développeurs, et de proposer des solutions réalistes. Disponible pour vos projets en freelance, et ouvert à un poste en entreprise.",
+        cta_portfolio: "Voir mes projets",
+        cta_cv: "Voir mon CV",
+        cta_contact: "Me contacter",
 
-        competences_tech_uiux: "Concevoir des expériences utiles",
-        titre_competences_relation: "Compétences Relationnelles",
-        category1: "Travail d'équipe",
-        category2: "Résolution de problèmes",
-        category3: "ADAPTABILITÉ",
-        category4: "CURIOSITÉ",
-        competences_relation_equipe_desc: "Communication claire, écoute active et collaboration avec les équipes produit, design et développement.",
-        competences_relation_creatif_desc: "Transformer des besoins et contraintes complexes en solutions simples, cohérentes et réalisables.",
-        competences_relation_polyvalent_desc: "Capacité à intervenir de la réflexion UX jusqu'à l'interface finale, tout en comprenant les enjeux techniques liés à son implémentation.",
-        competences_relation_curieux_desc: "Veille constante autour de l'UX, de l'accessibilité, des nouvelles technologies et des usages de l'IA appliqués au design.",
-        titre_accueil_langues: "Langues",
-        langue_fr: "Français (Natif)",
-        langue_en: "Anglais (B2)",
-        langue_fr_desc: "Rédaction & communication professionnelle.",
-        langue_en_desc: "Tech, documentation & réunions internationales.",
+        titre_projets_phares: "Projets sélectionnés",
+        projet_axis_type: "Poste actuel · Web & Mobile",
+        projet_axis_role: "Rôle : Web Designer & Chargé de communication",
+        projet_axis_desc: "Site vitrine, espace client et intranet conçus sur Figma, ainsi que l'identité visuelle et les réseaux sociaux, pour un spécialiste de la logistique Europe ↔ Afrique.",
+        projet_axis_tag1: "Parcours utilisateurs",
+        projet_axis_tag2: "Composants réutilisables",
+        projet_axis_tag3: "Identité visuelle",
+        projet_rewind_type: "Application mobile · Google Play",
+        projet_rewind_role: "Rôle : Conception & développement",
+        projet_rewind_desc: "Application de suivi de films, séries et jeux, conçue et développée de bout en bout : de l'architecture de l'information à la publication sur le store.",
+        projet_rewind_tag1: "Design System",
+        projet_rewind_tag2: "React Native",
+        projet_rewind_tag3: "IA dans le process",
+        projet_ironcat_type: "International · Vilnius",
+        projet_ironcat_role: "Rôle : UI/UX Designer & Web Developer",
+        projet_ironcat_desc: "Interfaces web et parcours fonctionnels conçus avec une équipe internationale de développeurs, en itérations Agiles, de la maquette à l'implémentation.",
+        projet_ironcat_tag1: "Agile",
+        projet_ironcat_tag2: "Maquettes HD",
+        projet_ironcat_tag3: "Plateforme VR",
+        projet_startup_type: "Freelance · Refonte UX/UI",
+        projet_startup_title: "KASPEREO · REFONTE UX/UI",
+        projet_startup_role: "Rôle : UI/UX Designer",
+        projet_startup_desc: "Analyse des irritants puis refonte des interfaces : ergonomie, lisibilité, navigation et bibliothèque de composants réutilisables.",
+        projet_startup_tag1: "Audit UX",
+        projet_startup_tag2: "Figma",
+        projet_startup_tag3: "Design System",
+        cta_voir_etude: "Voir l'étude de cas →",
+        cta_voir_experience: "Voir l'expérience →",
+        cta_voir_experiences: "Toutes mes expériences",
+        cta_voir_mobile: "Applications mobiles",
+        cta_voir_projets_design: "Autres projets UX/UI",
+        showcase_intro: "Des sites web et des applications mobiles : voici un aperçu des interfaces que je conçois, de la maquette Figma à la mise en ligne.",
+        showcase_l1: "Axis Import · Site web",
+        showcase_l2: "Rewind · Application mobile",
+        showcase_l3: "PetCare · Application mobile",
+
+        titre_demarche: "Ma démarche",
+        demarche_1_desc: "Comprendre les utilisateurs, les objectifs de l'entreprise et les contraintes avant de dessiner quoi que ce soit.",
+        demarche_1_ex: "Ex. : refonte de Kaspereo →",
+        demarche_1_title: "01 · Comprendre",
+        demarche_2_title: "02 · Concevoir",
+        demarche_3_title: "03 · Livrer",
+        demarche_4_title: "04 · Améliorer",
+        demarche_2_desc: "User flows, wireframes, prototypes interactifs et maquettes haute fidélité sur Figma, appuyés sur un Design System.",
+        demarche_2_ex: "Ex. : Axis Import →",
+        demarche_3_desc: "Spécifications claires pour les développeurs, et intégration moi-même lorsque c'est utile.",
+        demarche_3_ex: "Ex. : Rewind →",
+        demarche_4_desc: "Tests, recette et itérations à partir des retours des utilisateurs et de l'équipe.",
+        demarche_4_ex: "Ex. : Sud Trading Company →",
+
+        titre_video: "CV Vidéo",
+        video_intro: "Découvrez mon profil en moins de 90 secondes.",
+
+        titre_competences_tech: "Compétences techniques",
         titre_accueil_logiciels: "Outils & Logiciels",
         workflow_ia_title: "Workflow IA",
-        titre_accueil_passions: "Passions",
-        passions_sports: "Sports",
-        passions_voyages: "Voyages",
-        passions_entrepeunariat: "Entrepreneuriat",
-        passions_lecture: "Lecture",
-        passions_jeuxvideos: "Jeux vidéo",
+        comp_ux_1: "Analyse des besoins & des usages",
+        comp_ux_2: "Parcours utilisateurs & user flows",
+        comp_ux_3: "Architecture de l'information",
+        comp_ux_4: "Wireframes & prototypes",
+        comp_ux_5: "Tests utilisateurs & itérations",
+        comp_ui_2: "Composants réutilisables",
+        comp_ui_3: "Interfaces web & mobiles",
+        comp_ui_5: "Accessibilité",
+        comp_tech_title: "TECHNIQUE & IA",
+        comp_tech_4: "Prototypage assisté par l'IA",
+        comp_tools_title: "MÉTHODE",
+        comp_com_1: "Identité visuelle & charte graphique",
+        comp_com_2: "Réseaux sociaux & planning éditorial",
+        comp_com_3: "Création de contenus",
+        comp_com_4: "Supports print & digitaux",
+        comp_tools_1: "Équipes pluridisciplinaires",
+        comp_tools_2: "Collaboration avec les développeurs",
+        comp_tools_4: "Méthodes Agiles",
+        comp_tools_5: "Spécifications & recette",
+        game_design_bridge: "Mon parcours a débuté dans le Game & Level Design : playtests, parcours interactifs et itérations à partir des observations, une approche que j'applique aujourd'hui aux produits digitaux.",
 
-        passions_sports_description: "Discipline, énergie, équilibre au quotidien.",
-        passions_voyages_description: "Ouverture, découverte & curiosité du monde.",
-        passions_entrepreneuriat_description: "Créer de la valeur utile et concrète.",
-        passions_lecture_description: "Apprentissage continu & réflexion.",
-        passions_jeuxvideos_description: "Game design, narration & expérience interactive.",
+        titre_accueil_certifications: "Langues & certifications",
+        langue_fr: "Français",
+        langue_fr_desc: "Langue maternelle",
+        langue_en: "Anglais (B2)",
+        langue_en_desc: "Maîtrise professionnelle",
+        langue_es: "Espagnol",
+        langue_es_desc: "Niveau élémentaire",
+        certifs_ia: "Également : Certifications intelligence artificielle (Google · Coursera, 2025) · Elements of AI (Université d'Helsinki, 2025).",
 
-        titre_accueil_certifications: "Certifications",
         titre_accueil_moncv: "Mon CV",
         label_cv_fr: "Voir mon CV (FR)",
         label_cv_en: "See my resume (EN)",
-        footer: "©" + new Date().getFullYear() + " Thomas Houdard · Tous droits réservés",
-        cta_cv: "Voir mon CV",
-        cta_contact: "Me contacter",
-        cta_portfolio: "Voir mes projets UX/UI"
+        footer: "©" + new Date().getFullYear() + " Thomas Houdard · Tous droits réservés"
       },
       en: {
         menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
-        presentation_hero: "UI/UX & PRODUCT DESIGNER · FRONT-END",
-        presentation_title: "I design digital experiences that are clear, intuitive and realistic to build.",
-        presentation_1:
-          "UI/UX & Product Designer, I turn user and business needs into interfaces that are simple, coherent and engaging. My background, which started in Game & Level Design, still shapes how I think about systems and interactive experiences today.",
-        presentation_2:
-          "My Front-End culture helps me design realistic solutions and collaborate more closely with technical teams, whether as a freelancer or within a product team. Available for ambitious projects, I'd be glad to talk.",
-        titre_projets_phares: "Recent projects",
-        projet_moviepass_type: "Product Design · UX/UI",
-        projet_moviepass_role: "Role: UI & UX Designer",
-        projet_moviepass_desc: "UI/UX · Redesign of a cinema booking flow, focused on user experience.",
-        projet_moviepass_tag1: "Research",
-        projet_moviepass_tag2: "Wireframes",
-        projet_moviepass_tag3: "Design System",
-        projet_ironcat_type: "Professional experience · UX/UI & Front-End",
-        projet_ironcat_role: "Role: UI/UX Designer & Web Developer",
-        projet_ironcat_desc: "International experience · UI/UX design & web development at a studio in Vilnius.",
-        projet_ironcat_tag1: "UI/UX Design",
-        projet_ironcat_tag2: "Front-End",
-        projet_ironcat_tag3: "VR Platform",
-        projet_searecovery_type: "Freelance · UX/UI & WordPress",
-        projet_searecovery_role: "Role: UI/UX Designer",
-        projet_searecovery_desc: "Freelance · UX/UI redesign and WordPress integration of a premium digital experience.",
-        projet_searecovery_tag1: "UX/UI Redesign",
-        projet_searecovery_tag2: "Figma",
-        projet_searecovery_tag3: "WordPress",
-        cta_voir_projet: "View project →",
-        cta_voir_experience: "View experience →",
-        cta_voir_projets_design: "View UX/UI projects",
-        cta_voir_projets_dev: "View Dev projects",
-        video_intro: "Discover my profile in under 90 seconds.",
-        titre_video: "Video Resume",
-        titre_competences_tech: "Technical Skills",
-        competences_tech_uiux_architecture: "Information Architecture",
-        competences_tech_uiux_audit: "Wireframing",
-        competences_tech_uiux_prototypage: "Prototyping",
-        competences_tech_uiux_interaction: "Usability Testing",
-        category_front_end: "Transforming user journeys into interfaces",
-        category_back_end: "Understanding the technical reality",
-        category_front_end_responsive: "Responsive Design",
-        category_git: "Git",
-        category_cms: "WordPress · Shopify",
-        category_ai: "AI-assisted workflows",
-        game_design_bridge: "My background also includes Game & Level Design (systems, interactions, player experience) — a practice that still shapes how I approach digital products today.",
+        presentation_hero: "UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATIONS OFFICER — MONTPELLIER, FRANCE",
+        presentation_title: "I design websites and apps that are clear, useful and realistic to build.",
+        presentation_1: "From user research to the final interface, I turn user and business needs into simple journeys and consistent interfaces, on the web and on mobile. I also handle brand identity and digital communication.",
+        presentation_2: "My technical background (HTML/CSS, Angular, React Native) lets me work hand in hand with developers and propose realistic solutions. Available for freelance projects, and open to an in-house role.",
+        cta_portfolio: "View my projects",
+        cta_cv: "View my resume",
+        cta_contact: "Contact me",
 
-        competences_tech_uiux: "Designing useful experiences",
-        titre_competences_relation: "Relational Skills",
-        competences_relation_equipe: "Team Spirit",
-        category1: "Teamwork",
-        category2: "Problem Solving",
-        category3: "Adaptability",
-        category4: "Curiosity",
-        competences_relation_creatif: "Creative",
-        competences_relation_polyvalent: "Versatile",
-        competences_relation_curieux: "Curious",
-        competences_relation_equipe_desc: "Clear communication, active listening, and collaboration with product, design, and development teams.",
-        competences_relation_creatif_desc: "Transforming complex needs and constraints into simple, coherent, and feasible solutions.",
-        competences_relation_polyvalent_desc: "Ability to contribute from UX thinking to the final interface, while understanding the technical challenges related to its implementation.",
-        competences_relation_curieux_desc: "Constantly keeping up with UX, accessibility, new technologies, and AI applications in design.",
-        titre_accueil_langues: "Languages",
-        langue_fr: "French (Native)",
-        langue_en: "English (B2)",
-        langue_fr_desc: "Professional writing & communication.",
-        langue_en_desc: "Tech, documentation & international meetings.",
+        titre_projets_phares: "Selected work",
+        projet_axis_type: "Current role · Web & Mobile",
+        projet_axis_role: "Role: Web Designer & Communications Officer",
+        projet_axis_desc: "Website, customer portal and intranet designed in Figma, plus brand identity and social media, for a Europe ↔ Africa logistics specialist.",
+        projet_axis_tag1: "User journeys",
+        projet_axis_tag2: "Reusable components",
+        projet_axis_tag3: "Visual identity",
+        projet_rewind_type: "Mobile app · Google Play",
+        projet_rewind_role: "Role: Design & development",
+        projet_rewind_desc: "A tracking app for movies, series and games, designed and built end to end: from information architecture to store release.",
+        projet_rewind_tag1: "Design System",
+        projet_rewind_tag2: "React Native",
+        projet_rewind_tag3: "AI in the process",
+        projet_ironcat_type: "International · Vilnius",
+        projet_ironcat_role: "Role: UI/UX Designer & Web Developer",
+        projet_ironcat_desc: "Web interfaces and functional flows designed with an international team of developers, in Agile iterations, from mockup to implementation.",
+        projet_ironcat_tag1: "Agile",
+        projet_ironcat_tag2: "High-fidelity mockups",
+        projet_ironcat_tag3: "VR Platform",
+        projet_startup_type: "Freelance · UX/UI redesign",
+        projet_startup_title: "KASPEREO · UX/UI REDESIGN",
+        projet_startup_role: "Role: UI/UX Designer",
+        projet_startup_desc: "Pain-point analysis followed by an interface redesign: usability, readability, navigation and a library of reusable components.",
+        projet_startup_tag1: "UX audit",
+        projet_startup_tag2: "Figma",
+        projet_startup_tag3: "Design System",
+        cta_voir_etude: "View case study →",
+        cta_voir_experience: "View experience →",
+        cta_voir_experiences: "All my experience",
+        cta_voir_mobile: "Mobile apps",
+        cta_voir_projets_design: "More UX/UI projects",
+        showcase_intro: "Websites and mobile apps: a glimpse of the interfaces I design, from Figma mockup to launch.",
+        showcase_l1: "Axis Import · Website",
+        showcase_l2: "Rewind · Mobile app",
+        showcase_l3: "PetCare · Mobile app",
+
+        titre_demarche: "How I work",
+        demarche_1_desc: "Understanding users, business goals and constraints before drawing anything.",
+        demarche_1_ex: "E.g. Kaspereo redesign →",
+        demarche_1_title: "01 · Understand",
+        demarche_2_title: "02 · Design",
+        demarche_3_title: "03 · Deliver",
+        demarche_4_title: "04 · Improve",
+        demarche_2_desc: "User flows, wireframes, interactive prototypes and high-fidelity mockups in Figma, built on a Design System.",
+        demarche_2_ex: "E.g. Axis Import →",
+        demarche_3_desc: "Clear specifications for developers, and hands-on integration when it helps.",
+        demarche_3_ex: "E.g. Rewind →",
+        demarche_4_desc: "Testing, QA and iterations based on feedback from users and the team.",
+        demarche_4_ex: "E.g. Sud Trading Company →",
+
+        titre_video: "Video Resume",
+        video_intro: "Discover my profile in under 90 seconds.",
+
+        titre_competences_tech: "Technical Skills",
         titre_accueil_logiciels: "Tools & Software",
         workflow_ia_title: "AI Workflow",
-        titre_accueil_passions: "Hobbies",
-        passions_sports: "Sports",
-        passions_voyages: "Travel",
-        passions_entrepeunariat: "Entrepreneurship",
-        passions_lecture: "Reading",
-        passions_jeuxvideos: "Video Games",
+        comp_ux_1: "Business & user needs analysis",
+        comp_ux_2: "User journeys & user flows",
+        comp_ux_3: "Information architecture",
+        comp_ux_4: "Wireframes & prototypes",
+        comp_ux_5: "User testing & iterations",
+        comp_ui_2: "Reusable components",
+        comp_ui_3: "Web & mobile interfaces",
+        comp_ui_5: "Accessibility",
+        comp_tech_title: "TECH & AI",
+        comp_tech_4: "AI-assisted prototyping",
+        comp_tools_title: "METHOD",
+        comp_com_1: "Brand identity & guidelines",
+        comp_com_2: "Social media & editorial calendar",
+        comp_com_3: "Content creation",
+        comp_com_4: "Print & digital materials",
+        comp_tools_1: "Cross-functional teams",
+        comp_tools_2: "Working with developers",
+        comp_tools_4: "Agile methods",
+        comp_tools_5: "Specifications & QA",
+        game_design_bridge: "My background started in Game & Level Design: playtests, interactive journeys and iterating from observation, an approach I now bring to digital products.",
 
-        passions_sports_description: "Discipline, energy, balance in daily life.",
-        passions_voyages_description: "Openness, discovery & curiosity about the world.",
-        passions_entrepreneuriat_description: "Creating useful and concrete value.",
-        passions_lecture_description: "Continuous learning & reflection.",
-        passions_jeuxvideos_description: "Game design, storytelling & interactive experience.",
+        titre_accueil_certifications: "Languages & certifications",
+        langue_fr: "French",
+        langue_fr_desc: "Native",
+        langue_en: "English (B2)",
+        langue_en_desc: "Professional proficiency",
+        langue_es: "Spanish",
+        langue_es_desc: "Elementary",
+        certifs_ia: "Also: Artificial Intelligence certifications (Google · Coursera, 2025) · Elements of AI (University of Helsinki, 2025).",
 
-        titre_accueil_certifications: "Certifications",
         titre_accueil_moncv: "My Resume",
         label_cv_fr: "View CV (FR)",
         label_cv_en: "View Resume (EN)",
-        footer: "©" + new Date().getFullYear() + " Thomas Houdard · All rights reserved",
-        cta_cv: "View my resume",
-        cta_contact: "Contact me",
-        cta_portfolio: "View my UX/UI projects"
+        footer: "©" + new Date().getFullYear() + " Thomas Houdard · All rights reserved"
       }
     };
   </script>

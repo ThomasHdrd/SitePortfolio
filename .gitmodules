@@ -1,0 +1,9 @@
+[submodule "jeuduserpent"]
+	path = jeuduserpent
+	url = https://github.com/ThomasHdrd/snake_game_JS.git
+[submodule "top5acteurs"]
+	path = top5acteurs
+	url = https://github.com/ThomasHdrd/Top5MeilleursActeurs.git
+[submodule "voyage"]
+	path = voyage
+	url = https://github.com/ThomasHdrd/websitevoyage-HTML-CSS.git

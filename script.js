@@ -47,8 +47,8 @@ document.querySelectorAll("footer").forEach((footer) => {
 
 //     // Map des liens CV (au cas où tu en changes plus tard)
 //     const cvLinks = {
-//         fr: "cv/CV_Thomas_Houdard.pdf",
-//         en: "cv/Resume_Thomas_Houdard.pdf"
+//         fr: "cv/CV2027_ThomasHoudard_Designer_FR.pdf",
+//         en: "cv/Resume2027_ThomasHoudard_Designer.pdf"
 //     };
 
 //     // Fonction pour charger les traductions
@@ -459,7 +459,7 @@ burger.addEventListener("click", () => {
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 
     // Prefetch CV
-    ["cv/CV_Thomas_Houdard.pdf", "cv/Resume_Thomas_Houdard.pdf"].forEach((url) => {
+    ["cv/CV2027_ThomasHoudard_Designer_FR.pdf", "cv/Resume2027_ThomasHoudard_Designer.pdf"].forEach((url) => {
       const link = document.createElement("link");
       link.rel = "prefetch";
       link.href = url;

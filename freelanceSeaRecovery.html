@@ -12,7 +12,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <style>
     /* SEA RECOVERY — thème "Océan profond" (scopé à cette page) */
@@ -76,6 +77,7 @@
     }
   </style>
   <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
 </head>
 <body class="searecovery-v2">
   <nav>
@@ -83,7 +85,7 @@
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -142,14 +144,34 @@
         </div>
       </div>
 
-      <div class="video-wrap" style="align-self:start">
-        <div class="proto-wrap">
-          <div class="gallery">
-            <img class="sea-hero-image" loading="eager" src="images/freelance/img_hero.png" />
+      <div class="showcase fl-showcase one-phone" style="align-self:center">
+        <div class="stage">
+          <div class="device browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>Sea Recovery</span></div>
+            <div class="screen"><img class="autoscroll" src="images/freelance/showcase/sea_desktop.webp" alt="Site Sea Recovery, version ordinateur"></div>
           </div>
+          <div class="device phone phone-a">
+            <div class="screen"><img class="autoscroll" src="images/freelance/showcase/sea_mobile.webp" alt="Site Sea Recovery, version mobile"></div>
+          </div>
+        </div>
+        <div class="fig-cursor" aria-hidden="true">
+          <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.9L6.5 18z" fill="#e56c6c" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>Thomas</span>
         </div>
       </div>
     </section>
+
+    <!-- EN BREF -->
+    <section class="reveal tldr-wrap">
+      <span class="tldr-title" data-key="tldr_title">En bref</span>
+      <dl class="tldr">
+          <div><dt data-key="tldr_l1">Enjeu</dt><dd data-key="freelanceSeaRecovery_tldr_1">Trouver l’équilibre entre une esthétique luxueuse et une communication rassurante, pour un centre privé de rétablissement à la clientèle internationale.</dd></div>
+          <div><dt data-key="tldr_l2">Mon rôle</dt><dd data-key="freelanceSeaRecovery_tldr_2">UI/UX designer et intégrateur WordPress, seul sur le projet.</dd></div>
+          <div><dt data-key="tldr_l3">Cadre</dt><dd data-key="freelanceSeaRecovery_tldr_3">Test technique de recrutement · juillet 2026 · grande liberté créative sur la page d’accueil.</dd></div>
+          <div><dt data-key="tldr_l4">Livrables</dt><dd data-key="freelanceSeaRecovery_tldr_4">Fondations visuelles · wireframes et maquettes haute fidélité (Figma), ordinateur et mobile · intégration WordPress responsive mise en ligne.</dd></div>
+      </dl>
+    </section>
+
 
     <section class="reveal" id="contexte">
       <div class="section-header">
@@ -385,15 +407,18 @@
         <a class="project-nav-all btn btn-outline" href="freelance.html" data-key="nav_all">Voir toutes mes missions freelance</a>
         <a class="project-nav-link next" href="freelanceStartup.html" style="border-left:3px solid #8b5cf6">
           <span class="project-nav-label" data-key="nav_next">Projet suivant →</span>
-          <span class="project-nav-name">Startup Redesign</span>
+          <span class="project-nav-name">Kaspereo</span>
         </a>
       </div>
     </section>
 
     <!-- CTA SECONDAIRE -->
     <section class="reveal" style="text-align:center;padding:2.5rem 1rem">
-      <h2 style="margin-bottom:.6rem;font-size:1.3rem" data-key="nav_cta_title">Vous avez un projet similaire ?</h2>
-      <a href="TravaillerAvecMoi.html" class="btn btn-primary" data-key="nav_cta_button">Parler de mon projet</a>
+      <h2 style="margin-bottom:.9rem;font-size:1.3rem" data-key="nav_cta_title">Ce projet vous parle ? Échangeons sur un poste.</h2>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-primary" data-key="nav_cta_button">Me contacter</a>
+        <a href="cv/CV2027_ThomasHoudard_Designer_FR.pdf" target="_blank" rel="noopener" data-cv class="btn btn-outline" data-key="nav_cta_cv">Voir mon CV</a>
+      </div>
     </section>
   </main>
 
@@ -413,6 +438,15 @@
   <script>
     const translations = {
       fr: {
+        tldr_title: "En bref",
+        tldr_l1: "Enjeu",
+        tldr_l2: "Mon rôle",
+        tldr_l3: "Cadre",
+        tldr_l4: "Livrables",
+        freelanceSeaRecovery_tldr_1: "Trouver l’équilibre entre une esthétique luxueuse et une communication rassurante, pour un centre privé de rétablissement à la clientèle internationale.",
+        freelanceSeaRecovery_tldr_2: "UI/UX designer et intégrateur WordPress, seul sur le projet.",
+        freelanceSeaRecovery_tldr_3: "Test technique de recrutement · juillet 2026 · grande liberté créative sur la page d’accueil.",
+        freelanceSeaRecovery_tldr_4: "Fondations visuelles · wireframes et maquettes haute fidélité (Figma), ordinateur et mobile · intégration WordPress responsive mise en ligne.",
         menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi", footer: "©2026 Thomas Houdard · Tous droits réservés",
         sea_badge: "Test technique", sea_hero_sub: "UX/UI Design & WordPress", sea_hero_title: "Sea Recovery — Refonte d’une expérience digitale premium", sea_hero_p1: "Sea Recovery est un centre privé de rétablissement situé dans le sud de l’Espagne, destiné à une clientèle internationale recherchant discrétion, accompagnement sur mesure et excellence.", sea_hero_p2: "Dans le cadre d’un test de recrutement, j’ai repensé la page d’accueil afin de créer une expérience plus moderne, rassurante et haut de gamme, puis je l’ai intégrée sous WordPress en versions desktop et mobile.", sea_meta_role: "UI/UX Designer & WordPress Developer", sea_meta_date: "Juillet 2026", sea_meta_duration: "Projet individuel", badge_uxui: "<span class='dot'></span>UI/UX Design", badge_figma: "<span class='dot'></span>Figma", badge_wordpress: "<span class='dot'></span>WordPress", badge_responsive: "<span class='dot'></span>Responsive", cta_see_process: "Voir ma démarche", cta_see_site: "Voir le site réalisé", sea_side_note: "Aperçu du processus Figma : fondations, wireframes et maquettes haute fidélité desktop/mobile.",
         sea_context_title: "Contexte & objectif", sea_context_brand: "Sea Recovery", sea_context_p1: "La marque évolue dans un univers sensible où la confiance, la confidentialité et la qualité de l’accompagnement doivent être perceptibles dès les premières secondes.", sea_context_p2: "La page devait transmettre un positionnement premium tout en restant humaine, calme et facile à parcourir pour une audience internationale.", sea_context_brief: "Le brief", sea_context_brief1: "Repenser visuellement la page d’accueil avec une grande liberté créative.", sea_context_brief2: "Créer une proposition claire, moderne et cohérente avec un service haut de gamme.", sea_context_brief3: "Livrer une expérience responsive sous WordPress, avec une proposition Figma complète.",
@@ -428,9 +462,18 @@
         sea_tools_title: "Logiciels utilisés", sea_tool_figma_title: "UX/UI DESIGN", sea_tool_figma_desc: "Fondations visuelles, wireframes, maquettes haute fidélité et préparation des assets.", sea_tool_wordpress_title: "INTÉGRATION WEB", sea_tool_wordpress_desc: "Construction de la page, adaptation responsive et publication de la démonstration.",
         sea_result_title: "Résultat", sea_result_1_title: "Une identité premium", sea_result_1_desc: "Une direction artistique calme et distinctive, alignée avec un accompagnement privé haut de gamme.", sea_result_2_title: "Un parcours plus clair", sea_result_2_desc: "Une page structurée autour de la confiance, de la méthode et d’appels à l’action discrets mais visibles.", sea_result_3_title: "Une expérience responsive", sea_result_3_desc: "Un rendu cohérent sur ordinateur et mobile, présenté dans une démonstration WordPress accessible en ligne.",
         sea_site_title: "Découvrir le projet", sea_site_desc: "Explorez la démonstration WordPress responsive de la page d’accueil Sea Recovery et découvrez le rendu final en situation réelle.", sea_site_button: "Voir le site réalisé",
-        nav_prev: "Projet précédent ←", nav_next: "Projet suivant →", nav_all: "Voir toutes mes missions freelance", nav_cta_title: "Vous avez un projet similaire ?", nav_cta_button: "Parler de mon projet"
+        nav_prev: "Projet précédent ←", nav_next: "Projet suivant →", nav_all: "Voir toutes mes missions freelance", nav_cta_title: "Ce projet vous parle ? Échangeons sur un poste.", nav_cta_button: "Me contacter", nav_cta_cv: "Voir mon CV"
       },
       en: {
+        tldr_title: "At a glance",
+        tldr_l1: "Challenge",
+        tldr_l2: "My role",
+        tldr_l3: "Context",
+        tldr_l4: "Deliverables",
+        freelanceSeaRecovery_tldr_1: "Balance a luxurious look with reassuring communication, for a private recovery centre with an international clientele.",
+        freelanceSeaRecovery_tldr_2: "UI/UX designer and WordPress developer, working solo.",
+        freelanceSeaRecovery_tldr_3: "Recruitment design test · July 2026 · wide creative freedom on the home page.",
+        freelanceSeaRecovery_tldr_4: "Visual foundations · wireframes and high-fidelity mockups (Figma), desktop and mobile · responsive WordPress build, published online.",
         menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me", footer: "©2026 Thomas Houdard · All rights reserved",
         sea_badge: "Recruitment test", sea_hero_sub: "UX/UI Design & WordPress", sea_hero_title: "Sea Recovery — Redesigning a premium digital experience", sea_hero_p1: "Sea Recovery is a private recovery centre in Southern Spain for international clients seeking discretion, personalised care and excellence.", sea_hero_p2: "As part of a recruitment test, I redesigned the homepage to create a more modern, reassuring and premium experience, then built it in WordPress for desktop and mobile.", sea_meta_role: "UI/UX Designer & WordPress Developer", sea_meta_date: "July 2026", sea_meta_duration: "Individual project", badge_uxui: "<span class='dot'></span>UI/UX Design", badge_figma: "<span class='dot'></span>Figma", badge_wordpress: "<span class='dot'></span>WordPress", badge_responsive: "<span class='dot'></span>Responsive", cta_see_process: "View my process", cta_see_site: "View the live project", sea_side_note: "Figma process overview: foundations, wireframes and desktop/mobile high-fidelity designs.",
         sea_context_title: "Context & objective", sea_context_brand: "Sea Recovery", sea_context_p1: "The brand operates in a sensitive field where trust, confidentiality and quality of care must be clear from the very first seconds.", sea_context_p2: "The page needed to communicate a premium positioning while remaining human, calm and easy to navigate for an international audience.", sea_context_brief: "The brief", sea_context_brief1: "Visually redesign the homepage with broad creative freedom.", sea_context_brief2: "Create a clear, modern proposal aligned with a high-end service.", sea_context_brief3: "Deliver a responsive WordPress experience supported by a complete Figma proposal.",
@@ -446,7 +489,7 @@
         sea_tools_title: "Software used", sea_tool_figma_title: "UX/UI DESIGN", sea_tool_figma_desc: "Visual foundations, wireframes, high-fidelity designs and asset preparation.", sea_tool_wordpress_title: "WEB IMPLEMENTATION", sea_tool_wordpress_desc: "Page construction, responsive adaptation and demo publication.",
         sea_result_title: "Outcome", sea_result_1_title: "A premium identity", sea_result_1_desc: "A calm, distinctive visual direction aligned with high-end private care.", sea_result_2_title: "A clearer journey", sea_result_2_desc: "A page structured around trust, method and understated but visible calls to action.", sea_result_3_title: "A responsive experience", sea_result_3_desc: "A consistent desktop and mobile result presented through an accessible WordPress demo.",
         sea_site_title: "Discover the project", sea_site_desc: "Explore the responsive WordPress demo of the Sea Recovery homepage and see the final design in a real environment.", sea_site_button: "View the live project",
-        nav_prev: "Previous project ←", nav_next: "Next project →", nav_all: "See all my freelance missions", nav_cta_title: "Have a similar project?", nav_cta_button: "Talk about my project"
+        nav_prev: "Previous project ←", nav_next: "Next project →", nav_all: "See all my freelance missions", nav_cta_title: "Like this project? Let’s talk about a role.", nav_cta_button: "Contact me", nav_cta_cv: "View my résumé"
       }
     };
   </script>

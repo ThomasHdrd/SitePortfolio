@@ -352,19 +352,17 @@ nav.scrolled .nav-inner {
 }
 .hero-media {position:relative;}
 .hero-media .ring {
-    position:absolute;inset:0;
-    border:2px dashed #2a3340;
-    border-radius:50%;
-    animation:spin 18s linear infinite;
+    display:none; /* la photo n'est plus ronde : l'anneau en pointillés n'est plus utilisé */
 }
 @keyframes spin {to {transform:rotate(360deg);}}
 .hero-media img {
-    width:340px;aspect-ratio:1/1;
-    object-fit:cover;
-    border-radius:50%;
-    border:4px solid #20262e;
-    box-shadow:0 12px 40px -10px rgba(0,0,0,.7),0 0 0 6px rgba(99,102,241,.15);
-    background:#1a1f26;
+    /* photo entière, sans recadrage */
+    width:320px;height:auto;aspect-ratio:auto;
+    object-fit:contain;
+    border-radius:24px;
+    border:1px solid rgba(242,233,220,.14);
+    box-shadow:0 30px 60px -22px rgba(0,0,0,.85),0 0 70px -12px rgba(50,138,211,.35);
+    background:#000;
     margin:auto;
 }
 .hero-pill {
@@ -3225,3 +3223,178 @@ details p {
         height: 20px;
     }
 }
+
+/* ACCUEIL — lien de carte projet & exemples "Ma démarche" */
+.card-link {
+    margin-top: auto;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--primary-soft);
+}
+.process-example {
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--primary-soft);
+}
+.process-example:hover {
+    color: var(--sand);
+}
+/* Accueil : catégories et exemples toujours sur une ligne */
+.home .card .category {
+    letter-spacing: 0.1em;
+    align-self: flex-start;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.process-example {
+    white-space: nowrap;
+}
+
+/* ---------- « En bref » : résumé d'une étude de cas en 4 cases ---------- */
+.tldr-wrap { margin-top: 2.2rem; }
+.tldr-title {
+    display: block;
+    font-size: .72rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--primary-soft);
+    font-weight: 600;
+    margin-bottom: .8rem;
+}
+.tldr {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: var(--border-soft);
+    border-radius: 18px;
+    background: var(--bg-soft);
+    overflow: hidden;
+}
+.tldr > div { padding: 1.2rem 1.3rem 1.3rem; border-left: var(--border-soft); }
+.tldr > div:first-child { border-left: 0; }
+.tldr dt {
+    font-size: .68rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: .45rem;
+}
+.tldr dd { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--sand); }
+@media (max-width: 960px) {
+    .tldr { grid-template-columns: repeat(2, 1fr); }
+    .tldr > div:nth-child(3) { border-left: 0; }
+    .tldr > div:nth-child(n+3) { border-top: var(--border-soft); }
+}
+@media (max-width: 560px) {
+    .tldr { grid-template-columns: 1fr; }
+    .tldr > div { border-left: 0; }
+    .tldr > div + div { border-top: var(--border-soft); }
+}
+
+/* Catégories des cartes : toujours sur une seule ligne, sur tout le site */
+.card .category,
+.experience-card .category {
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Travailler avec moi : réalisations en 2 × 2 */
+#realisations .grid.cards.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) {
+    #realisations .grid.cards.cols-2 { grid-template-columns: 1fr; }
+}
+#realisations .card img[src*="site-vitrine-desktop"] { object-position: 50% 0; }
+
+/* Bandeau « Vous recrutez ? » (parcours secondaire) */
+.recruit-band {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    padding: 1.4rem 1.6rem;
+    border: var(--border-soft);
+    border-radius: 18px;
+    background: var(--bg-soft);
+}
+.recruit-band-text { flex: 1 1 380px; text-align: left; }
+.recruit-band-text h3 { margin: 0 0 .35rem; }
+.recruit-band-text p { margin: 0; color: var(--text-dim); }
+.recruit-band-actions { display: flex; gap: .7rem; flex-wrap: wrap; }
+.recruit-band-actions .btn { margin-top: 0; }
+
+/* Tarifs : badge « Recommandé » posé sur le bord de la carte, titres alignés */
+#tarifs .card-featured { overflow: visible; }
+#tarifs .card-featured::before { border-radius: inherit; }
+#tarifs .card-featured .badge-featured {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    white-space: nowrap;
+    z-index: 2;
+    background: var(--primary);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 6px 16px rgba(50, 138, 211, .35);
+}
+
+/* ===== Pages d'offre (commande-*.html) ===== */
+.offer-back {
+    display: inline-block;
+    margin-bottom: .9rem;
+    font-size: .8rem;
+    letter-spacing: .04em;
+    color: var(--text-dim);
+    text-decoration: none;
+    transition: color var(--trans);
+}
+.offer-back:hover { color: var(--sand); }
+.offer-proof {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+    gap: 1.2rem;
+}
+.offer-proof-card {
+    display: grid;
+    grid-template-columns: minmax(0, 42%) 1fr;
+    gap: 1.2rem;
+    align-items: center;
+    padding: 1rem;
+    background: var(--bg-soft);
+    border: var(--border-soft);
+    border-radius: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform var(--trans), border-color var(--trans), box-shadow var(--trans);
+}
+.offer-proof-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(242, 233, 220, 0.2);
+    box-shadow: var(--shadow-soft);
+}
+.offer-proof-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: 50% 0;
+    border-radius: 10px;
+}
+.offer-proof-card h3 { font-size: 15px; color: var(--sand); margin: .4rem 0 .35rem; }
+.offer-proof-card p { font-size: 14px; color: var(--text-dim); margin: 0 0 .6rem; }
+.offer-proof-link { font-size: .8rem; font-weight: 600; color: var(--accent); }
+.offer-proof-card:only-child { max-width: 760px; }
+.form-reassure { margin: -.3rem 0 0; text-align: center; font-size: .8rem; color: var(--text-dim); }
+@media (max-width: 560px) {
+    .offer-proof-card { grid-template-columns: 1fr; }
+}
+
+/* Aucun défilement horizontal parasite sur mobile (ex. étiquette du curseur animé) */
+html, body { overflow-x: clip; }

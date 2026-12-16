@@ -11,9 +11,11 @@
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css?v=1" />
+<link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
 <link rel="icon" type="image/png" href="images/favicon.png" />
 <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
 </head>
 <body>
 <nav>
@@ -21,7 +23,7 @@
         <div class="brand">
             <div class="brand-title">
                 <h3>Thomas Houdard</h3>
-                <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+                <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
             </div>
         </div>
         <div class="burger" id="burger"><span></span></div>
@@ -50,6 +52,7 @@
     <!-- HERO -->
     <section class="hero reveal">
         <div class="hero-intro">
+                <a href="TravaillerAvecMoi.html#tarifs" class="offer-back" data-key="back_offers">← Toutes les offres</a>
             <p class="hero-sub" data-key="pack_banner">UX/UI · Optimisation · Amélioration continue</p>
             <h1 data-key="pack_title">Améliorez votre site sans forcément tout refaire.</h1>
             <p data-key="pack_pres_tagline"></p>
@@ -129,6 +132,31 @@
     </section>
 
     <!-- ESTIMATION -->
+    <section class="reveal" id="exemple">
+        <div class="section-header"><h2 data-key="proof_title"></h2><div class="bar"></div></div>
+        <div class="offer-proof">
+            <a class="offer-proof-card" href="freelanceStartup.html">
+                <img src="images/freelance/miniature_startup1.png" alt="Kaspereo, refonte UX/UI d'un back-office" loading="lazy">
+                <div>
+                    <span class="category" data-key="proof_kas_cat"></span>
+                    <h3 data-key="proof_kas_t"></h3>
+                    <p data-key="proof_kas_d"></p>
+                    <span class="offer-proof-link" data-key="proof_cta"></span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="reveal" id="deroulement">
+        <div class="section-header"><h2 data-key="steps_title"></h2><div class="bar"></div></div>
+        <div class="process-grid offer-steps">
+            <div class="process-step"><span class="step-number">01</span><h3 data-key="step1_t"></h3><p data-key="step1_d"></p></div>
+            <div class="process-step"><span class="step-number">02</span><h3 data-key="step2_t"></h3><p data-key="step2_d"></p></div>
+            <div class="process-step"><span class="step-number">03</span><h3 data-key="step3_t"></h3><p data-key="step3_d"></p></div>
+            <div class="process-step"><span class="step-number">04</span><h3 data-key="step4_t"></h3><p data-key="step4_d"></p></div>
+        </div>
+    </section>
+
     <section class="reveal section-estimate" id="estimate" aria-labelledby="estimate-title" style="width:100%;padding-top:2rem">
         <div class="section-header">
             <h2 id="estimate-title" data-key="estimate_title">Estimation indicative</h2>
@@ -136,7 +164,7 @@
         </div>
         <div class="estimation-options" style="display:grid;gap:1rem;width:100%">
             <fieldset style="border:0;padding:0;margin:0;display:grid;gap:.75rem">
-                <legend class="visually-hidden">Précisions sur votre besoin</legend>
+                <legend class="visually-hidden" data-key="est_legend">Précisions sur votre besoin</legend>
 
                 <div class="estimation-container" style="display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;padding:.85rem 1rem;border:1px solid var(--border-soft);border-radius:12px;background:var(--bg-soft)">
                     <label class="estimation-option" style="display:flex;gap:.6rem;align-items:center;flex:1;min-width:240px;cursor:pointer">
@@ -181,7 +209,8 @@
                 <input type="hidden" name="estimation_total" id="estimation_total">
                 <input type="hidden" name="_subject" value="Demande — Optimisation UX/UI">
                 <input type="hidden" name="_next" value="https://thomashoudard.com/merci.html">
-                <button type="submit" class="btn btn-primary" data-key="form_submit" style="height:52px;font-size:.85rem;letter-spacing:.5px">Demander cette optimisation</button>
+                <button type="submit" class="btn btn-primary" data-key="form_submit" style="height:52px;font-size:.85rem;letter-spacing:.5px">Demander un devis</button>
+                <p class="form-reassure" data-key="form_reassure"></p>
             </form>
         </article>
     </section>
@@ -203,6 +232,30 @@
 <script>
 const translations = {
     fr: {
+est_legend:"Précisions sur votre besoin",
+back_offers:"← Toutes les offres",
+steps_title:"Comment ça se passe ?",
+step1_t:"Votre demande",
+step1_d:"Vous décrivez votre besoin dans le formulaire ci-dessous, avec l'estimation indicative.",
+step2_t:"Un échange",
+step2_d:"Je reviens vers vous pour en discuter (email, appel ou visio) et préciser le périmètre.",
+step3_t:"Un devis clair",
+step3_d:"Vous recevez un devis détaillé : livrables, prix et planning. Sans engagement.",
+step4_t:"La réalisation",
+step4_d:"J'avance avec des points d'étape réguliers pour valider chaque étape avec vous.",
+proof_title:"Un exemple concret",
+proof_title_n:"Exemples concrets",
+proof_cta:"Voir l'étude de cas →",
+proof_kas_cat:"Mission freelance",
+proof_kas_t:"Kaspereo · Refonte UX/UI d'un back-office",
+proof_kas_d:"Audit de l'interface existante, identification des points de friction, design system documenté et prototype Figma cliquable.",
+proof_axis_cat:"Réalisé en entreprise",
+proof_axis_t:"Axis Import · Site vitrine & espace client",
+proof_axis_d:"Identité visuelle, site vitrine et espace client d'une entreprise de logistique, pensés pour le desktop et le mobile.",
+proof_acu_cat:"Projet personnel",
+proof_acu_t:"Au Comptoir Urbain · Site de restaurant",
+proof_acu_d:"Identité visuelle et site complet conçus et mis en ligne de A à Z, avec la réservation accessible sur chaque page.",
+form_reassure:"Devis gratuit et sans engagement · Je vous réponds personnellement par email.",
         menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
         footer:"©"+new Date().getFullYear()+" Thomas Houdard · Tous droits réservés",
 
@@ -258,9 +311,33 @@ const translations = {
         form_email_placeholder:"votre@email.com",
         form_message:"Votre message",
         form_message_placeholder:"Décrivez la page ou le parcours à améliorer…",
-        form_submit:"Demander cette optimisation"
+        form_submit:"Demander un devis"
     },
     en: {
+est_legend:"Details about your needs",
+back_offers:"← All services",
+steps_title:"How does it work?",
+step1_t:"Your request",
+step1_d:"Describe your needs in the form below, along with the indicative estimate.",
+step2_t:"A conversation",
+step2_d:"I get back to you to discuss it (email, call or video) and define the scope.",
+step3_t:"A clear quote",
+step3_d:"You receive a detailed quote: deliverables, price and schedule. No commitment.",
+step4_t:"The work",
+step4_d:"I move forward with regular check-ins so you validate each step.",
+proof_title:"A concrete example",
+proof_title_n:"Concrete examples",
+proof_cta:"View the case study →",
+proof_kas_cat:"Freelance mission",
+proof_kas_t:"Kaspereo · Back-office UX/UI redesign",
+proof_kas_d:"Audit of the existing interface, friction points identified, documented design system and clickable Figma prototype.",
+proof_axis_cat:"In-house work",
+proof_axis_t:"Axis Import · Website & client area",
+proof_axis_d:"Visual identity, showcase website and client area for a logistics company, designed for desktop and mobile.",
+proof_acu_cat:"Personal project",
+proof_acu_t:"Au Comptoir Urbain · Restaurant website",
+proof_acu_d:"Visual identity and full website designed and launched end to end, with booking accessible from every page.",
+form_reassure:"Free, no-commitment quote · I'll reply to you personally by email.",
         menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
         footer:"©"+new Date().getFullYear()+" Thomas Houdard · All rights reserved",
 
@@ -316,7 +393,7 @@ const translations = {
         form_email_placeholder:"you@email.com",
         form_message:"Your message",
         form_message_placeholder:"Describe the page or journey to improve…",
-        form_submit:"Request this optimization"
+        form_submit:"Request a quote"
     }
 };
 </script>

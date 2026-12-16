@@ -1,0 +1,115 @@
+/* ============================================================
+   Études de cas mobiles (Rewind, PetCare) : motion 3D
+   1. Scène de téléphones en éventail (hero)
+   2. Maquettes qui se redressent au scroll
+   3. Écrans qui s'inclinent au survol
+   ============================================================ */
+
+/* 1. Scène hero ------------------------------------------------ */
+.cs-stage {
+    --rx: 6deg;
+    --ry: -10deg;
+    --glow: var(--accent, #328ad3);
+    position: relative;
+    aspect-ratio: 16 / 11;
+    perspective: 1700px;
+    margin: 0;
+}
+.cs-stage::before {           /* halo coloré derrière les téléphones */
+    content: "";
+    position: absolute;
+    inset: 12% 8% 6%;
+    background: radial-gradient(ellipse at 50% 55%, color-mix(in srgb, var(--glow) 38%, transparent), transparent 65%);
+    filter: blur(40px);
+    opacity: .55;
+    pointer-events: none;
+}
+.cs-stage .rig {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--rx)) rotateY(var(--ry));
+    transition: transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+.cs-stage .ph {
+    --x: 0%; --z: 0px; --r: 0deg; --y: 0%; --d: 0s;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20.5%;
+    aspect-ratio: var(--ph-ratio, 9 / 16);
+    border-radius: 24px;
+    border: 5px solid #1b222e;
+    background: #05070b;
+    overflow: hidden;
+    box-shadow:
+        0 50px 90px -35px rgba(0, 0, 0, .85),
+        0 0 0 1px rgba(255, 255, 255, .07);
+    transform: translate(-50%, -50%) translateX(var(--x)) translateY(var(--y)) translateZ(var(--z)) rotateY(var(--r));
+    transition: transform 1.2s cubic-bezier(.2, .85, .2, 1) var(--d), scale .35s ease;
+    animation: csFloat 7s ease-in-out infinite;
+    animation-delay: calc(var(--d) * -6);
+}
+.cs-stage .ph img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: top;
+}
+.cs-stage .ph::after {        /* reflet qui glisse avec l'inclinaison */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, .13) 48%, transparent 60%);
+    transform: translateX(calc(var(--ry) * -6));
+    transition: transform .7s cubic-bezier(.2, .7, .2, 1);
+    pointer-events: none;
+}
+.cs-stage .ph:hover { scale: 1.05; }
+
+/* positions en éventail : les téléphones ne se chevauchent pas,
+   sinon deux écrans inclinés se traversent en 3D (ligne de coupe en dents de scie) */
+.cs-stage .ph:nth-child(1) { --x: -168%; --y: 4%;  --z: 0px;  --r: 14deg;  --d: .05s; }
+.cs-stage .ph:nth-child(2) { --x: -56%;  --y: -4%; --z: 70px; --r: 5deg;   --d: .15s; }
+.cs-stage .ph:nth-child(3) { --x: 56%;   --y: 4%;  --z: 70px; --r: -5deg;  --d: .25s; }
+.cs-stage .ph:nth-child(4) { --x: 168%;  --y: -4%; --z: 0px;  --r: -14deg; --d: .35s; }
+
+/* état fermé : téléphones empilés au centre, avant le déploiement */
+.cs-stage:not(.is-open) .ph {
+    transform: translate(-50%, -50%) translateZ(-120px) rotateY(0deg);
+}
+
+@keyframes csFloat {
+    0%, 100% { translate: 0 0; }
+    50%      { translate: 0 -10px; }
+}
+
+@media (max-width: 600px) {
+    .cs-stage .ph { border-width: 3px; border-radius: 14px; }
+}
+
+/* 2. Maquettes qui se redressent au scroll -------------------- */
+.cs-rise {
+    transform: perspective(1400px) rotateX(calc((1 - var(--p, 1)) * 14deg)) scale(calc(.92 + var(--p, 1) * .08));
+    transform-origin: 50% 100%;
+    opacity: calc(.35 + var(--p, 1) * .65);
+    will-change: transform;
+}
+
+/* 3. Écrans inclinables au survol ----------------------------- */
+.cs-phones figure { perspective: 900px; }
+.cs-phones .ph-tilt {
+    transform: rotateX(calc(var(--ty, 0) * -10deg)) rotateY(calc(var(--tx, 0) * 12deg)) translateZ(0);
+    transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .5s ease;
+}
+.cs-phones .ph-tilt.is-tilting {
+    transition: transform .08s linear, box-shadow .3s ease;
+    box-shadow: 0 30px 60px -25px rgba(0, 0, 0, .8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cs-stage .ph { animation: none; transition: none; }
+    .cs-stage .rig { transition: none; }
+    .cs-rise { transform: none; opacity: 1; }
+}

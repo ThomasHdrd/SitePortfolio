@@ -3,18 +3,30 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Design - UI/UX & Game Design | Thomas Houdard</title>
-    <meta name="description" content="Portfolio UI/UX Design et Game & Level Design de Thomas Houdard : prototypes, interfaces, expériences interactives." />
+    <title>Projets Product & UX/UI | Thomas Houdard</title>
+    <meta name="description" content="Projets Product & UX/UI de Thomas Houdard : refontes, applications, sites e-commerce, du problème au prototype et à l'interface finale." />
     <meta property="og:title" content="Projets Design - Portfolio" />
     <meta property="og:description" content="UI/UX Design · Game & Level Design · Prototypes" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=1" />
+    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
     <link rel="icon" type="image/png" href="images/favicon.png" />
     <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
     <style>
         /* Product & UX/UI — accent identity per project (90% Thomas Houdard / 10% project) */
+        #uxui-projects .card.card-startup { border-top: 3px solid #8b5cf6; }
+        #uxui-projects .card.card-startup .category { color: #c4b5fd; border-color: rgba(139,92,246,.45); }
+        #uxui-projects .card.card-startup:hover { box-shadow: 0 18px 40px rgba(139,92,246,.16); }
+        #uxui-projects .card.card-sea { border-top: 3px solid #0ea5e9; }
+        #uxui-projects .card.card-sea .category { color: #7dd3fc; border-color: rgba(14,165,233,.45); }
+        #uxui-projects .card.card-sea:hover { box-shadow: 0 18px 40px rgba(14,165,233,.16); }
+        /* Projets Game & Level Design repliés par défaut */
+        .game-more > summary { list-style: none; cursor: pointer; display: inline-flex; margin-bottom: 1.4rem; }
+        .game-more > summary::-webkit-details-marker { display: none; }
+        .game-more[open] > summary { opacity: .75; }
         #uxui-projects .card.card-cookbetter { border-top: 3px solid #2f6b3a; }
         #uxui-projects .card.card-cookbetter .category { color: #8fd18a; border-color: rgba(47,107,58,.45); }
         #uxui-projects .card.card-cookbetter:hover { box-shadow: 0 18px 40px rgba(47,107,58,.16); }
@@ -78,7 +90,7 @@
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -111,7 +123,7 @@
                 <h1 data-key="page_title_projets_design">Projets Design</h1>
                 <div class="bar"></div>
             </div>
-            <p color:var(--text-dim)" data-key="page_intro_projets_design">Sélection de projets UI/UX et Game & Level Design montrant processus, intention produit et approche centrée utilisateur.</p>
+            <p style="color:var(--text-dim)" data-key="page_intro_projets_design">Une sélection de produits et expériences digitales montrant ma démarche de conception, de la définition du problème jusqu'au prototype et à l'interface finale.</p>
         </section>
 
         <!-- UI/UX -->
@@ -121,6 +133,30 @@
                 <div class="bar"></div>
             </div>
             <div class="grid cards">
+                <!-- Refonte start-up (freelance) -->
+                <div class="card card-startup">
+                    <img src="images/freelance/miniature_startup1.png" alt="Kaspereo, refonte UX/UI d'un back-office" loading="lazy">
+                    <span class="category" data-key="badge_freelance_refonte">Freelance · Refonte UX/UI</span>
+                    <h3 data-key="design_startup_title">KASPEREO · REFONTE UX/UI</h3>
+                    <h4 class="card-subtitle">Audit UX · Design System</h4>
+                    <p data-key="design_uiux_startup">Analyse des irritants puis refonte des interfaces : ergonomie, lisibilité, navigation et bibliothèque de composants réutilisables.</p>
+                    <div class="tags">
+                        <span class="tag">Figma</span><span class="tag">Design System</span><span class="tag">Responsive</span>
+                    </div>
+                    <a href="freelanceStartup.html" class="btn btn-primary" data-key="button"></a>
+                </div>
+                <!-- Sea Recovery (test technique) -->
+                <div class="card card-sea">
+                    <img src="images/freelance/miniature_searecovery.png" alt="Sea Recovery - refonte UX/UI et WordPress" loading="lazy">
+                    <span class="category" data-key="badge_test_technique">Test technique · UX/UI</span>
+                    <h3>SEA RECOVERY</h3>
+                    <h4 class="card-subtitle">UX/UI Design · WordPress</h4>
+                    <p data-key="design_uiux_sea">Refonte UX/UI et intégration WordPress du site d'une entreprise de récupération de déchets marins, du wireframe à la mise en ligne.</p>
+                    <div class="tags">
+                        <span class="tag">Figma</span><span class="tag">WordPress</span><span class="tag">Responsive</span>
+                    </div>
+                    <a href="freelanceSeaRecovery.html" class="btn btn-primary" data-key="button"></a>
+                </div>
                 <!-- Cook Better -->
                 <div class="card card-cookbetter">
                     <img src="images/design/miniature_cookbetter.png" alt="Cook Better - UI UX" loading="lazy">
@@ -179,6 +215,8 @@
                 <div class="bar"></div>
             </div>
             <p style="font-size:14px;margin-bottom:1.4rem" data-key="game_design_intro"></p>
+            <details class="game-more">
+            <summary class="btn btn-outline" data-key="game_more_toggle">Voir les 9 projets Game & Level Design</summary>
             <div class="grid cards">
                 <!-- LAY -->
                 <div class="card card-lay">
@@ -289,6 +327,7 @@
                     <a href="car.html" class="btn btn-primary" data-key="button"></a>
                 </div>
             </div>
+            </details>
         </section>
     </main>
 
@@ -314,6 +353,12 @@
                 titre_projets_design_uiux:"Product & UX/UI Design",
                 design_role_uiux:"Product Design · UX/UI",
                 badge_projet_uxui:"Projet UX/UI",
+                badge_freelance_refonte:"Freelance · Refonte UX/UI",
+                badge_test_technique:"Test technique · UX/UI",
+                design_startup_title:"KASPEREO · REFONTE UX/UI",
+                design_uiux_startup:"Analyse des irritants puis refonte des interfaces : ergonomie, lisibilité, navigation et bibliothèque de composants réutilisables.",
+                design_uiux_sea:"Refonte UX/UI et intégration WordPress du site d'une entreprise de récupération de déchets marins, du wireframe à la mise en ligne.",
+                game_more_toggle:"Voir les 9 projets Game & Level Design",
                 badge_concept_uxui:"Concept UX/UI",
                 titre_projets_design_gamedesign:"Game & Level Design",
                 game_design_intro:"Mon parcours a débuté dans le Game & Level Design, où j'ai appris à concevoir des systèmes, guider le joueur dans un environnement et penser les interactions — une approche qui nourrit aujourd'hui ma pratique du Product et de l'UX Design.",
@@ -346,7 +391,7 @@
                 design_gdld_crysis2:"Level design et scripting Blueprint d'une mission solo fan-made (Unreal Engine) rythmée par la contrainte de temps.",
                 design_gdld_car_title:"Level design · Prototype · Multi-biomes",
                 design_gdld_car:"Level design solo d'un circuit à 4 biomes (ville, circuits, désert), trajectoires ajustées via playtests.",
-                button:"PLUS D'INFOS",
+                button:"Voir le projet →",
                 footer:"©2026 Thomas Houdard · Tous droits réservés"
             },
             en: {
@@ -356,6 +401,12 @@
                 titre_projets_design_uiux:"Product & UX/UI Design",
                 design_role_uiux:"Product Design · UX/UI",
                 badge_projet_uxui:"UX/UI Project",
+                badge_freelance_refonte:"Freelance · UX/UI redesign",
+                badge_test_technique:"Recruitment test · UX/UI",
+                design_startup_title:"KASPEREO · UX/UI REDESIGN",
+                design_uiux_startup:"Pain-point analysis followed by an interface redesign: usability, readability, navigation and a library of reusable components.",
+                design_uiux_sea:"UX/UI redesign and WordPress integration for a marine waste recovery company's website, from wireframe to launch.",
+                game_more_toggle:"See the 9 Game & Level Design projects",
                 badge_concept_uxui:"UX/UI Concept",
                 game_design_intro:"My background started in Game & Level Design, where I learned to design systems, guide players through an environment and think through interactions — an approach that still shapes my Product and UX Design practice today.",
                 titre_projets_design_gamedesign:"Game & Level Design",
@@ -388,7 +439,7 @@
                 design_gdld_crysis2:"Level design and Blueprint scripting of a fan-made solo mission (Unreal Engine) paced by time pressure.",
                 design_gdld_car_title:"Level design · Prototype · Multi-biomes",
                 design_gdld_car:"Solo level design of a 4-biome racing circuit (city, tracks, desert), trajectories tuned through playtests.",
-                button:"MORE INFO",
+                button:"View project →",
                 footer:"©2026 Thomas Houdard · All rights reserved"
             }
         };

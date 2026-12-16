@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Axis Import — Web Designer & Chargé de communication | Thomas Houdard</title>
+  <meta name="description" content="Axis Import : web design, charte graphique, espace client, intranet, print et réseaux sociaux. Par Thomas Houdard." />
+  <meta property="og:title" content="Axis Import — Étude de cas" />
+  <meta property="og:description" content="Web designer & chargé de communication : identité visuelle, site, espace client, intranet et réseaux sociaux." />
+  <meta property="og:url" content="https://thomashoudard.com/axisimport.html" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
+  <style>
+    body.axis-v2 {
+      --primary: #D4AF37;
+      --primary-soft: #e6cd7a;
+      --accent: #D4AF37;
+      --accent-soft: #e6cd7a;
+      --grad-primary: linear-gradient(135deg, #b8922a 0%, #D4AF37 50%, #e6cd7a 100%);
+    }
+    .axis-shots { display:grid; gap:18px; margin-top:1.2rem; align-items:start; }
+    .axis-shots.cols-2 { grid-template-columns:repeat(2,1fr); }
+    .axis-shots.cols-3 { grid-template-columns:repeat(3,1fr); }
+    @media (max-width: 768px) { .axis-shots.cols-2, .axis-shots.cols-3 { grid-template-columns:1fr; } }
+    .axis-shots.cols-4 { grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); }
+    .axis-shots figure { margin:0; }
+    .axis-shots img { display:block; width:100%; height:auto; border-radius:14px; border:var(--border-soft); box-shadow:var(--shadow-soft); }
+    .axis-shots img.on-white { background:#fff; padding:14px; }
+    .axis-device-title { margin:2rem 0 .2rem; font-size:.8rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#D4AF37; }
+    .axis-device-row { display:flex; gap:28px; align-items:flex-start; margin-top:.8rem; }
+    .axis-device-row figure { margin:0; }
+    .axis-device-row figcaption { margin-top:.55rem; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--text-dim); text-align:center; }
+    .axis-desktop { flex:1; min-width:0; }
+    .axis-mobile { flex:0 0 285px; }
+    .frame-browser { border-radius:14px; overflow:hidden; border:var(--border-strong); background:#0b1019; box-shadow:var(--shadow-soft); }
+    .frame-bar { height:28px; display:flex; gap:6px; align-items:center; padding:0 12px; background:#141b27; }
+    .frame-bar span { width:10px; height:10px; border-radius:50%; background:#3a4456; }
+    .frame-browser .screen { height:560px; overflow-y:auto; background:#fff; }
+    .frame-phone { border-radius:36px; padding:10px; background:#0b1019; border:2px solid #2a3340; box-shadow:var(--shadow-soft); }
+    /* hauteur totale du téléphone = hauteur du navigateur (2 + 28 + 560 = 590 px) */
+    .frame-phone .screen { border-radius:27px; overflow-y:auto; height:566px; background:#fff; scrollbar-width:none; }
+    .frame-phone .screen::-webkit-scrollbar { display:none; }
+    .axis-device-row img { display:block; width:100%; height:auto; }
+    .axis-more { display:flex; gap:16px; overflow-x:auto; padding:1rem 0 .6rem; margin-top:.4rem; scrollbar-width:thin; }
+    .axis-more-item { flex:0 0 auto; display:flex; flex-direction:column; gap:.45rem; text-decoration:none; }
+    .axis-more-item img { display:block; height:240px; object-fit:cover; object-position:top; border-radius:12px; border:var(--border-soft); background:#fff; box-shadow:var(--shadow-soft); transition:transform var(--trans); }
+    .axis-more-item.is-desktop img { width:330px; }
+    .axis-more-item.is-mobile img { width:120px; }
+    .axis-more-item:hover img { transform:translateY(-3px); }
+    .axis-more-item span { font-size:.75rem; color:var(--text-dim); max-width:330px; }
+    .axis-more-item.is-mobile span { max-width:120px; }
+    .axis-scroll-hint { margin-top:1rem; font-size:.82rem; color:var(--text-dim); }
+    @media (max-width: 768px) {
+      .axis-device-row { flex-direction:column; align-items:stretch; }
+      .axis-mobile { flex:none; width:min(285px,100%); align-self:center; }
+      .frame-browser .screen { height:420px; }
+    }
+    .axis-shots figcaption { margin-top:.55rem; font-size:.82rem; color:var(--text-dim); }
+    .axis-palette { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:14px; margin-top:1rem; }
+    .axis-swatch { border-radius:12px; overflow:hidden; border:1px solid rgba(242,233,220,.08); }
+    .axis-swatch .chip { height:70px; }
+    .axis-swatch .meta { padding:.6rem .75rem; font-size:.78rem; color:var(--text-dim); }
+    .axis-figma-group { margin:1.6rem 0 .8rem; font-size:.8rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#D4AF37; }
+    .axis-lead { color:var(--text); font-size:1rem; line-height:1.6; margin-bottom:.8rem; }
+    .axis-kpis { display:grid; grid-template-columns:repeat(6,1fr); gap:14px; margin-top:1.2rem; }
+    .axis-kpi { padding:1.1rem .9rem; border-radius:14px; border:var(--border-soft); background:var(--bg-soft, rgba(255,255,255,.03)); text-align:center; }
+    .axis-cal-frame { max-height:520px; overflow-y:auto; border-radius:14px; border:var(--border-soft); box-shadow:var(--shadow-soft); background:#fff; }
+    .axis-cal-frame img { border:none !important; border-radius:0 !important; box-shadow:none !important; }
+    .axis-kpi strong { display:block; font-size:2rem; font-weight:600; line-height:1.1; color:#D4AF37; }
+    .axis-kpi span { display:block; margin-top:.35rem; font-size:.78rem; color:var(--text-dim); }
+    .axis-skills { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:.8rem; }
+    .axis-skill { display:flex; flex-direction:column; gap:.45rem; }
+    .axis-skill-tag { align-self:flex-start; padding:.2rem .6rem; border-radius:999px; border:1px solid rgba(212,175,55,.45); color:#e6cd7a; font-size:.68rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
+    .axis-shots figcaption strong { color:var(--text); font-weight:600; }
+    .axis-callout { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; margin-top:2rem; padding:1.4rem 1.6rem; border-radius:18px; border:1px solid rgba(212,175,55,.35); background:linear-gradient(135deg, rgba(20,39,72,.9), rgba(5,23,59,.9)); }
+    .axis-callout h4 { margin-bottom:.3rem; }
+    .axis-callout p { color:var(--text-dim); font-size:.92rem; }
+    .axis-callout .btn { flex-shrink:0; }
+    .axis-callout-btns { display:flex; gap:.75rem; flex-shrink:0; flex-wrap:wrap; }
+    @media (max-width: 1024px) { .axis-kpis { grid-template-columns:repeat(3,1fr); } .axis-skills { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width: 640px) { .axis-kpis { grid-template-columns:repeat(2,1fr); } .axis-skills { grid-template-columns:1fr; } .axis-callout { flex-direction:column; align-items:flex-start; } }
+    .axis-figma-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; width:100%; }
+    .axis-figma-wide { grid-column:1 / -1; }
+    @media (max-width: 768px) { .axis-figma-grid { grid-template-columns:1fr; } }
+    .axis-figma-card { display:flex; flex-direction:column; gap:.5rem; }
+    .axis-figma-card p { flex:1; }
+    .axis-figma-card .btn { align-self:flex-start; margin-top:.4rem; }
+    .axis-swatch .meta strong { display:block; color:var(--text); font-size:.85rem; font-weight:600; }
+  </style>
+</head>
+<body class="axis-v2">
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-title">
+          <h3>Thomas Houdard</h3>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
+        </div>
+      </div>
+
+      <div class="burger" id="burger"><span></span></div>
+
+      <ul class="menu" id="menu">
+        <li><a href="index.html" data-key="menu_about">Accueil</a></li>
+        <li class="dropdown">
+          <a href="#" class="active" data-key="menu_portfolio">Portfolio ▾</a>
+          <div class="dropdown-content">
+            <a href="experiencesProfessionnelles.html" data-key="menu_exp_pro">Expériences Pro</a>
+            <a href="applicationsMobiles.html" data-key="menu_projects_mobile">Applications mobiles</a>
+            <a href="projetDesigner.html" data-key="menu_projects_design">Projets Design</a>
+            <a href="projetDeveloppeur.html" data-key="menu_projects_dev">Projets Dev</a>
+          </div>
+        </li>
+        <li><a href="contact.html" data-key="menu_contact">Contact</a></li>
+        <li><a href="TravaillerAvecMoi.html" class="btn-taf-avec-moi" data-key="menu_cv">Travailler avec moi</a></li>
+      <div class="lang-switch" id="langSwitch">
+        <button data-lang="fr" class="active">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrapper">
+    <!-- HERO -->
+    <section class="hero reveal">
+      <div class="hero-intro">
+        <span class="category" data-key="axis_badge">Design & communication</span>
+        <p class="hero-sub" data-key="axis_hero_sub">Expérience professionnelle · Web design & communication</p>
+        <h1 data-key="axis_hero_title">Axis Import — Web Designer & Chargé de communication</h1>
+        <p data-key="axis_hero_p1">
+          Axis Import accompagne particuliers et entreprises dans leur logistique entre l’Europe et l’Afrique
+          subsaharienne : import-export de colis et convoyage de véhicules.
+        </p>
+        <p data-key="axis_hero_p2">
+          J’y porte l’identité visuelle de la marque sur tous les supports : charte graphique, site web, espace client,
+          intranet, print et réseaux sociaux.
+        </p>
+
+        <div class="company-meta">
+          <span data-key="axis_meta_role">Web designer & chargé de comm</span>
+          <span data-key="axis_meta_contract">CDI</span>
+          <span data-key="axis_meta_date">En poste</span>
+        </div>
+
+        <div class="badges">
+          <span class="badge" data-key="badge_axis_charte"><span class="dot"></span>Charte graphique</span>
+          <span class="badge" data-key="badge_axis_uiux"><span class="dot"></span>UI/UX</span>
+          <span class="badge" data-key="badge_axis_ds"><span class="dot"></span>Design system</span>
+          <span class="badge" data-key="badge_axis_comm"><span class="dot"></span>Communication</span>
+        </div>
+
+        <div style="margin-top:1.4rem;display:grid;gap:.75rem;width:100%;">
+          <a href="#role" class="btn btn-primary" data-key="axis_cta_role" style="width:100%;">Voir mon rôle</a>
+          <a href="#figma" class="btn btn-outline" data-key="axis_cta_site" style="width:100%; justify-content: center;">Voir les maquettes Figma</a>
+        </div>
+      </div>
+
+      <div class="showcase axis-showcase" style="align-self:center">
+        <div class="stage">
+          <div class="device browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>axisimport.fr</span></div>
+            <div class="screen"><img class="autoscroll" src="images/expro/axisimport/site-vitrine-desktop.webp" alt="Site vitrine Axis Import, version ordinateur"></div>
+          </div>
+          <div class="device phone phone-b">
+            <div class="screen"><img class="autoscroll" src="images/expro/axisimport/espace-client-mobile.webp" alt="Espace client Axis Import, version mobile"></div>
+          </div>
+          <div class="device phone phone-a">
+            <div class="screen"><img class="autoscroll" src="images/expro/axisimport/site-vitrine-mobile.webp" alt="Site vitrine Axis Import, version mobile"></div>
+          </div>
+        </div>
+        <div class="fig-cursor" aria-hidden="true">
+          <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.9L6.5 18z" fill="#e56c6c" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>Thomas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EN BREF -->
+    <section class="reveal tldr-wrap">
+      <span class="tldr-title" data-key="tldr_title">En bref</span>
+      <dl class="tldr">
+          <div><dt data-key="tldr_l1">Enjeu</dt><dd data-key="axisimport_tldr_1">Donner à Axis Import une identité cohérente, accessible et applicable par toute l’équipe, du site web aux réseaux sociaux, sans dépendre d’un designer pour chaque support.</dd></div>
+          <div><dt data-key="tldr_l2">Mon rôle</dt><dd data-key="axisimport_tldr_2">Web designer et chargé de communication : je conçois les interfaces du site et des outils internes, et je fais vivre l’identité du digital au physique.</dd></div>
+          <div><dt data-key="tldr_l3">Cadre</dt><dd data-key="axisimport_tldr_3">CDI · en poste depuis novembre 2026 · logistique Europe ↔ Afrique subsaharienne, pour particuliers et professionnels.</dd></div>
+          <div><dt data-key="tldr_l4">Livrables</dt><dd data-key="axisimport_tldr_4">Charte graphique de 48 pages · site vitrine, espace client et intranet (ordinateur et mobile) · design system commun · print et réseaux sociaux.</dd></div>
+      </dl>
+    </section>
+
+
+    <!-- 01 CONTEXTE -->
+    <section class="reveal" id="contexte">
+      <div class="section-header">
+        <h2 data-key="axis_context_title">01 — Contexte</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <h4>Axis Import</h4>
+        <p data-key="axis_context_p1">
+          Basée à Écully, près de Lyon, Axis Import réunit deux services chez un seul interlocuteur : l’expédition de
+          colis, fûts et palettes vers l’Afrique subsaharienne, et le convoyage de véhicules partout en Europe.
+        </p>
+        <p data-key="axis_context_p2">
+          L’entreprise s’adresse autant aux particuliers qu’aux professionnels, avec une promesse claire : devis
+          immédiat, tarifs transparents et suivi de l’enlèvement jusqu’à la livraison.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 MON RÔLE -->
+    <section class="reveal" id="role">
+      <div class="section-header">
+        <h2 data-key="axis_role_title">02 — Mon rôle</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <p data-key="axis_role_intro">
+          Mon poste réunit deux casquettes : web designer, pour concevoir les interfaces du site et des outils internes,
+          et chargé de communication, pour faire vivre une identité cohérente du digital au physique.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 IDENTITÉ VISUELLE -->
+    <section class="reveal" id="charte">
+      <div class="section-header">
+        <h2 data-key="axis_charte_title">03 — Identité visuelle & charte graphique</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <p class="axis-lead" data-key="axis_charte_lead">
+          L’objectif : donner à Axis Import une identité cohérente, accessible et surtout applicable par toute l’équipe,
+          du site web aux réseaux sociaux, sans dépendre d’un designer pour chaque support.
+        </p>
+        <ul>
+          <li data-key="axis_charte1">Rédaction de la charte graphique complète (logo, couleurs, typographie, univers visuel, ton de voix).</li>
+          <li data-key="axis_charte2">Règles d’usage du logo : déclinaisons, construction, zone de protection, tailles minimales.</li>
+          <li data-key="axis_charte3">Palette bleu / or / blanc avec contrastes vérifiés selon les normes WCAG AA.</li>
+          <li data-key="axis_charte4">Système typographique en une seule famille (Inter) aligné sur le design system du site.</li>
+        </ul>
+        <div class="axis-palette">
+          <div class="axis-swatch"><div class="chip" style="background:#142748"></div><div class="meta"><strong data-key="axis_color_blue">Bleu principal</strong>#142748</div></div>
+          <div class="axis-swatch"><div class="chip" style="background:#D4AF37"></div><div class="meta"><strong data-key="axis_color_gold">Or métallisé</strong>#D4AF37</div></div>
+          <div class="axis-swatch"><div class="chip" style="background:#FFFFFF"></div><div class="meta"><strong data-key="axis_color_white">Blanc</strong>#FFFFFF</div></div>
+          <div class="axis-swatch"><div class="chip" style="background:#05173B"></div><div class="meta"><strong data-key="axis_color_deep">Bleu profond</strong>#05173B</div></div>
+        </div>
+      </div>
+
+      <!-- Chiffres clés de la charte -->
+      <div class="axis-kpis">
+        <div class="axis-kpi"><strong>48</strong><span data-key="axis_kpi_pages">pages de charte</span></div>
+        <div class="axis-kpi"><strong>9</strong><span data-key="axis_kpi_chapters">chapitres</span></div>
+        <div class="axis-kpi"><strong>3</strong><span data-key="axis_kpi_logo">déclinaisons du logo</span></div>
+        <div class="axis-kpi"><strong>11</strong><span data-key="axis_kpi_colors">couleurs documentées</span></div>
+        <div class="axis-kpi"><strong>22</strong><span data-key="axis_kpi_styles">styles typographiques</span></div>
+        <div class="axis-kpi"><strong>AA</strong><span data-key="axis_kpi_wcag">contrastes WCAG vérifiés</span></div>
+      </div>
+
+      <!-- Compétences démontrées -->
+      <h3 class="axis-device-title" data-key="axis_skills_title">Compétences démontrées</h3>
+      <div class="axis-skills">
+        <div class="card axis-skill">
+          <span class="axis-skill-tag">Brand design</span>
+          <h4 data-key="axis_skill1_title">Identité de marque</h4>
+          <p data-key="axis_skill1_desc">Logo décliné en 3 versions, grille de construction 8 × 8, zone de protection, tailles minimales et usages interdits documentés.</p>
+        </div>
+        <div class="card axis-skill">
+          <span class="axis-skill-tag">WCAG AA</span>
+          <h4 data-key="axis_skill2_title">Couleur & accessibilité</h4>
+          <p data-key="axis_skill2_desc">Une palette pensée pour l’accessibilité : chaque combinaison texte / fond est vérifiée, jusqu’à un ratio de 14,9:1.</p>
+        </div>
+        <div class="card axis-skill">
+          <span class="axis-skill-tag">Typographie</span>
+          <h4 data-key="axis_skill3_title">Système typographique</h4>
+          <p data-key="axis_skill3_desc">Une seule famille (Inter), 4 graisses et 22 styles nommés, repris à l’identique dans le design system du site.</p>
+        </div>
+        <div class="card axis-skill">
+          <span class="axis-skill-tag">Design system</span>
+          <h4 data-key="axis_skill4_title">Composants partagés</h4>
+          <p data-key="axis_skill4_desc">Boutons, badges, formulaires et pictogrammes communs au site, à l’espace client et à l’intranet.</p>
+        </div>
+        <div class="card axis-skill">
+          <span class="axis-skill-tag">UX writing</span>
+          <h4 data-key="axis_skill5_title">Ton de voix</h4>
+          <p data-key="axis_skill5_desc">Des principes éditoriaux (clair, rassurant, premium) illustrés par des exemples « à faire » et « à éviter ».</p>
+        </div>
+        <div class="card axis-skill">
+          <span class="axis-skill-tag" data-key="axis_skill6_tag">Transmission</span>
+          <h4 data-key="axis_skill6_title">Documentation</h4>
+          <p data-key="axis_skill6_desc">Un guide de référence qui permet à l’équipe et aux prestataires d’appliquer la marque en autonomie.</p>
+        </div>
+      </div>
+
+      <!-- Planches de la charte -->
+      <h3 class="axis-device-title" data-key="axis_plates_title">Extraits de la charte</h3>
+      <div class="axis-shots">
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/logo-declinaisons.webp" alt="Déclinaisons du logo Axis Import : horizontale, verticale, symbole">
+          <figcaption data-key="axis_shot_declinaisons"><strong>Déclinaisons du logo</strong> — horizontale, verticale et symbole, pour couvrir tous les formats, du site web au favicon.</figcaption>
+        </figure>
+      </div>
+      <div class="axis-shots cols-2">
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/logo-construction.webp" alt="Grille de construction du symbole Axis Import">
+          <figcaption data-key="axis_shot_construction"><strong>Construction</strong> — un symbole tracé sur une grille 8 × 8, avec des proportions simples et reproductibles.</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/usages-interdits.webp" alt="Usages interdits du logo Axis Import">
+          <figcaption data-key="axis_shot_interdits"><strong>Usages interdits</strong> — des règles visuelles claires pour protéger la marque quand d’autres l’utilisent.</figcaption>
+        </figure>
+      </div>
+      <div class="axis-shots">
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/contrastes.webp" alt="Combinaisons de contraste vérifiées WCAG AA">
+          <figcaption data-key="axis_shot_contrastes"><strong>Contrastes & accessibilité</strong> — combinaisons validées selon les normes WCAG AA (≥ 4,5:1 pour le texte courant).</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/pictogrammes.webp" alt="Pictogrammes Axis Import : véhicule, colis, international, devis, suivi, assurance">
+          <figcaption data-key="axis_shot_pictos"><strong>Pictogrammes</strong> — tracé or sur fond bleu, grille de 24 px, export SVG.</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/elements-graphiques.webp" alt="Éléments graphiques Axis Import : arc en mouvement, filet or, routes croisées">
+          <figcaption data-key="axis_shot_elements"><strong>Éléments graphiques</strong> — l’arc en mouvement, le filet or et les routes croisées, tous issus du logo.</figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <!-- 04 WEB & APPLICATIONS -->
+    <section class="reveal" id="web">
+      <div class="section-header">
+        <h2 data-key="axis_web_title">04 — Web & applications</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <ul>
+          <li data-key="axis_web1">Design du site vitrine axisimport.fr : grilles responsive (bureau, tablette, mobile), composants et parcours de devis.</li>
+          <li data-key="axis_web2">Conception de l’espace client : suivi des envois sur carte, badges de statut, étapes de suivi et signature de documents.</li>
+          <li data-key="axis_web3">Conception de l’intranet : tâches, agenda et communication interne, avec une densité d’information maîtrisée.</li>
+          <li data-key="axis_web4">Un design system commun (boutons, formulaires, badges) partagé entre site, espace client et intranet.</li>
+        </ul>
+      </div>
+
+      <h3 class="axis-device-title" data-key="axis_shot_vitrine_title">Site vitrine</h3>
+      <div class="axis-device-row">
+        <figure class="axis-desktop">
+          <div class="frame-browser"><div class="frame-bar"><span></span><span></span><span></span></div>
+            <div class="screen"><img loading="lazy" src="images/expro/axisimport/site-vitrine-desktop.webp" alt="Site vitrine Axis Import, version ordinateur"></div>
+          </div>
+          <figcaption data-key="axis_label_desktop">Ordinateur</figcaption>
+        </figure>
+        <figure class="axis-mobile">
+          <div class="frame-phone"><div class="screen"><img loading="lazy" src="images/expro/axisimport/site-vitrine-mobile.webp" alt="Site vitrine Axis Import, version mobile"></div></div>
+          <figcaption data-key="axis_label_mobile">Mobile</figcaption>
+        </figure>
+      </div>
+      <div class="axis-more">
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/site-vitrine-d-import.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/site-vitrine-d-import.webp" alt="Import-Export · ordinateur">
+          <span data-key="axis_more_sv_import">Import-Export · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/site-vitrine-m-convoyage.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/site-vitrine-m-convoyage.webp" alt="Convoyage · mobile">
+          <span data-key="axis_more_sv_convoyage">Convoyage · mobile</span>
+        </a>
+      </div>
+      <h3 class="axis-device-title" data-key="axis_shot_client_title">Espace client</h3>
+      <div class="axis-device-row">
+        <figure class="axis-desktop">
+          <div class="frame-browser"><div class="frame-bar"><span></span><span></span><span></span></div>
+            <div class="screen"><img loading="lazy" src="images/expro/axisimport/espace-client-desktop.webp" alt="Espace client Axis Import, version ordinateur"></div>
+          </div>
+          <figcaption data-key="axis_label_desktop">Ordinateur</figcaption>
+        </figure>
+        <figure class="axis-mobile">
+          <div class="frame-phone"><div class="screen"><img loading="lazy" src="images/expro/axisimport/espace-client-mobile.webp" alt="Espace client Axis Import, version mobile"></div></div>
+          <figcaption data-key="axis_label_mobile">Mobile</figcaption>
+        </figure>
+      </div>
+      <div class="axis-more">
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/espace-client-d-commande.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-d-commande.webp" alt="Commande de convoyage · ordinateur">
+          <span data-key="axis_more_ec_commande">Commande de convoyage · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/espace-client-d-tarifs.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-d-tarifs.webp" alt="Tarifs · ordinateur">
+          <span data-key="axis_more_ec_tarifs">Tarifs · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/espace-client-d-documents.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-d-documents.webp" alt="Documents · ordinateur">
+          <span data-key="axis_more_ec_documents">Documents · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/espace-client-m-suivi.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-m-suivi.webp" alt="Suivi d’envoi · mobile">
+          <span data-key="axis_more_ec_suivi">Suivi d’envoi · mobile</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/espace-client-m-tarifs.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-m-tarifs.webp" alt="Tarifs · mobile">
+          <span data-key="axis_more_ec_tarifs_m">Tarifs · mobile</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/espace-client-m-messages.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/espace-client-m-messages.webp" alt="Messages · mobile">
+          <span data-key="axis_more_ec_messages">Messages · mobile</span>
+        </a>
+      </div>
+      <h3 class="axis-device-title" data-key="axis_shot_intranet_title">Intranet</h3>
+      <div class="axis-device-row">
+        <figure class="axis-desktop">
+          <div class="frame-browser"><div class="frame-bar"><span></span><span></span><span></span></div>
+            <div class="screen"><img loading="lazy" src="images/expro/axisimport/intranet-desktop.webp" alt="Intranet Axis Import, version ordinateur"></div>
+          </div>
+          <figcaption data-key="axis_label_desktop">Ordinateur</figcaption>
+        </figure>
+        <figure class="axis-mobile">
+          <div class="frame-phone"><div class="screen"><img loading="lazy" src="images/expro/axisimport/intranet-mobile.webp" alt="Intranet Axis Import, version mobile"></div></div>
+          <figcaption data-key="axis_label_mobile">Mobile</figcaption>
+        </figure>
+      </div>
+      <div class="axis-more">
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/intranet-d-messages.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/intranet-d-messages.webp" alt="Messagerie · ordinateur">
+          <span data-key="axis_more_in_messages">Messagerie · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-desktop" href="images/expro/axisimport/intranet-d-dossier.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/intranet-d-dossier.webp" alt="Mon dossier · ordinateur">
+          <span data-key="axis_more_in_dossier">Mon dossier · ordinateur</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/intranet-m-actus.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/intranet-m-actus.webp" alt="Actualités · mobile">
+          <span data-key="axis_more_in_actus">Actualités · mobile</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/intranet-m-dossier.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/intranet-m-dossier.webp" alt="Mon dossier · mobile">
+          <span data-key="axis_more_in_dossier_m">Mon dossier · mobile</span>
+        </a>
+        <a class="axis-more-item is-mobile" href="images/expro/axisimport/intranet-m-frais.webp" target="_blank" rel="noopener">
+          <img loading="lazy" src="images/expro/axisimport/intranet-m-frais.webp" alt="Note de frais · mobile">
+          <span data-key="axis_more_in_frais">Note de frais · mobile</span>
+        </a>
+      </div>
+      <p class="axis-scroll-hint" data-key="axis_scroll_hint">Faites défiler à l’intérieur des écrans pour parcourir les pages, cliquez sur une vignette pour l’agrandir.</p>
+      <div class="axis-shots">
+        <figure>
+          <img loading="lazy" class="on-white" src="images/expro/axisimport/espace-client-statuts.webp" alt="Badges de statut, étapes de suivi et documents de l’espace client">
+          <figcaption data-key="axis_shot_statuts">Design system — badges de statut, étapes de suivi, trajets et documents</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 COMMUNICATION -->
+    <section class="reveal" id="communication">
+      <div class="section-header">
+        <h2 data-key="axis_comm_title">05 — Communication print & réseaux sociaux</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <ul>
+          <li data-key="axis_comm2">Cartes de visite et supports imprimés (CMJN, fonds perdus, dorure à chaud).</li>
+          <li data-key="axis_comm3">Bannières, avatars et gabarits de publications pour LinkedIn, Facebook et Instagram (posts, stories).</li>
+          <li data-key="axis_comm4">Définition de la ligne éditoriale : rubriques, rythme de publication et ton de voix rassurant et professionnel.</li>
+        </ul>
+      </div>
+
+      <div class="axis-shots cols-2">
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/carte-visite.webp" alt="Cartes de visite Axis Import, recto et verso">
+          <figcaption data-key="axis_shot_carte">Carte de visite — recto & verso</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/couverture-facebook.webp" alt="Couverture Facebook Axis Import">
+          <figcaption data-key="axis_shot_facebook">Couverture Facebook</figcaption>
+        </figure>
+      </div>
+      <div class="axis-shots">
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/banniere-linkedin.webp" alt="Bannière LinkedIn Axis Import">
+          <figcaption data-key="axis_shot_banniere">Bannière LinkedIn</figcaption>
+        </figure>
+      </div>
+      <div class="axis-shots cols-4">
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/post-services.webp" alt="Publication Axis Import : nos services">
+          <figcaption data-key="axis_shot_post1">Post 4:5 — services</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/post-chiffres.webp" alt="Publication Axis Import : chiffres clés">
+          <figcaption data-key="axis_shot_post2">Post 1:1 — chiffres clés</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/post-avis.webp" alt="Publication Axis Import : avis client">
+          <figcaption data-key="axis_shot_post3">Post 1:1 — avis client</figcaption>
+        </figure>
+        <figure>
+          <img loading="lazy" src="images/expro/axisimport/story.webp" alt="Story Axis Import">
+          <figcaption data-key="axis_shot_story">Story 9:16</figcaption>
+        </figure>
+      </div>
+
+      <!-- Calendrier éditorial -->
+      <h3 class="axis-device-title" data-key="axis_cal_title">Calendrier éditorial</h3>
+      <p class="axis-lead" data-key="axis_cal_lead">Pour passer de visuels isolés à une communication pilotée, j’ai construit un calendrier sur un trimestre : chaque post a une rubrique, un réseau, un format, un visuel à produire et un objectif mesurable.</p>
+      <div class="axis-shots">
+        <figure>
+          <div class="axis-cal-frame">
+            <a href="images/expro/axisimport/calendrier-editorial.webp" target="_blank" rel="noopener">
+              <img loading="lazy" src="images/expro/axisimport/calendrier-editorial.webp" alt="Calendrier éditorial Axis Import, décembre 2026 à février 2027">
+            </a>
+          </div>
+          <figcaption data-key="axis_shot_calendrier"><strong>Décembre 2026 → février 2027</strong> — rubriques issues de la charte, créneaux de publication recommandés et suivi du statut de chaque post. Faites défiler ou cliquez pour agrandir.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 06 OUTILS -->
+    <section class="reveal" id="tools">
+      <div class="section-header">
+        <h2 data-key="axis_tools_title">06 — Outils & environnement</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="grid tool-grid">
+        <div class="card">
+          <h4>Figma</h4>
+          <p class="tool-sub" data-key="axis_tool_figma_sub">Design & design system</p>
+          <p data-key="axis_tool_figma_desc">Maquettes du site, de l’espace client et de l’intranet, variables de couleurs et styles typographiques.</p>
+        </div>
+        <div class="card">
+          <h4>Inter</h4>
+          <p class="tool-sub" data-key="axis_tool_inter_sub">Typographie</p>
+          <p data-key="axis_tool_inter_desc">Police unique de la marque, déclinée en quatre graisses sur tous les supports.</p>
+        </div>
+        <div class="card">
+          <h4>Phosphor</h4>
+          <p class="tool-sub" data-key="axis_tool_phosphor_sub">Pictogrammes</p>
+          <p data-key="axis_tool_phosphor_desc">Bibliothèque de base pour une iconographie cohérente, tracé or sur fond bleu.</p>
+        </div>
+        <div class="card">
+          <h4>Print</h4>
+          <p class="tool-sub" data-key="axis_tool_print_sub">Fichiers de production</p>
+          <p data-key="axis_tool_print_desc">Fichiers vectoriels CMJN prêts pour l’imprimeur.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 APPORT -->
+    <section class="reveal" id="apport">
+      <div class="section-header">
+        <h2 data-key="axis_apport_title">07 — Ce que cette expérience m’apporte</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="card">
+        <p data-key="axis_apport_text">
+          Ce poste me permet de piloter une identité de marque de bout en bout : de la charte graphique au produit
+          numérique, jusqu’aux supports imprimés et aux réseaux sociaux. Il renforce ma vision globale du design, où la
+          cohérence entre l’interface, le discours et le support physique fait la force d’une marque.
+        </p>
+      </div>
+    </section>
+
+    <!-- APPEL AUX RECRUTEURS : juste après la conclusion, avant les ressources annexes -->
+    <section class="reveal">
+      <div class="axis-callout">
+        <div>
+          <h4 data-key="axis_callout_title">Vous recherchez un profil capable de créer une identité de marque et de la décliner jusqu’au produit ?</h4>
+          <p data-key="axis_callout_desc">Charte graphique, design system, interfaces web et supports de communication : échangeons sur votre besoin.</p>
+        </div>
+        <div class="axis-callout-btns">
+          <a href="cv/CV2027_ThomasHoudard_Designer_FR.pdf" target="_blank" rel="noopener" class="btn btn-primary" data-key="exp_cta_cv">Voir mon CV</a>
+          <a href="contact.html" class="btn btn-outline" data-key="exp_cta_button">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAQUETTES FIGMA -->
+    <section class="reveal" id="figma">
+      <div class="section-header">
+        <h2 data-key="axis_figma_title">Maquettes Figma</h2>
+        <div class="bar"></div>
+      </div>
+
+      <h3 class="axis-figma-group" data-key="axis_figma_web">Web design</h3>
+      <div class="axis-figma-grid">
+        <div class="card axis-figma-card">
+          <h4 data-key="axis_figma_vitrine">Site vitrine</h4>
+          <p data-key="axis_figma_vitrine_desc">Le site public axisimport.fr : présentation des services, demande de devis et FAQ.</p>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.figma.com/design/wmaAXsrlFRDLZcjuyqyBvG/Axis-Import---Web-Design?node-id=0-1&t=sPtTL8fXOx6i9e8k-1" data-key="axis_figma_open">Voir sur Figma</a>
+        </div>
+        <div class="card axis-figma-card">
+          <h4 data-key="axis_figma_client">Espace client</h4>
+          <p data-key="axis_figma_client_desc">Le compte client : suivi des envois, commandes, documents à signer et messagerie.</p>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.figma.com/design/wmaAXsrlFRDLZcjuyqyBvG/Axis-Import---Web-Design?node-id=362-8436&t=sPtTL8fXOx6i9e8k-1" data-key="axis_figma_open">Voir sur Figma</a>
+        </div>
+        <div class="card axis-figma-card">
+          <h4 data-key="axis_figma_intranet">Intranet</h4>
+          <p data-key="axis_figma_intranet_desc">L’outil interne des équipes : tâches, agenda et communication interne.</p>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.figma.com/design/wmaAXsrlFRDLZcjuyqyBvG/Axis-Import---Web-Design?node-id=504-15237&t=sPtTL8fXOx6i9e8k-1" data-key="axis_figma_open">Voir sur Figma</a>
+        </div>
+      </div>
+
+      <h3 class="axis-figma-group" data-key="axis_figma_comm">Communication</h3>
+      <div class="axis-figma-grid">
+        <div class="card axis-figma-card">
+          <h4 data-key="axis_figma_comm2">Supports de communication</h4>
+          <p data-key="axis_figma_comm2_desc">Charte, print et réseaux sociaux.</p>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.figma.com/design/aUKNPgZCcc1yGJfYgMcACu/Axis-Import---Communication?node-id=35-44&t=Xp6aYvX7i3gTRPSQ-1" data-key="axis_figma_open">Voir sur Figma</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIEN SITE -->
+    <section class="reveal" id="site">
+      <div class="section-header">
+        <h2 data-key="axis_site_title">Découvrir Axis Import</h2>
+        <div class="bar"></div>
+      </div>
+      <div class="proto-wrap">
+        <p style="font-size:.95rem;color:var(--text-dim)" data-key="axis_site_desc">
+          Pour découvrir les services d’import-export de colis et de convoyage de véhicules, consultez le site officiel.
+        </p>
+        <div>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.axisimport.fr/" data-key="axis_site_button">
+            Voir le site de l’entreprise
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVIGATION ENTRE EXPÉRIENCES -->
+    <section class="reveal">
+      <div class="project-nav">
+        <a class="project-nav-link" href="sudtradingcompany.html" style="border-left:3px solid #9aa3b2">
+          <span class="project-nav-label" data-key="exp_nav_prev">Expérience précédente ←</span>
+          <span class="project-nav-name">Sud Trading Company</span>
+        </a>
+        <a class="project-nav-all btn btn-outline" href="experiencesProfessionnelles.html" data-key="exp_nav_all">Voir toutes mes expériences</a>
+        <a class="project-nav-link next" href="ironcat.html" style="border-left:3px solid #9fb4c7">
+          <span class="project-nav-label" data-key="exp_nav_next">Expérience suivante →</span>
+          <span class="project-nav-name">IronCat</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="social">
+          <a href="https://www.linkedin.com/in/thomashoudard/" target="_blank" aria-label="LinkedIn">
+            <img src="images/linkedin.png" alt="LinkedIn" />
+          </a>
+          <a href="https://github.com/ThomasHdrd" target="_blank" aria-label="GitHub">
+            <img src="images/github.png" alt="GitHub" />
+          </a>
+          <a href="mailto:contact@thomashoudard.com" aria-label="Mail">
+            <img src="images/email.png" alt="Email" />
+          </a>
+        </div>
+        <span style="font-size:0.7rem;color:var(--text-dim);" data-key="footer">
+          ©2026 Thomas Houdard · Tous droits réservés
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      fr: {
+        tldr_title: "En bref",
+        tldr_l1: "Enjeu",
+        tldr_l2: "Mon rôle",
+        tldr_l3: "Cadre",
+        tldr_l4: "Livrables",
+        axisimport_tldr_1: "Donner à Axis Import une identité cohérente, accessible et applicable par toute l’équipe, du site web aux réseaux sociaux, sans dépendre d’un designer pour chaque support.",
+        axisimport_tldr_2: "Web designer et chargé de communication : je conçois les interfaces du site et des outils internes, et je fais vivre l’identité du digital au physique.",
+        axisimport_tldr_3: "CDI · en poste depuis novembre 2026 · logistique Europe ↔ Afrique subsaharienne, pour particuliers et professionnels.",
+        axisimport_tldr_4: "Charte graphique de 48 pages · site vitrine, espace client et intranet (ordinateur et mobile) · design system commun · print et réseaux sociaux.",
+        menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
+        footer: "©2026 Thomas Houdard · Tous droits réservés",
+
+        axis_badge: "Design & communication",
+        axis_hero_sub: "Expérience professionnelle · Web design & communication",
+        axis_hero_title: "Axis Import — Web Designer & Chargé de communication",
+        axis_hero_p1: "Axis Import accompagne particuliers et entreprises dans leur logistique entre l’Europe et l’Afrique subsaharienne : import-export de colis et convoyage de véhicules.",
+        axis_hero_p2: "J’y porte l’identité visuelle de la marque sur tous les supports : charte graphique, site web, espace client, intranet, print et réseaux sociaux.",
+        axis_meta_role: "Web designer & chargé de comm",
+        axis_meta_contract: "CDI",
+        axis_meta_date: "En poste",
+        badge_axis_charte: "<span class='dot'></span>Charte graphique",
+        badge_axis_uiux: "<span class='dot'></span>UI/UX",
+        badge_axis_ds: "<span class='dot'></span>Design system",
+        badge_axis_comm: "<span class='dot'></span>Communication",
+        axis_cta_role: "Voir mon rôle",
+        axis_cta_site: "Voir les maquettes Figma",
+
+        axis_context_title: "01 — Contexte",
+        axis_context_p1: "Basée à Écully, près de Lyon, Axis Import réunit deux services chez un seul interlocuteur : l’expédition de colis, fûts et palettes vers l’Afrique subsaharienne, et le convoyage de véhicules partout en Europe.",
+        axis_context_p2: "L’entreprise s’adresse autant aux particuliers qu’aux professionnels, avec une promesse claire : devis immédiat, tarifs transparents et suivi de l’enlèvement jusqu’à la livraison.",
+
+        axis_role_title: "02 — Mon rôle",
+        axis_role_intro: "Mon poste réunit deux casquettes : web designer, pour concevoir les interfaces du site et des outils internes, et chargé de communication, pour faire vivre une identité cohérente du digital au physique.",
+
+        axis_charte_title: "03 — Identité visuelle & charte graphique",
+        axis_charte1: "Rédaction de la charte graphique complète (logo, couleurs, typographie, univers visuel, ton de voix).",
+        axis_charte2: "Règles d’usage du logo : déclinaisons, construction, zone de protection, tailles minimales.",
+        axis_charte3: "Palette bleu / or / blanc avec contrastes vérifiés selon les normes WCAG AA.",
+        axis_charte4: "Système typographique en une seule famille (Inter) aligné sur le design system du site.",
+        axis_charte_lead: "L’objectif : donner à Axis Import une identité cohérente, accessible et surtout applicable par toute l’équipe, du site web aux réseaux sociaux, sans dépendre d’un designer pour chaque support.",
+        axis_kpi_pages: "pages de charte",
+        axis_kpi_chapters: "chapitres",
+        axis_kpi_logo: "déclinaisons du logo",
+        axis_kpi_colors: "couleurs documentées",
+        axis_kpi_styles: "styles typographiques",
+        axis_kpi_wcag: "contrastes WCAG vérifiés",
+        axis_skills_title: "Compétences démontrées",
+        axis_skill1_title: "Identité de marque",
+        axis_skill1_desc: "Logo décliné en 3 versions, grille de construction 8 × 8, zone de protection, tailles minimales et usages interdits documentés.",
+        axis_skill2_title: "Couleur & accessibilité",
+        axis_skill2_desc: "Une palette pensée pour l’accessibilité : chaque combinaison texte / fond est vérifiée, jusqu’à un ratio de 14,9:1.",
+        axis_skill3_title: "Système typographique",
+        axis_skill3_desc: "Une seule famille (Inter), 4 graisses et 22 styles nommés, repris à l’identique dans le design system du site.",
+        axis_skill4_title: "Composants partagés",
+        axis_skill4_desc: "Boutons, badges, formulaires et pictogrammes communs au site, à l’espace client et à l’intranet.",
+        axis_skill5_title: "Ton de voix",
+        axis_skill5_desc: "Des principes éditoriaux (clair, rassurant, premium) illustrés par des exemples « à faire » et « à éviter ».",
+        axis_skill6_tag: "Transmission",
+        axis_skill6_title: "Documentation",
+        axis_skill6_desc: "Un guide de référence qui permet à l’équipe et aux prestataires d’appliquer la marque en autonomie.",
+        axis_plates_title: "Extraits de la charte",
+        axis_shot_declinaisons: "<strong>Déclinaisons du logo</strong> — horizontale, verticale et symbole, pour couvrir tous les formats, du site web au favicon.",
+        axis_shot_construction: "<strong>Construction</strong> — un symbole tracé sur une grille 8 × 8, avec des proportions simples et reproductibles.",
+        axis_shot_interdits: "<strong>Usages interdits</strong> — des règles visuelles claires pour protéger la marque quand d’autres l’utilisent.",
+        axis_shot_contrastes: "<strong>Contrastes & accessibilité</strong> — combinaisons validées selon les normes WCAG AA (≥ 4,5:1 pour le texte courant).",
+        axis_shot_pictos: "<strong>Pictogrammes</strong> — tracé or sur fond bleu, grille de 24 px, export SVG.",
+        axis_shot_elements: "<strong>Éléments graphiques</strong> — l’arc en mouvement, le filet or et les routes croisées, tous issus du logo.",
+        axis_callout_title: "Vous recherchez un profil capable de créer une identité de marque et de la décliner jusqu’au produit ?",
+        axis_callout_desc: "Charte graphique, design system, interfaces web et supports de communication : échangeons sur votre besoin.",
+        axis_color_blue: "Bleu principal",
+        axis_color_gold: "Or métallisé",
+        axis_color_white: "Blanc",
+        axis_color_deep: "Bleu profond",
+
+        axis_web_title: "04 — Web & applications",
+        axis_web1: "Design du site vitrine axisimport.fr : grilles responsive (bureau, tablette, mobile), composants et parcours de devis.",
+        axis_web2: "Conception de l’espace client : suivi des envois sur carte, badges de statut, étapes de suivi et signature de documents.",
+        axis_web3: "Conception de l’intranet : tâches, agenda et communication interne, avec une densité d’information maîtrisée.",
+        axis_web4: "Un design system commun (boutons, formulaires, badges) partagé entre site, espace client et intranet.",
+
+        axis_comm_title: "05 — Communication print & réseaux sociaux",
+        axis_comm2: "Cartes de visite et supports imprimés (CMJN, fonds perdus, dorure à chaud).",
+        axis_comm3: "Bannières, avatars et gabarits de publications pour LinkedIn, Facebook et Instagram (posts, stories).",
+        axis_comm4: "Définition de la ligne éditoriale : rubriques, rythme de publication et ton de voix rassurant et professionnel.",
+
+        axis_tools_title: "06 — Outils & environnement",
+        axis_tool_figma_sub: "Design & design system",
+        axis_tool_figma_desc: "Maquettes du site, de l’espace client et de l’intranet, variables de couleurs et styles typographiques.",
+        axis_tool_inter_sub: "Typographie",
+        axis_tool_inter_desc: "Police unique de la marque, déclinée en quatre graisses sur tous les supports.",
+        axis_tool_phosphor_sub: "Pictogrammes",
+        axis_tool_phosphor_desc: "Bibliothèque de base pour une iconographie cohérente, tracé or sur fond bleu.",
+        axis_tool_print_sub: "Fichiers de production",
+        axis_tool_print_desc: "Fichiers vectoriels CMJN prêts pour l’imprimeur.",
+
+        axis_apport_title: "07 — Ce que cette expérience m’apporte",
+        axis_apport_text: "Ce poste me permet de piloter une identité de marque de bout en bout : de la charte graphique au produit numérique, jusqu’aux supports imprimés et aux réseaux sociaux. Il renforce ma vision globale du design, où la cohérence entre l’interface, le discours et le support physique fait la force d’une marque.",
+
+        axis_shot_vitrine_title: "Site vitrine",
+        axis_shot_client_title: "Espace client",
+        axis_shot_intranet_title: "Intranet",
+        axis_label_desktop: "Ordinateur",
+        axis_label_mobile: "Mobile",
+        axis_scroll_hint: "Faites défiler à l’intérieur des écrans pour parcourir les pages, cliquez sur une vignette pour l’agrandir.",
+        axis_more_sv_import: "Import-Export · ordinateur",
+        axis_more_sv_convoyage: "Convoyage · mobile",
+        axis_more_ec_commande: "Commande de convoyage · ordinateur",
+        axis_more_ec_tarifs: "Tarifs · ordinateur",
+        axis_more_ec_documents: "Documents · ordinateur",
+        axis_more_ec_suivi: "Suivi d’envoi · mobile",
+        axis_more_ec_tarifs_m: "Tarifs · mobile",
+        axis_more_ec_messages: "Messages · mobile",
+        axis_more_in_messages: "Messagerie · ordinateur",
+        axis_more_in_dossier: "Mon dossier · ordinateur",
+        axis_more_in_actus: "Actualités · mobile",
+        axis_more_in_dossier_m: "Mon dossier · mobile",
+        axis_more_in_frais: "Note de frais · mobile",
+        axis_shot_vitrine: "Site vitrine — en-tête et hero de la page d’accueil",
+        axis_shot_client: "Espace client — suivi des envois en direct",
+        axis_shot_intranet: "Intranet — tâches, agenda et priorités de l’équipe",
+        axis_shot_statuts: "Design system — badges de statut, étapes de suivi, trajets et documents",
+        axis_shot_facebook: "Couverture Facebook",
+        axis_shot_carte: "Carte de visite — recto & verso",
+        axis_shot_banniere: "Bannière LinkedIn",
+        axis_shot_post1: "Post 4:5 — services",
+        axis_shot_post2: "Post 1:1 — chiffres clés",
+        axis_shot_post3: "Post 1:1 — avis client",
+        axis_shot_story: "Story 9:16",
+        axis_cal_title: "Calendrier éditorial",
+        axis_cal_lead: "Pour passer de visuels isolés à une communication pilotée, j’ai construit un calendrier sur un trimestre : chaque post a une rubrique, un réseau, un format, un visuel à produire et un objectif mesurable.",
+        axis_shot_calendrier: "<strong>Décembre 2026 → février 2027</strong> — rubriques issues de la charte, créneaux de publication recommandés et suivi du statut de chaque post. Faites défiler ou cliquez pour agrandir.",
+
+        axis_figma_title: "Maquettes Figma",        axis_figma_web: "Web design",
+        axis_figma_comm: "Communication",
+        axis_figma_open: "Voir sur Figma",
+        axis_figma_vitrine: "Site vitrine",
+        axis_figma_vitrine_desc: "Le site public axisimport.fr : présentation des services, demande de devis et FAQ.",
+        axis_figma_client: "Espace client",
+        axis_figma_client_desc: "Le compte client : suivi des envois, commandes, documents à signer et messagerie.",
+        axis_figma_intranet: "Intranet",
+        axis_figma_intranet_desc: "L’outil interne des équipes : tâches, agenda et communication interne.",
+        axis_figma_comm2: "Supports de communication",
+        axis_figma_comm2_desc: "Charte, print et réseaux sociaux.",
+
+        axis_site_title: "Découvrir Axis Import",
+        axis_site_desc: "Pour découvrir les services d’import-export de colis et de convoyage de véhicules, consultez le site officiel.",
+        axis_site_button: "Voir le site de l’entreprise",
+
+        exp_nav_prev: "Expérience précédente ←",
+        exp_nav_next: "Expérience suivante →",
+        exp_nav_all: "Voir toutes mes expériences",
+        exp_cta_title: "Vous souhaitez échanger sur mon parcours ?",
+        exp_cta_button: "Me contacter",
+        exp_cta_cv: "Voir mon CV"
+      },
+
+      en: {
+
+        tldr_title: "At a glance",
+
+        tldr_l1: "Challenge",
+
+        tldr_l2: "My role",
+
+        tldr_l3: "Context",
+
+        tldr_l4: "Deliverables",
+
+        axisimport_tldr_1: "Give Axis Import a consistent, accessible identity the whole team can apply, from the website to social media, without needing a designer for every asset.",
+
+        axisimport_tldr_2: "Web designer and communications officer: I design the website and internal tools, and keep the brand alive from digital to print.",
+
+        axisimport_tldr_3: "Permanent position · since November 2026 · logistics between Europe and Sub-Saharan Africa, for individuals and businesses.",
+
+        axisimport_tldr_4: "48-page brand guidelines · website, client portal and intranet (desktop and mobile) · shared design system · print and social media.",
+        menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
+        footer: "©2026 Thomas Houdard · All rights reserved",
+
+        axis_badge: "Design & communication",
+        axis_hero_sub: "Professional experience · Web design & communication",
+        axis_hero_title: "Axis Import — Web Designer & Communications Officer",
+        axis_hero_p1: "Axis Import supports individuals and businesses with logistics between Europe and Sub-Saharan Africa: parcel import-export and vehicle delivery.",
+        axis_hero_p2: "I carry the brand’s visual identity across every touchpoint: brand guidelines, website, customer portal, intranet, print and social media.",
+        axis_meta_role: "Web designer & communications",
+        axis_meta_contract: "Permanent contract",
+        axis_meta_date: "Current",
+        badge_axis_charte: "<span class='dot'></span>Brand guidelines",
+        badge_axis_uiux: "<span class='dot'></span>UI/UX",
+        badge_axis_ds: "<span class='dot'></span>Design system",
+        badge_axis_comm: "<span class='dot'></span>Communication",
+        axis_cta_role: "View my role",
+        axis_cta_site: "View Figma mockups",
+
+        axis_context_title: "01 — Context",
+        axis_context_p1: "Based in Écully, near Lyon, Axis Import brings two services under one roof: shipping parcels, barrels and pallets to Sub-Saharan Africa, and delivering vehicles across Europe.",
+        axis_context_p2: "The company serves both individuals and businesses with a clear promise: instant quotes, transparent pricing and tracking from pickup to delivery.",
+
+        axis_role_title: "02 — My role",
+        axis_role_intro: "My role combines two hats: web designer, designing the interfaces of the website and internal tools, and communications officer, keeping a consistent identity from digital to physical.",
+
+        axis_charte_title: "03 — Visual identity & brand guidelines",
+        axis_charte1: "Wrote the complete brand guidelines (logo, colours, typography, visual language, tone of voice).",
+        axis_charte2: "Logo usage rules: variants, construction, clear space, minimum sizes.",
+        axis_charte3: "Blue / gold / white palette with contrasts checked against WCAG AA.",
+        axis_charte4: "Single-family type system (Inter) aligned with the website’s design system.",
+        axis_charte_lead: "The goal: give Axis Import a consistent, accessible identity that the whole team can apply on its own, from the website to social media, without needing a designer for every asset.",
+        axis_kpi_pages: "pages of guidelines",
+        axis_kpi_chapters: "chapters",
+        axis_kpi_logo: "logo variants",
+        axis_kpi_colors: "documented colours",
+        axis_kpi_styles: "text styles",
+        axis_kpi_wcag: "WCAG contrasts checked",
+        axis_skills_title: "Skills demonstrated",
+        axis_skill1_title: "Brand identity",
+        axis_skill1_desc: "Logo in 3 variants, 8 × 8 construction grid, clear space, minimum sizes and documented misuse rules.",
+        axis_skill2_title: "Colour & accessibility",
+        axis_skill2_desc: "A palette built for accessibility: every text / background pairing is checked, up to a 14.9:1 ratio.",
+        axis_skill3_title: "Type system",
+        axis_skill3_desc: "One family (Inter), 4 weights and 22 named styles, mirrored exactly in the website’s design system.",
+        axis_skill4_title: "Shared components",
+        axis_skill4_desc: "Buttons, badges, forms and icons shared by the website, customer portal and intranet.",
+        axis_skill5_title: "Tone of voice",
+        axis_skill5_desc: "Editorial principles (clear, reassuring, premium) illustrated with “do” and “don’t” examples.",
+        axis_skill6_tag: "Handover",
+        axis_skill6_title: "Documentation",
+        axis_skill6_desc: "A reference guide that lets the team and external partners apply the brand on their own.",
+        axis_plates_title: "Excerpts from the guidelines",
+        axis_shot_declinaisons: "<strong>Logo variants</strong> — horizontal, vertical and symbol, covering every format from website to favicon.",
+        axis_shot_construction: "<strong>Construction</strong> — a symbol drawn on an 8 × 8 grid, with simple, reproducible proportions.",
+        axis_shot_interdits: "<strong>Misuse rules</strong> — clear visual rules that protect the brand when others use it.",
+        axis_shot_contrastes: "<strong>Contrast & accessibility</strong> — pairings validated against WCAG AA (≥ 4.5:1 for body text).",
+        axis_shot_pictos: "<strong>Icons</strong> — gold stroke on blue, 24 px grid, SVG export.",
+        axis_shot_elements: "<strong>Graphic elements</strong> — the moving arc, the gold rule and the crossed roads, all derived from the logo.",
+        axis_callout_title: "Looking for someone who can create a brand identity and carry it all the way to the product?",
+        axis_callout_desc: "Brand guidelines, design system, web interfaces and communication materials: let’s talk about your needs.",
+        axis_color_blue: "Primary blue",
+        axis_color_gold: "Metallic gold",
+        axis_color_white: "White",
+        axis_color_deep: "Deep blue",
+
+        axis_web_title: "04 — Web & applications",
+        axis_web1: "Designed the axisimport.fr website: responsive grids (desktop, tablet, mobile), components and quote flow.",
+        axis_web2: "Designed the customer portal: shipment tracking on a map, status badges, tracking steps and document signing.",
+        axis_web3: "Designed the intranet: tasks, calendar and internal communication, with controlled information density.",
+        axis_web4: "A shared design system (buttons, forms, badges) across website, customer portal and intranet.",
+
+        axis_comm_title: "05 — Print & social media",
+        axis_comm2: "Business cards and printed materials (CMYK, bleed, hot-foil gold).",
+        axis_comm3: "Banners, avatars and post templates for LinkedIn, Facebook and Instagram (posts, stories).",
+        axis_comm4: "Defined the editorial line: content pillars, posting rhythm and a reassuring, professional tone of voice.",
+
+        axis_tools_title: "06 — Tools & environment",
+        axis_tool_figma_sub: "Design & design system",
+        axis_tool_figma_desc: "Mockups for the website, customer portal and intranet, colour variables and text styles.",
+        axis_tool_inter_sub: "Typography",
+        axis_tool_inter_desc: "The brand’s single typeface, used in four weights across all media.",
+        axis_tool_phosphor_sub: "Icons",
+        axis_tool_phosphor_desc: "Base library for consistent iconography, gold stroke on blue.",
+        axis_tool_print_sub: "Production files",
+        axis_tool_print_desc: "CMYK vector files ready for the printer.",
+
+        axis_apport_title: "07 — What this experience brings me",
+        axis_apport_text: "This role lets me steer a brand identity end to end: from brand guidelines to digital product, all the way to print and social media. It strengthens my holistic view of design, where consistency between interface, message and physical media is what makes a brand strong.",
+
+        axis_shot_vitrine_title: "Showcase website",
+        axis_shot_client_title: "Customer portal",
+        axis_shot_intranet_title: "Intranet",
+        axis_label_desktop: "Desktop",
+        axis_label_mobile: "Mobile",
+        axis_scroll_hint: "Scroll inside the screens to browse the pages, click a thumbnail to enlarge it.",
+        axis_more_sv_import: "Import-Export · desktop",
+        axis_more_sv_convoyage: "Vehicle delivery · mobile",
+        axis_more_ec_commande: "Delivery order · desktop",
+        axis_more_ec_tarifs: "Pricing · desktop",
+        axis_more_ec_documents: "Documents · desktop",
+        axis_more_ec_suivi: "Shipment tracking · mobile",
+        axis_more_ec_tarifs_m: "Pricing · mobile",
+        axis_more_ec_messages: "Messages · mobile",
+        axis_more_in_messages: "Messaging · desktop",
+        axis_more_in_dossier: "My file · desktop",
+        axis_more_in_actus: "News · mobile",
+        axis_more_in_dossier_m: "My file · mobile",
+        axis_more_in_frais: "Expense report · mobile",
+        axis_shot_vitrine: "Showcase website — header and home page hero",
+        axis_shot_client: "Customer portal — live shipment tracking",
+        axis_shot_intranet: "Intranet — team tasks, calendar and priorities",
+        axis_shot_statuts: "Design system — status badges, tracking steps, routes and documents",
+        axis_shot_facebook: "Facebook cover",
+        axis_shot_carte: "Business card — front & back",
+        axis_shot_banniere: "LinkedIn banner",
+        axis_shot_post1: "4:5 post — services",
+        axis_shot_post2: "1:1 post — key figures",
+        axis_shot_post3: "1:1 post — customer review",
+        axis_shot_story: "9:16 story",
+        axis_cal_title: "Editorial calendar",
+        axis_cal_lead: "To move from one-off visuals to a managed communication plan, I built a quarterly calendar: every post has a content pillar, a network, a format, a visual to produce and a measurable goal.",
+        axis_shot_calendrier: "<strong>December 2026 → February 2027</strong> — pillars taken from the brand guidelines, recommended posting slots and a status for every post. Scroll or click to enlarge.",
+
+        axis_figma_title: "Figma mockups",        axis_figma_web: "Web design",
+        axis_figma_comm: "Communication",
+        axis_figma_open: "View on Figma",
+        axis_figma_vitrine: "Showcase website",
+        axis_figma_vitrine_desc: "The public axisimport.fr website: services, quote request and FAQ.",
+        axis_figma_client: "Customer portal",
+        axis_figma_client_desc: "The customer account: shipment tracking, orders, documents to sign and messaging.",
+        axis_figma_intranet: "Intranet",
+        axis_figma_intranet_desc: "The team’s internal tool: tasks, calendar and internal communication.",
+        axis_figma_comm2: "Communication materials",
+        axis_figma_comm2_desc: "Brand guidelines, print and social media.",
+
+        axis_site_title: "Discover Axis Import",
+        axis_site_desc: "To discover the parcel import-export and vehicle delivery services, visit the official website.",
+        axis_site_button: "Open company website",
+
+        exp_nav_prev: "Previous experience ←",
+        exp_nav_next: "Next experience →",
+        exp_nav_all: "See all my experiences",
+        exp_cta_title: "Want to talk about my background?",
+        exp_cta_button: "Contact me",
+        exp_cta_cv: "View my CV"
+      }
+    };
+  </script>
+  <script>
+    /* Défilement automatique des écrans (ordinateur + mobile).
+       Pause au survol / au toucher : le visiteur peut scroller lui-même. */
+    (function () {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const SPEED = 60;      // px par seconde
+      const HOLD = 1600;     // pause en haut et en bas (ms)
+      const screens = document.querySelectorAll(".axis-device-row .screen");
+      screens.forEach((el) => {
+        const s = { pos: 0, dir: 1, wait: HOLD, paused: false, last: 0 };
+        let resumeT;
+        const pause = () => { clearTimeout(resumeT); s.paused = true; };
+        const resume = (delay) => {
+          clearTimeout(resumeT);
+          resumeT = setTimeout(() => { s.pos = el.scrollTop; s.paused = false; s.last = 0; }, delay);
+        };
+        el.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") pause(); });
+        el.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") resume(600); });
+        el.addEventListener("touchstart", pause, { passive: true });
+        el.addEventListener("touchend", () => resume(3000), { passive: true });
+
+        function tick(t) {
+          const max = el.scrollHeight - el.clientHeight;
+          const r = el.getBoundingClientRect();
+          const visible = r.bottom > 0 && r.top < innerHeight && r.width > 0;
+          if (visible && !s.paused && max > 4) {
+            const dt = s.last ? Math.min(t - s.last, 50) : 0;
+            if (s.wait > 0) s.wait -= dt;
+            else {
+              // retour vers le haut 4x plus rapide
+              s.pos += s.dir * SPEED * (s.dir < 0 ? 4 : 1) * dt / 1000;
+              if (s.pos >= max) { s.pos = max; s.dir = -1; s.wait = HOLD; }
+              if (s.pos <= 0) { s.pos = 0; s.dir = 1; s.wait = HOLD; }
+              el.scrollTop = s.pos;
+            }
+          }
+          s.last = t;
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -4,19 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Expériences Professionnelles - Thomas Houdard</title>
-    <meta name="description" content="Expériences professionnelles de Thomas Houdard : Freelance UX/UI, Support Client, Développement Web." />
+    <meta name="description" content="Expériences professionnelles de Thomas Houdard : Web Designer chez Axis Import, UX/UI Designer chez IronCat à Vilnius, missions freelance UX/UI." />
     <meta property="og:title" content="Expériences Professionnelles" />
-    <meta property="og:description" content="Freelance, support client, développement web." />
+    <meta property="og:description" content="Axis Import, IronCat, freelance UX/UI, Sud Trading Company, Chromateq." />
     <meta property="og:url" content="https://thomashoudard.com/experiencesProfessionnelles" />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=1" />
+    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
     <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
     <style>
         /* Identité subtile par expérience — 90% portfolio / 10% entreprise */
+        .experience-grid .experience-card.card-axis { border-top: 3px solid #D4AF37; }
+        .experience-grid .experience-card.card-axis img { object-fit: cover; padding: 0; }
+        .experience-grid .experience-card.card-axis .category { color: #e6cd7a; border-color: rgba(212,175,55,.45); }
+        .experience-grid .experience-card.card-axis:hover { box-shadow: 0 18px 40px rgba(212,175,55,.16); }
+
         .experience-grid .experience-card.card-ironcat { border-top: 3px solid #9fb4c7; }
         .experience-grid .experience-card.card-ironcat .category { color: #c3d3e0; border-color: rgba(159,180,199,.45); }
         .experience-grid .experience-card.card-ironcat:hover { box-shadow: 0 18px 40px rgba(159,180,199,.16); }
@@ -28,6 +35,7 @@
         .experience-grid .experience-card.card-stc { border-top: 3px solid #9aa3b2; }
         .experience-grid .experience-card.card-stc .category { color: #c7ced8; border-color: rgba(154,163,178,.45); }
         .experience-grid .experience-card.card-stc:hover { box-shadow: 0 18px 40px rgba(154,163,178,.16); }
+        .exp-dates { font-size: 13px; color: var(--text-dim); letter-spacing: .02em; }
     </style>
 </head>
 <body>
@@ -36,7 +44,7 @@
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -63,52 +71,57 @@
     </div>
 </nav>
 
-    <main>
+    <main class="wrapper">
         <section class="reveal">
             <div class="section-header">
-                <h2 data-key="titre_exp_pro">Expériences Professionnelles</h2>
+                <h1 data-key="titre_exp_pro">Expériences Professionnelles</h1>
                 <div class="bar"></div>
             </div>
             <div class="experience-grid">
+                <div class="experience-card card-axis">
+                    <img src="images/expro/axisimport.png" alt="Logo Axis Import">
+                    <span class="category" data-key="badge_exp_current">Poste actuel · CDI</span>
+                    <h3>Axis Import</h3>
+                    <h4 data-key="exp_pro_axis_role">Web Designer & Chargé de communication</h4>
+                    <span class="exp-dates" data-key="exp_dates_axis">Nov. 2026 – aujourd'hui</span>
+                    <p data-key="exp_pro_axis_desc"></p>
+                    <a href="axisimport.html" class="btn btn-primary" data-key="button_plus">Voir l'expérience →</a>
+                </div>
                 <div class="experience-card card-ironcat">
                     <img src="images/expro/Ironcat.png" alt="Ironcat">
                     <span class="category" data-key="badge_exp_international">Expérience internationale</span>
                     <h3>Ironcat</h3>
                     <h4 data-key="exp_pro_ironcat_role">UX/UI Designer & Développeur Web</h4>
+                    <span class="exp-dates" data-key="exp_dates_ironcat">Avr. 2026 – Juil. 2026 · Vilnius</span>
                     <p data-key="exp_pro_ironcat_desc"></p>
-                    <a href="ironcat.html" class="btn btn-primary" data-key="button_plus">
-                        Plus d'infos
-                    </a>
+                    <a href="ironcat.html" class="btn btn-primary" data-key="button_plus">Voir l'expérience →</a>
                 </div>
                 <div class="experience-card">
-                    <img src="images/photoprofil.webp" alt="Freelance">
+                    <img src="images/photoprofil-2026.webp" alt="Thomas Houdard, freelance">
                     <span class="category" data-key="badge_exp_freelance">Activité freelance</span>
                     <h3>Freelance</h3>
-                    <h4 data-key="exp_pro_freelance_role">UI/UX & Product Designer · Front-End</h4>
+                    <h4 data-key="exp_pro_freelance_role">UX/UI Designer & Développeur web</h4>
+                    <span class="exp-dates" data-key="exp_dates_freelance">Juin 2025 – Oct. 2026</span>
                     <p data-key="exp_pro_freelance_desc"></p>
-                    <a href="freelance.html" class="btn btn-primary" data-key="button_plus">Plus d'infos</a>
+                    <a href="freelance.html" class="btn btn-primary" data-key="button_plus">Voir l'expérience →</a>
+                </div>
+                <div class="experience-card card-stc">
+                    <img src="images/expro/stc.png" alt="Sud Trading Company">
+                    <span class="category" data-key="badge_exp_frontend">Mission Front-End</span>
+                    <h3>Sud Trading Company</h3>
+                    <h4 data-key="exp_pro_stc_role">Développeur Web Angular</h4>
+                    <span class="exp-dates" data-key="exp_dates_stc">Déc. 2024 – Janv. 2025 · Montpellier</span>
+                    <p data-key="exp_pro_stc_desc"></p>
+                    <a href="sudtradingcompany.html" class="btn btn-primary" data-key="button_plus">Voir l'expérience →</a>
                 </div>
                 <div class="experience-card card-chromateq">
                     <img src="images/expro/chromateq.png" alt="Chromateq">
                     <span class="category" data-key="badge_exp_support">Support technique</span>
                     <h3>Chromateq</h3>
                     <h4 data-key="exp_pro_chromateq_role">Technicien Support Client</h4>
+                    <span class="exp-dates" data-key="exp_dates_chromateq">Juil. 2023 – Janv. 2024 · Montpellier</span>
                     <p data-key="exp_pro_chromateq_desc"></p>
-                    <a href="chromateq.html" class="btn btn-primary" data-key="button_plus">Plus d'infos</a>
-                </div>
-            </div>
-            <div class="experience-grid">
-                <div class="experience-card card-stc">
-                    <img src="images/expro/stc.png" alt="Sud Trading Company">
-                    <span class="category" data-key="badge_exp_frontend">Mission Front-End</span>
-                    <h3>Sud Trading Company</h3>
-                    <h4 data-key="exp_pro_stc_role">Développeur Web Angular</h4>
-                    <p data-key="exp_pro_stc_desc"></p>
-                    <a href="sudtradingcompany.html" class="btn btn-primary" data-key="button_plus">Plus d'infos</a>
-                </div>
-                <div>
-                </div>
-                <div>
+                    <a href="chromateq.html" class="btn btn-primary" data-key="button_plus">Voir l'expérience →</a>
                 </div>
             </div>
         </section>
@@ -132,37 +145,53 @@
             fr: {
                 menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
                 titre_exp_pro:"Expériences Professionnelles",
+                badge_exp_current:"Poste actuel · CDI",
+                exp_pro_axis_role:"Web Designer & Chargé de communication",
+                exp_dates_axis:"Nov. 2026 – aujourd'hui",
+                exp_dates_ironcat:"Avr. 2026 – Juil. 2026 · Vilnius",
+                exp_dates_freelance:"Juin 2025 – Oct. 2026",
+                exp_dates_stc:"Déc. 2024 – Janv. 2025 · Montpellier",
+                exp_dates_chromateq:"Juil. 2023 – Janv. 2024 · Montpellier",
+                exp_pro_axis_desc:"Charte graphique, design du site, de l’espace client et de l’intranet, covering des véhicules et réseaux sociaux pour un spécialiste de la logistique Europe ↔ Afrique.",
                 badge_exp_international:"Expérience internationale",
                 badge_exp_freelance:"Activité freelance",
                 badge_exp_support:"Support technique",
                 badge_exp_frontend:"Mission Front-End",
                 exp_pro_ironcat_role:"UX/UI Designer & Développeur Web",
                 exp_pro_ironcat_desc:"Conception d’interfaces, développement web et contribution à une expérience VR dans un environnement international.",
-                exp_pro_freelance_role:"UI/UX & Product Designer · Front-End",
-                exp_pro_freelance_desc:"Conception UX/UI et développement Front-End pour différents projets digitaux.",
+                exp_pro_freelance_role:"UX/UI Designer & Développeur web",
+                exp_pro_freelance_desc:"Mission UX/UI pour la start-up Kaspereo (audit, design system, prototype Figma), et projets personnels de sites web conçus et mis en ligne de A à Z.",
                 exp_pro_chromateq_role:"Technicien Support Client",
                 exp_pro_chromateq_desc:"Support technique international, tests fonctionnels et création de documentation pour des solutions de contrôle d’éclairage.",
                 exp_pro_stc_role:"Développeur Web Angular",
                 exp_pro_stc_desc:"Développement Front-End Angular et amélioration d’une application métier dans un environnement technique.",
-                button_plus:"Plus d'infos",
+                button_plus:"Voir l'expérience →",
                 footer:"©2026 Thomas Houdard · Tous droits réservés"
             },
             en: {
                 menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
                 titre_exp_pro:"Professional Experience",
+                badge_exp_current:"Current role · Full-time",
+                exp_pro_axis_role:"Web Designer & Communications Officer",
+                exp_dates_axis:"Nov. 2026 – present",
+                exp_dates_ironcat:"Apr. 2026 – Jul. 2026 · Vilnius",
+                exp_dates_freelance:"Jun. 2025 – Oct. 2026",
+                exp_dates_stc:"Dec. 2024 – Jan. 2025 · Montpellier",
+                exp_dates_chromateq:"Jul. 2023 – Jan. 2024 · Montpellier",
+                exp_pro_axis_desc:"Brand guidelines, website, customer portal and intranet design, van wraps and social media for a Europe ↔ Africa logistics specialist.",
                 badge_exp_international:"International experience",
                 badge_exp_freelance:"Freelance activity",
                 badge_exp_support:"Technical support",
                 badge_exp_frontend:"Front-End mission",
                 exp_pro_ironcat_role:"UX/UI Designer & Web Developer",
                 exp_pro_ironcat_desc:"Designing interfaces, web development and contributing to a VR experience in an international environment.",
-                exp_pro_freelance_role:"UI/UX & Product Designer · Front-End",
-                exp_pro_freelance_desc:"UX/UI design and Front-End development for various digital projects.",
+                exp_pro_freelance_role:"UX/UI Designer & Web Developer",
+                exp_pro_freelance_desc:"UX/UI assignment for the start-up Kaspereo (audit, design system, Figma prototype), plus personal website projects designed and launched end to end.",
                 exp_pro_chromateq_role:"Customer Support Technician",
                 exp_pro_chromateq_desc:"International technical support, functional testing and documentation for lighting control solutions.",
                 exp_pro_stc_role:"Angular Web Developer",
                 exp_pro_stc_desc:"Front-End Angular development and improvements to a business application in a technical environment.",
-                button_plus:"More info",
+                button_plus:"View experience →",
                 footer:"©2026 Thomas Houdard · All rights reserved"
             }
         };

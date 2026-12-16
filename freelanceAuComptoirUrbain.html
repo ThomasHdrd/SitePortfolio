@@ -13,9 +13,11 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="motion.css?v=10" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <script src="script.js" defer></script>
+    <script src="motion.js?v=10" defer></script>
   <style>
     body.comptoir-v2 {
       --primary: #8a6a12;
@@ -34,7 +36,7 @@
       <div class="brand">
         <div class="brand-title">
           <h3>Thomas Houdard</h3>
-          <small>UI/UX & PRODUCT DESIGNER · FRONT-END</small>
+          <small>UX/UI · PRODUCT · WEB DESIGNER · COMMUNICATION</small>
         </div>
       </div>
 
@@ -68,19 +70,16 @@
     <!-- HERO -->
     <section class="hero reveal">
       <div class="hero-intro">
-        <span class="category" data-key="comptoir_badge">Projet client · Freelance</span>
+        <span class="category" data-key="comptoir_badge">Projet personnel · Conçu et mis en ligne de A à Z</span>
         <p class="hero-sub" data-key="comptoir_hero_sub">Étude de cas · Direction artistique · UI/UX Design</p>
 
-        <h1 data-key="comptoir_hero_title">Au Comptoir Urbain — Restaurant de Luxe</h1>
+        <h1 data-key="comptoir_hero_title">Au Comptoir Urbain — Restaurant gastronomique</h1>
 
         <div class="company-meta">
-          <span data-key="comptoir_meta_role">UI/UX Designer &amp; Développeur Front-End freelance</span>
+          <span data-key="comptoir_meta_role">UI/UX Designer &amp; Développeur Front-End</span>
         </div>
 
-        <p data-key="comptoir_hero_p1">
-          Direction artistique et design d'identité visuelle pour Au Comptoir Urbain, restaurant gastronomique haut de gamme.
-          Objectif : créer une identité raffinée, premium et mémorable reflétant l'excellence culinaire.
-        </p>
+        <p data-key="comptoir_hero_p1">Direction artistique, identité visuelle et site web pour Au Comptoir Urbain, restaurant gastronomique. Objectif : une identité raffinée et reconnaissable, qui donne envie de réserver.</p>
 
         <p data-key="comptoir_hero_p2">
           Travail réalisé : direction artistique, palette couleur et typographie, système de design,
@@ -109,18 +108,34 @@
       </div>
 
       <!-- Right column (gallery preview) -->
-      <div class="video-wrap" style="align-self:start">
-        <div class="proto-wrap">
-          <p style="font-size:.92rem;color:var(--text-dim)" data-key="comptoir_side_note">
-            Aperçu de l'identité visuelle
-          </p>
-
-          <div class="gallery">
-            <img loading="lazy" src="images/freelance/AuComptoirUrbain/DesignDesktop.JPG" alt="Au Comptoir Urbain - identité visuelle" style="width:100%;">
+      <div class="showcase fl-showcase one-phone" style="align-self:center">
+        <div class="stage">
+          <div class="device browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>Au Comptoir Urbain</span></div>
+            <div class="screen"><img class="autoscroll" src="images/freelance/AuComptoirUrbain/DesignDesktop.JPG" alt="Site d'Au Comptoir Urbain, version ordinateur"></div>
           </div>
+          <div class="device phone phone-a">
+            <div class="screen"><img class="autoscroll" src="images/freelance/showcase/acu_mobile.webp" alt="Site d'Au Comptoir Urbain, version mobile"></div>
+          </div>
+        </div>
+        <div class="fig-cursor" aria-hidden="true">
+          <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.9L6.5 18z" fill="#e56c6c" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>Thomas</span>
         </div>
       </div>
     </section>
+
+    <!-- EN BREF -->
+    <section class="reveal tldr-wrap">
+      <span class="tldr-title" data-key="tldr_title">En bref</span>
+      <dl class="tldr">
+          <div><dt data-key="tldr_l1">Enjeu</dt><dd data-key="freelanceAuComptoirUrbain_tldr_1">Exprimer le prestige d’un restaurant gastronomique sans tomber dans le déjà-vu, tout en facilitant la réservation.</dd></div>
+          <div><dt data-key="tldr_l2">Mon rôle</dt><dd data-key="freelanceAuComptoirUrbain_tldr_2">UI/UX designer et développeur front-end, seul sur le projet : direction artistique, design et intégration.</dd></div>
+          <div><dt data-key="tldr_l3">Cadre</dt><dd data-key="freelanceAuComptoirUrbain_tldr_3">Projet personnel · brief : l’identité et le site d’un restaurant gastronomique · ordinateur et mobile.</dd></div>
+          <div><dt data-key="tldr_l4">Livrables</dt><dd data-key="freelanceAuComptoirUrbain_tldr_4">Direction artistique · palette et typographie · logo décliné · système de design · design et intégration du site.</dd></div>
+      </dl>
+    </section>
+
 
     <!-- CONTEXTE -->
     <section class="reveal" id="contexte">
@@ -132,19 +147,16 @@
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
         <div class="card">
           <h4 data-key="comptoir_context_problem_title">Défi</h4>
-          <p data-key="comptoir_context_problem">
-            Au Comptoir Urbain, restaurant gastronomique de luxe, avait besoin d'une identité visuelle distinctive et premium.
-            Nécessité de communiquer l'excellence, la raffinement et la singularité de l'établissement.
-          </p>
+          <p data-key="comptoir_context_problem">Exprimer le prestige d’un restaurant gastronomique sans tomber dans les codes vus partout, et rendre la réservation simple dès l’arrivée sur le site.</p>
         </div>
 
         <div class="card">
           <h4 data-key="comptoir_context_goal_title">Objectifs</h4>
           <ul>
-            <li data-key="comptoir_goal_1">Créer une identité visuelle luxury distinctive</li>
-            <li data-key="comptoir_goal_2">Communiquer le prestige et l'excellence culinaire</li>
-            <li data-key="comptoir_goal_3">Développer une cohérence visuelle sur l'ensemble du site, desktop et mobile</li>
-            <li data-key="comptoir_goal_4">Proposer une expérience premium et mémorable</li>
+            <li data-key="comptoir_goal_1">Créer une identité visuelle haut de gamme et reconnaissable</li>
+            <li data-key="comptoir_goal_2">Traduire l’exigence de la cuisine dans le design</li>
+            <li data-key="comptoir_goal_3">Garder une cohérence visuelle sur tout le site, ordinateur et mobile</li>
+            <li data-key="comptoir_goal_4">Mettre la réservation à portée de clic</li>
           </ul>
         </div>
       </div>
@@ -160,14 +172,11 @@
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
         <div class="card">
           <h4 data-key="comptoir_strategy_title">Stratégie de marque</h4>
-          <p data-key="comptoir_strategy_p">
-            Immersion dans l'univers du restaurant : ambiance, cuisine, clientèle. Définition du positionnement :
-            luxury, gastronomique, urbain et raffiné. Construction d'une identité mémorable et distinctive.
-          </p>
+          <p data-key="comptoir_strategy_p">Analyse de l’univers du restaurant (ambiance, cuisine, clientèle) pour définir un positionnement : gastronomique, urbain et raffiné.</p>
           <ul>
-            <li data-key="comptoir_strategy_1">Positionnement premium et culinaire</li>
-            <li data-key="comptoir_strategy_2">Valeurs : excellence, raffinement, innovation</li>
-            <li data-key="comptoir_strategy_3">Cible : clientèle haut de gamme et aventurière</li>
+            <li data-key="comptoir_strategy_1">Positionnement gastronomique haut de gamme</li>
+            <li data-key="comptoir_strategy_2">Valeurs : exigence, raffinement, créativité</li>
+            <li data-key="comptoir_strategy_3">Cible : clientèle exigeante, curieuse de nouvelles expériences culinaires</li>
           </ul>
         </div>
 
@@ -179,8 +188,8 @@
           </p>
           <ul>
             <li data-key="comptoir_visual_1">Couleurs : or, noir, blanc, terracotta</li>
-            <li data-key="comptoir_visual_2">Typographie : sérif elegant et sans-serif moderne</li>
-            <li data-key="comptoir_visual_3">Imagerie : photographie culinaire premium</li>
+            <li data-key="comptoir_visual_2">Typographie : une serif élégante pour les titres, une sans-serif moderne pour le texte</li>
+            <li data-key="comptoir_visual_3">Images : photographie culinaire soignée</li>
           </ul>
         </div>
       </div>
@@ -231,10 +240,7 @@
 
         <div class="card">
           <h4 data-key="comptoir_typography_title">Typographie</h4>
-          <p data-key="comptoir_typography_p">
-            Hiérarchie typographique claire et élégante. Serif pour les titres (prestige), sans-serif pour le corps de texte (lisibilité).
-            Espacements généreux et équilibrage visuel premium.
-          </p>
+          <p data-key="comptoir_typography_p">Une hiérarchie claire : serif pour les titres (prestige), sans-serif pour le texte (lisibilité), et des espacements généreux.</p>
           <ul>
             <li data-key="comptoir_typography_1">Titres : police serif élégante</li>
             <li data-key="comptoir_typography_2">Corps : police sans-serif lisible</li>
@@ -244,27 +250,21 @@
 
         <div class="card">
           <h4 data-key="comptoir_colors_title">Palette couleur</h4>
-          <p data-key="comptoir_colors_p">
-            Harmonie minimaliste avec profondeur. Couleurs primaires et accessoires utilisées
-            stratégiquement pour créer raffinement et distinction.
-          </p>
+          <p data-key="comptoir_colors_p">Une palette réduite et contrastée : l’or et le noir portent l’identité, le blanc et la terracotta servent de respiration.</p>
           <ul>
             <li data-key="comptoir_colors_1">Primaire : Or et Noir</li>
             <li data-key="comptoir_colors_2">Secondaire : Blanc, Gris clair, Terracotta</li>
-            <li data-key="comptoir_colors_3">Contrastes et nuances pour subtilité</li>
+            <li data-key="comptoir_colors_3">Contrastes vérifiés pour la lisibilité</li>
           </ul>
         </div>
 
         <div class="card">
           <h4 data-key="comptoir_components_title">Composants</h4>
-          <p data-key="comptoir_components_p">
-            Système modulaire cohérent : boutons, cartes, formulaires, éléments interactifs.
-            Chaque composant conçu pour excellence et cohérence brand.
-          </p>
+          <p data-key="comptoir_components_p">Un système modulaire et cohérent : boutons, cartes, formulaires et éléments interactifs partagent les mêmes règles de couleur, d’espacement et de typographie.</p>
           <ul>
             <li data-key="comptoir_components_1">Boutons et appels à action</li>
             <li data-key="comptoir_components_2">Cartes et conteneurs</li>
-            <li data-key="comptoir_components_3">Micro-interactions élégantes</li>
+            <li data-key="comptoir_components_3">Micro-interactions discrètes</li>
           </ul>
         </div>
       </div>
@@ -279,18 +279,15 @@
 
       <div style="display:grid;gap:2rem;grid-template-columns:1fr">
         <div class="card">
-          <p data-key="comptoir_result_p">
-            Une identité visuelle cohérente et un site web premium reflétant le prestige et l'excellence de Au Comptoir Urbain,
-            avec une direction artistique appliquée à l'ensemble des pages, desktop et mobile.
-          </p>
+          <p data-key="comptoir_result_p">Une identité visuelle cohérente et un site qui applique la même direction artistique à toutes les pages, sur ordinateur comme sur mobile.</p>
 
           <h4 data-key="comptoir_result_keys_title">Points clés</h4>
           <ul>
-            <li data-key="comptoir_result_1">Identité distinctive et luxury</li>
+            <li data-key="comptoir_result_1">Identité reconnaissable et haut de gamme</li>
             <li data-key="comptoir_result_2">Cohérence visuelle entre desktop et mobile</li>
             <li data-key="comptoir_result_3">Système de design (couleurs, typographie, composants) appliqué au site</li>
-            <li data-key="comptoir_result_4">Expérience premium et mémorable</li>
-            <li data-key="comptoir_result_5">Communication marque claire et élégante</li>
+            <li data-key="comptoir_result_4">Accès à la réservation visible sur chaque page</li>
+            <li data-key="comptoir_result_5">Un ton de marque sobre et élégant</li>
           </ul>
         </div>
 
@@ -365,8 +362,11 @@
 
     <!-- CTA SECONDAIRE -->
     <section class="reveal" style="text-align:center;padding:2.5rem 1rem">
-      <h2 style="margin-bottom:.6rem;font-size:1.3rem" data-key="nav_cta_title">Vous avez un projet similaire ?</h2>
-      <a href="TravaillerAvecMoi.html" class="btn btn-primary" data-key="nav_cta_button">Parler de mon projet</a>
+      <h2 style="margin-bottom:.9rem;font-size:1.3rem" data-key="nav_cta_title">Ce projet vous parle ? Échangeons sur un poste.</h2>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-primary" data-key="nav_cta_button">Me contacter</a>
+        <a href="cv/CV2027_ThomasHoudard_Designer_FR.pdf" target="_blank" rel="noopener" data-cv class="btn btn-outline" data-key="nav_cta_cv">Voir mon CV</a>
+      </div>
     </section>
   </main>
 
@@ -397,14 +397,23 @@
   <script>
     const translations = {
       fr: {
+        tldr_title: "En bref",
+        tldr_l1: "Enjeu",
+        tldr_l2: "Mon rôle",
+        tldr_l3: "Cadre",
+        tldr_l4: "Livrables",
+        freelanceAuComptoirUrbain_tldr_1: "Exprimer le prestige d’un restaurant gastronomique sans tomber dans le déjà-vu, tout en facilitant la réservation.",
+        freelanceAuComptoirUrbain_tldr_2: "UI/UX designer et développeur front-end, seul sur le projet : direction artistique, design et intégration.",
+        freelanceAuComptoirUrbain_tldr_3: "Projet personnel · brief : l’identité et le site d’un restaurant gastronomique · ordinateur et mobile.",
+        freelanceAuComptoirUrbain_tldr_4: "Direction artistique · palette et typographie · logo décliné · système de design · design et intégration du site.",
         menu_about:"Accueil",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Expériences Professionnelles",menu_projects_mobile:"Applications mobiles",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Développement Web",menu_projects_personal:"Perso",menu_contact:"Contact",menu_cv:"Travailler avec moi",
         footer: "©2026 Thomas Houdard · Tous droits réservés",
 
-        comptoir_badge: "Projet client · Freelance",
-        comptoir_meta_role: "UI/UX Designer &amp; Développeur Front-End freelance",
+        comptoir_badge: "Projet personnel · Conçu et mis en ligne de A à Z",
+        comptoir_meta_role: "UI/UX Designer &amp; Développeur Front-End",
         comptoir_hero_sub: "Étude de cas · Direction artistique · UI/UX Design",
-        comptoir_hero_title: "Au Comptoir Urbain — Restaurant de Luxe",
-        comptoir_hero_p1: "Direction artistique et design d'identité visuelle pour Au Comptoir Urbain, restaurant gastronomique haut de gamme. Objectif : créer une identité raffinée, premium et mémorable reflétant l'excellence culinaire.",
+        comptoir_hero_title: "Au Comptoir Urbain — Restaurant gastronomique",
+        comptoir_hero_p1: "Direction artistique, identité visuelle et site web pour Au Comptoir Urbain, restaurant gastronomique. Objectif : une identité raffinée et reconnaissable, qui donne envie de réserver.",
         comptoir_hero_p2: "Travail réalisé : direction artistique, palette couleur et typographie, système de design, design UI/UX et intégration du site du restaurant.",
         comptoir_side_note: "Aperçu de l'identité visuelle",
         cta_see_final: "Voir le résultat",
@@ -412,24 +421,24 @@
 
         comptoir_context_title: "Contexte",
         comptoir_context_problem_title: "Défi",
-        comptoir_context_problem: "Au Comptoir Urbain, restaurant gastronomique de luxe, avait besoin d'une identité visuelle distinctive et premium. Nécessité de communiquer l'excellence, la raffinement et la singularité de l'établissement.",
+        comptoir_context_problem: "Exprimer le prestige d’un restaurant gastronomique sans tomber dans les codes vus partout, et rendre la réservation simple dès l’arrivée sur le site.",
         comptoir_context_goal_title: "Objectifs",
-        comptoir_goal_1: "Créer une identité visuelle luxury distinctive",
-        comptoir_goal_2: "Communiquer le prestige et l'excellence culinaire",
-        comptoir_goal_3: "Développer une cohérence brand sur tous les supports",
-        comptoir_goal_4: "Proposer une expérience premium et mémorable",
+        comptoir_goal_1: "Créer une identité visuelle haut de gamme et reconnaissable",
+        comptoir_goal_2: "Traduire l’exigence de la cuisine dans le design",
+        comptoir_goal_3: "Garder une cohérence visuelle sur tout le site, ordinateur et mobile",
+        comptoir_goal_4: "Mettre la réservation à portée de clic",
 
         comptoir_approach_title: "Approche",
         comptoir_strategy_title: "Stratégie de marque",
-        comptoir_strategy_p: "Immersion dans l'univers du restaurant : ambiance, cuisine, clientèle. Définition du positionnement : luxury, gastronomique, urbain et raffiné. Construction d'une identité mémorable et distinctive.",
-        comptoir_strategy_1: "Positionnement premium et culinaire",
-        comptoir_strategy_2: "Valeurs : excellence, raffinement, innovation",
-        comptoir_strategy_3: "Cible : clientèle haut de gamme et aventurière",
+        comptoir_strategy_p: "Analyse de l’univers du restaurant (ambiance, cuisine, clientèle) pour définir un positionnement : gastronomique, urbain et raffiné.",
+        comptoir_strategy_1: "Positionnement gastronomique haut de gamme",
+        comptoir_strategy_2: "Valeurs : exigence, raffinement, créativité",
+        comptoir_strategy_3: "Cible : clientèle exigeante, curieuse de nouvelles expériences culinaires",
         comptoir_visual_title: "Direction visuelle",
         comptoir_visual_p: "Palette minimaliste et élégante : or, noir, blanc avec accents naturels. Typographie premium, imagerie raffinée et mise en page aérée pour exprimer le luxe discret.",
         comptoir_visual_1: "Couleurs : or, noir, blanc, terracotta",
-        comptoir_visual_2: "Typographie : sérif elegant et sans-serif moderne",
-        comptoir_visual_3: "Imagerie : photographie culinaire premium",
+        comptoir_visual_2: "Typographie : une serif élégante pour les titres, une sans-serif moderne pour le texte",
+        comptoir_visual_3: "Images : photographie culinaire soignée",
 
         label_probleme: "Problème",
         label_solution: "Décision",
@@ -445,29 +454,29 @@
         comptoir_logo_2: "Version monochrome et couleur",
         comptoir_logo_3: "Intégration desktop et mobile",
         comptoir_typography_title: "Typographie",
-        comptoir_typography_p: "Hiérarchie typographique claire et élégante. Serif pour les titres (prestige), sans-serif pour le corps de texte (lisibilité). Espacements généreux et équilibrage visuel premium.",
+        comptoir_typography_p: "Une hiérarchie claire : serif pour les titres (prestige), sans-serif pour le texte (lisibilité), et des espacements généreux.",
         comptoir_typography_1: "Titres : police serif élégante",
         comptoir_typography_2: "Corps : police sans-serif lisible",
         comptoir_typography_3: "Hiérarchie et espacements optimisés",
         comptoir_colors_title: "Palette couleur",
-        comptoir_colors_p: "Harmonie minimaliste avec profondeur. Couleurs primaires et accessoires utilisées stratégiquement pour créer raffinement et distinction.",
+        comptoir_colors_p: "Une palette réduite et contrastée : l’or et le noir portent l’identité, le blanc et la terracotta servent de respiration.",
         comptoir_colors_1: "Primaire : Or et Noir",
         comptoir_colors_2: "Secondaire : Blanc, Gris clair, Terracotta",
-        comptoir_colors_3: "Contrastes et nuances pour subtilité",
+        comptoir_colors_3: "Contrastes vérifiés pour la lisibilité",
         comptoir_components_title: "Composants",
-        comptoir_components_p: "Système modulaire cohérent : boutons, cartes, formulaires, éléments interactifs. Chaque composant conçu pour excellence et cohérence brand.",
+        comptoir_components_p: "Un système modulaire et cohérent : boutons, cartes, formulaires et éléments interactifs partagent les mêmes règles de couleur, d’espacement et de typographie.",
         comptoir_components_1: "Boutons et appels à action",
         comptoir_components_2: "Cartes et conteneurs",
-        comptoir_components_3: "Micro-interactions élégantes",
+        comptoir_components_3: "Micro-interactions discrètes",
 
         comptoir_result_title: "Résultat",
-        comptoir_result_p: "Une identité visuelle cohérente et un site web premium reflétant le prestige et l'excellence de Au Comptoir Urbain, avec une direction artistique appliquée à l'ensemble des pages, desktop et mobile.",
+        comptoir_result_p: "Une identité visuelle cohérente et un site qui applique la même direction artistique à toutes les pages, sur ordinateur comme sur mobile.",
         comptoir_result_keys_title: "Points clés",
-        comptoir_result_1: "Identité distinctive et luxury",
+        comptoir_result_1: "Identité reconnaissable et haut de gamme",
         comptoir_result_2: "Cohérence visuelle entre desktop et mobile",
         comptoir_result_3: "Système de design (couleurs, typographie, composants) appliqué au site",
-        comptoir_result_4: "Expérience premium et mémorable",
-        comptoir_result_5: "Communication marque claire et élégante",
+        comptoir_result_4: "Accès à la réservation visible sur chaque page",
+        comptoir_result_5: "Un ton de marque sobre et élégant",
 
         titre_logiciels_utilises: "Logiciels utilisés",
         tool_figma_desc: "Direction artistique, design system, composants et maquettes du site restaurant.",
@@ -480,19 +489,37 @@
         nav_prev: "Projet précédent ←",
         nav_next: "Projet suivant →",
         nav_all: "Voir toutes mes missions freelance",
-        nav_cta_title: "Vous avez un projet similaire ?",
-        nav_cta_button: "Parler de mon projet",
+        nav_cta_title: "Ce projet vous parle ? Échangeons sur un poste.",
+        nav_cta_button: "Me contacter", nav_cta_cv: "Voir mon CV",
       },
 
       en: {
+
+        tldr_title: "At a glance",
+
+        tldr_l1: "Challenge",
+
+        tldr_l2: "My role",
+
+        tldr_l3: "Context",
+
+        tldr_l4: "Deliverables",
+
+        freelanceAuComptoirUrbain_tldr_1: "Convey the prestige of a fine-dining restaurant without falling into clichés, while making booking easy.",
+
+        freelanceAuComptoirUrbain_tldr_2: "UI/UX designer and front-end developer, working solo: art direction, design and build.",
+
+        freelanceAuComptoirUrbain_tldr_3: "Personal project · brief: the identity and website of a fine-dining restaurant · desktop and mobile.",
+
+        freelanceAuComptoirUrbain_tldr_4: "Art direction · colour palette and typography · logo variations · design system · website design and build.",
         menu_about:"Home",menu_portfolio:"Portfolio ▾",menu_exp_pro:"Professional Experience",menu_projects_mobile:"Mobile Apps",menu_projects_design:"Product & UX/UI",menu_projects_dev:"Web Development",menu_projects_personal:"Personal",menu_contact:"Contact",menu_cv:"Work with me",
         footer: "©2026 Thomas Houdard · All rights reserved",
 
-        comptoir_badge: "Client project · Freelance",
-        comptoir_meta_role: "Freelance UI/UX Designer &amp; Front-End Developer",
+        comptoir_badge: "Personal project · Designed and launched end to end",
+        comptoir_meta_role: "UI/UX Designer &amp; Front-End Developer",
         comptoir_hero_sub: "Case study · Art direction · UI/UX Design",
-        comptoir_hero_title: "Au Comptoir Urbain — Luxury Restaurant",
-        comptoir_hero_p1: "Art direction and visual identity design for Au Comptoir Urbain, a high-end gastronomic restaurant. Goal: create a refined, premium and memorable identity reflecting culinary excellence.",
+        comptoir_hero_title: "Au Comptoir Urbain — Fine-dining restaurant",
+        comptoir_hero_p1: "Art direction, visual identity and website for Au Comptoir Urbain, a fine-dining restaurant. Goal: a refined, recognisable identity that makes people want to book.",
         comptoir_hero_p2: "Work delivered: art direction, color palette and typography, design system, UI/UX design and integration of the restaurant website.",
         comptoir_side_note: "Visual identity overview",
         cta_see_final: "See result",
@@ -500,24 +527,24 @@
 
         comptoir_context_title: "Context",
         comptoir_context_problem_title: "Challenge",
-        comptoir_context_problem: "Au Comptoir Urbain, a luxury gastronomic restaurant, needed a distinctive and premium visual identity. Need to communicate excellence, refinement and the establishment's uniqueness.",
+        comptoir_context_problem: "Convey the prestige of a fine-dining restaurant without relying on overused codes, and make booking easy from the moment visitors arrive.",
         comptoir_context_goal_title: "Goals",
-        comptoir_goal_1: "Create a distinctive luxury visual identity",
-        comptoir_goal_2: "Communicate prestige and culinary excellence",
-        comptoir_goal_3: "Develop visual consistency across the whole site, desktop and mobile",
-        comptoir_goal_4: "Deliver a premium and memorable experience",
+        comptoir_goal_1: "Create a high-end, recognisable visual identity",
+        comptoir_goal_2: "Reflect the quality of the cooking in the design",
+        comptoir_goal_3: "Keep the whole site visually consistent, on desktop and mobile",
+        comptoir_goal_4: "Keep booking one click away",
 
         comptoir_approach_title: "Approach",
         comptoir_strategy_title: "Brand strategy",
-        comptoir_strategy_p: "Immersion in restaurant universe: ambiance, cuisine, clientele. Positioning definition: luxury, gastronomic, urban and refined. Building a memorable and distinctive identity.",
-        comptoir_strategy_1: "Premium and gastronomic positioning",
-        comptoir_strategy_2: "Values: excellence, refinement, innovation",
-        comptoir_strategy_3: "Target: high-end adventurous clientele",
+        comptoir_strategy_p: "Analysis of the restaurant’s world (atmosphere, cooking, guests) to define its positioning: fine dining, urban and refined.",
+        comptoir_strategy_1: "High-end fine-dining positioning",
+        comptoir_strategy_2: "Values: high standards, refinement, creativity",
+        comptoir_strategy_3: "Audience: discerning guests, curious about new culinary experiences",
         comptoir_visual_title: "Visual direction",
         comptoir_visual_p: "Minimalist and elegant palette: gold, black, white with natural accents. Premium typography, refined imagery and airy layout expressing discreet luxury.",
         comptoir_visual_1: "Colors: gold, black, white, terracotta",
-        comptoir_visual_2: "Typography: elegant serif and modern sans-serif",
-        comptoir_visual_3: "Imagery: premium culinary photography",
+        comptoir_visual_2: "Typography: an elegant serif for headings, a modern sans-serif for body text",
+        comptoir_visual_3: "Imagery: carefully art-directed food photography",
 
         label_probleme: "Problem",
         label_solution: "Decision",
@@ -533,29 +560,29 @@
         comptoir_logo_2: "Monochrome and color version",
         comptoir_logo_3: "Desktop and mobile integration",
         comptoir_typography_title: "Typography",
-        comptoir_typography_p: "Clear and elegant typographic hierarchy. Serif for headings (prestige), sans-serif for body text (legibility). Generous spacing and premium visual balance.",
+        comptoir_typography_p: "A clear hierarchy: serif for headings (prestige), sans-serif for body text (legibility), and generous spacing.",
         comptoir_typography_1: "Headings: elegant serif typeface",
         comptoir_typography_2: "Body: readable sans-serif typeface",
         comptoir_typography_3: "Optimized hierarchy and spacing",
         comptoir_colors_title: "Color Palette",
-        comptoir_colors_p: "Minimalist harmony with depth. Primary and accent colors used strategically to create refinement and distinction.",
+        comptoir_colors_p: "A reduced, high-contrast palette: gold and black carry the identity, white and terracotta give it room to breathe.",
         comptoir_colors_1: "Primary: Gold and Black",
         comptoir_colors_2: "Secondary: White, Light Gray, Terracotta",
-        comptoir_colors_3: "Contrast and subtle nuances",
+        comptoir_colors_3: "Contrast checked for legibility",
         comptoir_components_title: "Components",
-        comptoir_components_p: "Coherent modular system: buttons, cards, forms, interactive elements. Each component designed for excellence and brand consistency.",
+        comptoir_components_p: "A consistent modular system: buttons, cards, forms and interactive elements share the same colour, spacing and typography rules.",
         comptoir_components_1: "Buttons and call-to-action",
         comptoir_components_2: "Cards and containers",
-        comptoir_components_3: "Elegant micro-interactions",
+        comptoir_components_3: "Subtle micro-interactions",
 
         comptoir_result_title: "Outcome",
-        comptoir_result_p: "A cohesive visual identity and a premium website reflecting Au Comptoir Urbain's prestige and excellence, with art direction applied across every page, desktop and mobile.",
+        comptoir_result_p: "A consistent visual identity and a website applying the same art direction to every page, on desktop and mobile.",
         comptoir_result_keys_title: "Highlights",
-        comptoir_result_1: "Distinctive and luxury identity",
+        comptoir_result_1: "Recognisable, high-end identity",
         comptoir_result_2: "Visual consistency between desktop and mobile",
         comptoir_result_3: "Design system (colors, typography, components) applied to the site",
-        comptoir_result_4: "Premium and memorable experience",
-        comptoir_result_5: "Clear and elegant brand communication",
+        comptoir_result_4: "Booking access visible on every page",
+        comptoir_result_5: "A restrained, elegant brand voice",
 
         titre_logiciels_utilises: "Tools used",
         tool_figma_desc: "Art direction, design system, components and mockups for the restaurant website.",
@@ -568,8 +595,8 @@
         nav_prev: "Previous project ←",
         nav_next: "Next project →",
         nav_all: "See all my freelance missions",
-        nav_cta_title: "Have a similar project?",
-        nav_cta_button: "Talk about my project",
+        nav_cta_title: "Like this project? Let’s talk about a role.",
+        nav_cta_button: "Contact me", nav_cta_cv: "View my résumé",
       }
     };
   </script>

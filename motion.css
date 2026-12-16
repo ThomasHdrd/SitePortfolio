@@ -1,0 +1,318 @@
+/* ==========================================================
+   MOTION — orbites 3D du hero, vitrine d'écrans, micro-animations
+   Pour tout retirer : supprimer les liens vers motion.css et motion.js dans index.html
+   ========================================================== */
+
+/* ---------- 1. Photo en 3D avec anneaux ---------- */
+body { overflow-x: clip; }
+.hero-media { display: grid; place-items: center; }
+.hero-media .orbit-3d {
+    position: absolute; left: 50%; top: 50%;
+    width: 640px; height: 640px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    opacity: 0; transition: opacity .9s ease;
+}
+.hero-media.has-3d .orbit-3d, .hero-media.has-3d-lite .orbit-3d { opacity: 1; }
+.hero-media.has-3d-lite img { animation: none; }
+.hero-media.has-3d img { visibility: hidden; animation: none; }
+@media (max-width: 768px) { .hero-media .orbit-3d { display: none; } }
+
+/* ---------- 2. Vitrine d'écrans + curseur Figma ---------- */
+    /* Scène */
+    .showcase { perspective: 1500px; display: flex; justify-content: center; position: relative; }
+    .showcase-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 3rem; align-items: center; margin-bottom: 3rem; }
+    .showcase-intro p { font-size: 1rem; }
+    .showcase-legend { list-style: none; display: grid; gap: .55rem; margin-top: 1.2rem; }
+    .showcase-legend li { font-size: 14px; color: var(--text-dim); }
+    @media (max-width: 900px) { .showcase-row { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+    .showcase .stage {
+      position: relative; width: min(580px, 100%); aspect-ratio: 580 / 470;
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 7deg)) rotateY(var(--ry, -16deg));
+      transition: transform .7s cubic-bezier(.2,.7,.2,1);
+    }
+    .showcase .device {
+      position: absolute; display: block; overflow: hidden;
+      background: #0c1117; border: 1px solid rgba(242,233,220,.16);
+      box-shadow: 0 40px 70px -25px rgba(0,0,0,.85), 0 0 0 1px rgba(0,0,0,.4);
+      transition: scale .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s;
+      animation: devFloat 7s ease-in-out infinite;
+    }
+    .showcase .device:hover { scale: 1.035; box-shadow: 0 50px 90px -25px rgba(0,0,0,.9), 0 0 0 1px rgba(156,195,231,.35); }
+    @keyframes devFloat { 50% { translate: 0 -9px; } }
+
+    .showcase .browser { left: 0; top: 4%; width: 80%; aspect-ratio: 16 / 11; border-radius: 12px; transform: translateZ(0); }
+    .showcase .browser-bar {
+      position: absolute; inset: 0 0 auto 0; height: 28px; z-index: 1;
+      display: flex; align-items: center; gap: 6px; padding: 0 12px;
+      background: #151b23; border-bottom: 1px solid rgba(242,233,220,.08);
+    }
+    .showcase .browser-bar i { width: 9px; height: 9px; border-radius: 50%; background: #ff5f57; }
+    .showcase .browser-bar i:nth-child(2) { background: #febc2e; }
+    .showcase .browser-bar i:nth-child(3) { background: #28c840; }
+    .showcase .browser-bar span {
+      margin-left: 10px; flex: 1; max-width: 60%; height: 16px; border-radius: 6px;
+      background: rgba(242,233,220,.06); font-size: 10px; line-height: 16px; padding-left: 8px; color: var(--text-dim);
+    }
+    .showcase .browser .screen { position: absolute; inset: 28px 0 0 0; }
+
+    .showcase .phone { width: 27%; aspect-ratio: 9 / 19; border-radius: 28px; border: 6px solid #1b222e; }
+    .showcase .phone .screen { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; }
+    .showcase .phone-a { right: 21%; bottom: 0; transform: translateZ(130px); animation-delay: -2.3s; }
+    .showcase .phone-b { right: 0; top: 14%; transform: translateZ(60px); animation-delay: -4.6s; }
+
+    .showcase img {
+      width: 100%; height: 100%; max-width: none; aspect-ratio: auto; margin: 0;
+      border: 0; border-radius: 0; box-shadow: none; background: none;
+      object-fit: cover; object-position: 50% 0; animation: none;
+    }
+    .showcase img.autoscroll { animation: autoscroll 22s ease-in-out infinite alternate; }
+    .showcase .phone img.autoscroll { animation-duration: 24s; }
+    .showcase .phone-b img.autoscroll { animation-delay: -9s; }
+    @keyframes autoscroll { 0%, 8% { object-position: 50% 0; } 92%, 100% { object-position: 50% 100%; } }
+
+    /* Curseur façon Figma */
+    .fig-cursor {
+      position: absolute; left: 60%; top: 85%; z-index: 6; pointer-events: none;
+      transition: left .9s cubic-bezier(.45,0,.2,1), top .9s cubic-bezier(.45,0,.2,1);
+    }
+    .fig-cursor svg { display: block; filter: drop-shadow(0 2px 4px rgba(0,0,0,.5)); }
+    .fig-cursor span {
+      position: absolute; left: 16px; top: 18px; white-space: nowrap;
+      background: #e56c6c; color: #fff; font: 600 11px/1 Inter, sans-serif; padding: 5px 8px; border-radius: 0 8px 8px 8px;
+    }
+
+    @media (max-width: 768px) {
+      .showcase .stage { transform: rotateX(4deg) rotateY(-8deg); width: 100%; }
+      .showcase .phone { border-width: 4px; border-radius: 20px; }
+      .showcase .phone .screen { border-radius: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .showcase .device, .showcase img.autoscroll { animation: none; }
+      .showcase .stage, .fig-cursor { transition: none; }
+    }
+  
+/* ---------- 3. Micro-animations ---------- */
+    /* 1. Barre de progression de lecture */
+    .scroll-progress {
+      position: fixed; top: 0; left: 0; height: 2px; width: 100%;
+      background: var(--grad-primary); transform-origin: 0 50%;
+      transform: scaleX(0); z-index: 100; pointer-events: none;
+    }
+
+    /* 3. Cartes : inclinaison 3D + halo qui suit la souris */
+    body:has(#hero) .reveal .grid > .card.tilt,
+    .card.tilt, .experience-card.tilt {
+      will-change: transform;
+      transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease;
+      transition-delay: 0s;
+    }
+    .card.tilt.is-tilting, .experience-card.tilt.is-tilting,
+    body:has(#hero) .reveal .grid > .card.tilt.is-tilting { transition: transform .08s linear, box-shadow .3s ease, border-color .3s ease; }
+    .tilt::before {
+      background: radial-gradient(420px circle at var(--mx, 0) var(--my, 0), rgba(156,195,231,.16), transparent 60%) !important;
+    }
+
+    /* 4. Bouton principal « magnétique » */
+    .btn-primary.magnetic { transition: transform .25s cubic-bezier(.2,.7,.2,1); }
+
+    /* 5. Transition entre les pages */
+    body.page-enter { animation: pageIn .45s ease backwards; }
+    body.page-leave { opacity: 0; transform: translateY(6px); transition: opacity .25s ease, transform .25s ease; }
+    @keyframes pageIn { from { opacity: 0; transform: translateY(6px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-progress { transition: none; }
+      body.page-enter { animation: none; }
+    }
+  
+/* ---------- 4. Logos logiciels : inclinaison 3D au survol ---------- */
+body:has(#hero) .reveal .logo-wall > img.logo-tilt,
+body:has(#hero) .reveal .logo-wall .logo-tooltip > img.logo-tilt {
+    transition: transform .45s cubic-bezier(.2,.7,.2,1), filter .3s ease, opacity .3s ease, box-shadow .3s ease, border-color .3s ease;
+    transition-delay: 0s;
+}
+body:has(#hero) .reveal .logo-wall img.logo-tilt.is-tilting {
+    transition: transform .08s linear, filter .3s ease, opacity .3s ease, box-shadow .3s ease, border-color .3s ease;
+    opacity: 1;
+    border-color: rgba(156, 195, 231, .35);
+    box-shadow: 0 22px 34px -14px rgba(50, 138, 211, .55), 0 0 0 1px rgba(156, 195, 231, .15);
+}
+
+/* ---------- 5. Cartes projets : profondeur de l'image au survol ---------- */
+body:has(#hero) .reveal .grid > .card.tilt .cover img,
+.cards .card.tilt .cover img,
+.experience-card.tilt .cover img {
+    transform: translate(calc(var(--px, 0) * -14px), calc(var(--py, 0) * -14px)) scale(1.08);
+    transition: transform .2s ease-out, filter .3s ease;
+}
+body:has(#hero) .reveal .grid > .card.tilt:not(.is-tilting) .cover img,
+.cards .card.tilt:not(.is-tilting) .cover img,
+.experience-card.tilt:not(.is-tilting) .cover img {
+    transform: none;
+    transition: transform .5s cubic-bezier(.2,.7,.2,1), filter .3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+    body:has(#hero) .reveal .grid > .card.tilt .cover img, .cards .card.tilt .cover img { transform: none; }
+}
+
+/* ---------- 6. Visuel principal des projets (.video-wrap) : motion 3D ----------
+   Entrée en perspective, inclinaison qui suit la souris, reflet et profondeur du média. */
+body:not(.home) .video-wrap.vw-3d {
+    position: relative;
+    transform: perspective(1200px) rotateX(var(--vx, 0deg)) rotateY(var(--vy, 0deg)) translateZ(0);
+    transition: transform .7s cubic-bezier(.2, .7, .2, 1), box-shadow .7s ease;
+    box-shadow:
+        calc(var(--vy-n, 0) * -24px) calc(30px + var(--vx-n, 0) * 18px) 60px -28px rgba(0, 0, 0, .75),
+        0 0 0 1px rgba(156, 195, 231, .06);
+    will-change: transform;
+}
+body:not(.home) .video-wrap.vw-3d.vw-enter {
+    transform: perspective(1200px) rotateX(10deg) rotateY(-16deg) translateY(24px) scale(.96);
+    opacity: 0;
+}
+body:not(.home) .video-wrap.vw-3d.vw-live { transition: transform .12s linear, box-shadow .3s ease; }
+body:not(.home) .video-wrap.vw-3d::after {     /* reflet lumineux qui suit la souris */
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(520px circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, .10), transparent 55%);
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+body:not(.home) .video-wrap.vw-3d.vw-live::after { opacity: 1; }
+/* le média glisse légèrement à l'opposé : effet de profondeur */
+body:not(.home) .video-wrap.vw-3d :is(img, video) {
+    transform: translate(calc(var(--vy-n, 0) * 8px), calc(var(--vx-n, 0) * -8px));
+    transition: transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+body:not(.home) .video-wrap.vw-3d.vw-live :is(img, video) { transition: transform .12s linear; }
+@media (prefers-reduced-motion: reduce) {
+    body:not(.home) .video-wrap.vw-3d, body:not(.home) .video-wrap.vw-3d :is(img, video) { transform: none; transition: none; }
+}
+
+/* ---------- 7. Logos en relief 3D (pages Expériences pro sans captures) ----------
+   Le logo est empilé en couches pour lui donner une épaisseur, oscille doucement,
+   suit la souris et est traversé par deux anneaux en orbite. */
+.logo3d {
+    --l3-glow: var(--primary);
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    perspective: 1100px;
+    display: grid;
+    place-items: center;
+}
+.logo3d::before {               /* halo de couleur de la marque */
+    content: "";
+    position: absolute;
+    inset: 10% 15%;
+    background: radial-gradient(ellipse at center, color-mix(in srgb, var(--l3-glow) 40%, transparent), transparent 68%);
+    filter: blur(30px);
+    opacity: .6;
+    pointer-events: none;
+}
+.logo3d .l3-rig {
+    position: relative;
+    width: 62%;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--lx, 0deg)) rotateY(var(--ly, 0deg));
+    transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+.logo3d .l3-spin {
+    position: relative;
+    transform-style: preserve-3d;
+    animation: l3Sway 7s ease-in-out infinite alternate;
+}
+.logo3d .l3-spin img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    max-width: none;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: none;
+    object-fit: contain;
+    transform: translateZ(calc(var(--i) * -1.6px));
+}
+.logo3d .l3-spin img + img { position: absolute; inset: 0; filter: brightness(.32) saturate(.6); }
+.logo3d .l3-spin img:first-child { position: relative; z-index: 1; filter: drop-shadow(0 0 18px color-mix(in srgb, var(--l3-glow) 45%, transparent)); }
+
+.logo3d .l3-ring {              /* anneaux en orbite autour du logo */
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 128%;
+    aspect-ratio: 1;
+    /* centrage par les marges (en % de la largeur du parent) : il ne dépend pas de l'animation */
+    margin: -64% 0 0 -64%;
+    border-radius: 50%;
+    border: 1.5px solid color-mix(in srgb, var(--l3-glow) 55%, transparent);
+    transform: rotateX(76deg) rotateZ(0deg);
+    animation: l3Orbit 16s linear infinite;
+    pointer-events: none;
+}
+.logo3d .l3-ring.r2 {
+    width: 104%;
+    margin: -52% 0 0 -52%;
+    border-color: rgba(242, 233, 220, .16);
+    border-style: dashed;
+    transform: rotateX(68deg) rotateY(-14deg) rotateZ(0deg);
+    animation-name: l3Orbit2;
+    animation-duration: 24s;
+    animation-direction: reverse;
+}
+.logo3d .l3-ring::after {       /* satellite */
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--l3-glow);
+    box-shadow: 0 0 14px var(--l3-glow);
+}
+.logo3d .l3-ring.r2::after { background: #f2e9dc; box-shadow: 0 0 10px rgba(242, 233, 220, .7); width: 7px; height: 7px; }
+.logo3d .l3-floor {             /* ombre au sol */
+    position: absolute;
+    left: 25%;
+    right: 25%;
+    bottom: 6%;
+    height: 14px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, .55), transparent 70%);
+    animation: l3Floor 7s ease-in-out infinite alternate;
+}
+@keyframes l3Sway  { from { transform: rotateY(-24deg) translateY(4px); } to { transform: rotateY(24deg) translateY(-6px); } }
+@keyframes l3Orbit { from { transform: rotateX(76deg) rotateZ(0deg); } to { transform: rotateX(76deg) rotateZ(360deg); } }
+@keyframes l3Orbit2 { from { transform: rotateX(68deg) rotateY(-14deg) rotateZ(0deg); } to { transform: rotateX(68deg) rotateY(-14deg) rotateZ(360deg); } }
+@keyframes l3Floor { from { transform: scaleX(.9); opacity: .9; } to { transform: scaleX(1.05); opacity: .6; } }
+
+/* Axis Import : la vitrine d'écrans remplace le visuel */
+.axis-showcase { width: 100%; }
+.axis-showcase .stage { margin: 0 auto; }
+.axis-showcase .phone-a img.autoscroll { animation-duration: 40s; }
+
+@media (prefers-reduced-motion: reduce) {
+    .logo3d .l3-spin, .logo3d .l3-ring, .logo3d .l3-floor { animation: none; }
+    .logo3d .l3-spin { transform: rotateY(-18deg); }
+}
+
+/* Missions freelance : vitrine d'écrans en tête de page */
+.fl-showcase { width: 100%; }
+.fl-showcase .stage { margin: 0 auto; }
+.showcase.one-phone .phone-a { right: 2%; bottom: 2%; width: 30%; }
+.showcase.one-phone .browser { width: 84%; }
+.showcase .browser-b { left: auto; right: 0; top: auto; bottom: 0; width: 62%; transform: translateZ(110px); animation-delay: -3.4s; }
+.showcase.two-browsers .browser:not(.browser-b) { width: 82%; }
+
+/* Expériences pro : cadre des vignettes (créé par motion.js) */
+.experience-card .cover { display: block; border-radius: 14px; overflow: hidden; position: relative; }
+.experience-card .cover img { display: block; }
